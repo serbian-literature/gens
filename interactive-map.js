@@ -6,6 +6,7 @@
   function mount(node,geo,markers,options={}) {
     if(!node||!geo)return;
     const [, ,W,H]=geo.viewBox.split(' ').map(Number),key=options.key||'map';
+    const bounds=geo.bounds||{x:0,y:0,width:W,height:H};
     let preferred=options.initial||{x:W*.39,y:H*.32,width:Math.min(W,390)};
     let camera=cameras.get(key)||{...preferred};
     let selected=null;
@@ -20,7 +21,7 @@
       preferred={x:(Math.min(...xs)+Math.max(...xs))/2,y:(Math.min(...ys)+Math.max(...ys))/2,width:Math.max(140,Math.max(...xs)-Math.min(...xs)+25,(Math.max(...ys)-Math.min(...ys)+28)*aspect)};
       if(!cameras.has(key))camera={...preferred};
     }
-    const background=create('rect',{x:0,y:0,width:W,height:H,class:'map-water'});svg.append(background);
+    const background=create('rect',{...bounds,class:'map-water'});svg.append(background);
     const layer=create('g');svg.append(layer);
     for(const d of geo.land)layer.append(create('path',{d,class:'map-land','fill-rule':'evenodd','vector-effect':'non-scaling-stroke'}));
     for(const d of geo.rivers)layer.append(create('path',{d,class:'map-river','vector-effect':'non-scaling-stroke'}));
@@ -37,7 +38,7 @@
     // Use one count per record in each coincident group; a singer can have several source-location records at the same point.
     const groupCount=group=>[...new Map(group.map(m=>[m.id,Math.max(0,Number(m.count)||0)])).values()].reduce((a,b)=>a+b,0);
     const maxCount=Math.max(1,...[...grouped.values()].map(groupCount));
-    for(const group of grouped.values()){
+    for(const group of [...grouped.values()].sort((a,b)=>groupCount(a)-groupCount(b))){
       const m=group[0],count=groupCount(group),radius=Math.max(3.2,16*Math.sqrt(count/maxCount));
       const countText=options.countLabel?options.countLabel(count):String(count);
       const anchor=create('g',{class:'interactive-marker'+(group.every(x=>x.residence)?' residence-marker':''),tabindex:'0',role:'button','aria-label':group.map(x=>x.label).join('; ')+' — '+countText,'data-count':count,'data-radius':radius});
@@ -61,12 +62,12 @@
     const scale=document.createElement('div');scale.className='map-scale';shell.append(scale);
     function size(){const r=svg.getBoundingClientRect();return {w:Math.max(1,r.width),h:Math.max(1,r.height),aspect:Math.max(.4,r.width/Math.max(1,r.height))};}
     function constraints(){
-      const {aspect}=size(),maxWidth=Math.max(W,H*aspect),minWidth=32;
+      const {aspect}=size(),maxWidth=Math.min(bounds.width,bounds.height*aspect),minWidth=32;
       camera.width=Math.max(minWidth,Math.min(maxWidth,camera.width));
       const ch=camera.width/aspect;
       // A little map margin is left on large viewports; panning stays within the geographic frame.
-      camera.x=camera.width>=W?W/2:Math.max(camera.width/2,Math.min(W-camera.width/2,camera.x));
-      camera.y=ch>=H?H/2:Math.max(ch/2,Math.min(H-ch/2,camera.y));
+      camera.x=Math.max(bounds.x+camera.width/2,Math.min(bounds.x+bounds.width-camera.width/2,camera.x));
+      camera.y=Math.max(bounds.y+ch/2,Math.min(bounds.y+bounds.height-ch/2,camera.y));
       return {w:camera.width,h:ch};
     }
     function updateSelection(){points.forEach(o=>o.anchor.classList.toggle('selected',selected===o.group));}
@@ -74,11 +75,12 @@
       const d=constraints(),r=size();svg.setAttribute('viewBox',`${camera.x-d.w/2} ${camera.y-d.h/2} ${d.w} ${d.h}`);
       const unitsPerPx=d.w/r.w;
       // Layout in CSS pixels: shrink proportional symbols on small screens and avoid overlapping labels.
-      const compact=r.w<650,maxRadius=compact?9:16,minRadius=compact?2.8:3.2,font=compact?10:11;
+      const compact=r.w<650,overview=d.w>550,shrink=Math.max(.38,Math.min(1,400/d.w)),maxRadius=(compact?9:16)*shrink,minRadius=Math.max(1.3,(compact?2.8:3.2)*shrink),font=compact?10:11;
+      shell.classList.toggle('map-overview',overview);
       const screenPoints=points.map(o=>{
         const radius=Math.max(minRadius,maxRadius*Math.sqrt(o.count/maxCount)),rr=o.approximate?radius*1.2:radius;
         o.anchor.setAttribute('data-radius',String(radius));o.glyph.setAttribute('transform',`scale(${unitsPerPx})`);
-        o.hit.setAttribute('r',String(Math.max(13,rr+4)));
+        o.hit.setAttribute('r',String(Math.max(overview?(compact?7:6):13,rr+(overview?2:4))));
         if(o.approximate)o.dot.setAttribute('d',`M0 -${rr} L${rr} 0 L0 ${rr} L-${rr} 0 Z`);else o.dot.setAttribute('r',String(radius));
         // Names alone in the map; counts remain available in the details panel and accessible labels.
         o.label.style.fontSize=font+'px';o.label.classList.remove('label-visible');
@@ -87,7 +89,7 @@
       const overlaps=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y;
       const blocked=[{x:r.w-55,y:0,w:55,h:145},{x:0,y:r.h-30,w:132,h:30}];
       const taken=[...blocked];
-      const visibleLimit=compact?(d.w<90?14:8):(d.w<170?34:20);
+      const visibleLimit=overview?(compact?5:9):compact?(d.w<90?14:8):(d.w<170?34:20);
       const candidates=screenPoints.filter(p=>p.o.major||selected===p.o.group||d.w<170)
         .sort((a,b)=>Number(selected===b.o.group)-Number(selected===a.o.group)||Number(b.o.major)-Number(a.o.major)||b.o.count-a.o.count);
       let shown=0;
@@ -110,7 +112,7 @@
       scale.textContent=`≈ ${nice} km`;scale.style.minWidth=`${Math.max(30,Math.min(120,nice/(unitsPerPx*kmPerMapUnit)))}px`;
       cameras.set(key,{...camera});updateSelection();
       controls.children[0].disabled=camera.width<=32.1;
-      controls.children[1].disabled=camera.width>=Math.max(W,H*r.aspect)-.1;
+      controls.children[1].disabled=camera.width>=Math.min(bounds.width,bounds.height*r.aspect)-.1;
     }
     function zoom(factor,clientX,clientY){
       const r=svg.getBoundingClientRect(),dim=constraints(),a=clientX==null?.5:(clientX-r.left)/r.width,b=clientY==null?.5:(clientY-r.top)/r.height;

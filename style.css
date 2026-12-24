@@ -189,3 +189,9 @@ body.lyric{--accent:#984239;--accent2:#743831;--soft:#f5eae5}
 
 /* Home mode selector: artwork and title only. */
 .genre h3{margin:0;line-height:1.35}.genre>div{min-width:0}.genre img{align-self:center}@media(max-width:620px){.genre>div{text-align:center;padding:.15rem .1rem .3rem}}
+
+/* Overview: collision-aware labels only; accessible titles and selected markers remain. */
+.map-overview .interactive-marker:hover:not(.selected) .interactive-map-label:not(.label-visible),.map-overview .interactive-marker:focus:not(.selected) .interactive-map-label:not(.label-visible){display:none}
+
+/* Global search is independent of the Works filter. */
+.search-hero .picture img{max-height:310px}.search-controls{grid-template-columns:minmax(180px,1fr) minmax(130px,auto) minmax(130px,auto) auto}.search-controls button{background:var(--accent);color:white;border:1px solid var(--accent);white-space:nowrap}.global-search #global-search-summary{margin:.7rem 0 1rem}@media(max-width:620px){.search-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.search-controls button{grid-column:1/-1}.search-hero .picture img{max-height:235px}}
