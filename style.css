@@ -139,3 +139,9 @@ body.lyric{--accent:#984239;--accent2:#743831;--soft:#f5eae5}
 .variant-count{font-size:.78rem;color:var(--accent,#a14239);font-weight:600;margin:.15rem 0 .35rem}
 .card .meta{overflow-wrap:anywhere;line-height:1.45}
 @media(max-width:650px){.variant-chooser{display:block}.variant-chooser select{width:100%;margin-top:.5rem;font-size:.84rem}}
+
+/* Keep the eight catalogue filters aligned, including length order. */
+#catalogue .controls{grid-template-columns:repeat(4,minmax(0,1fr))}
+#length-sort-note{margin:-.45rem 0 1rem;line-height:1.5}
+#length-sort-note[hidden]{display:none}
+@media(max-width:760px){#catalogue .controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
