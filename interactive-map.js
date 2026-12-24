@@ -38,19 +38,18 @@
     const groupCount=group=>[...new Map(group.map(m=>[m.id,Math.max(0,Number(m.count)||0)])).values()].reduce((a,b)=>a+b,0);
     const maxCount=Math.max(1,...[...grouped.values()].map(groupCount));
     for(const group of grouped.values()){
-      const m=group[0],count=groupCount(group),radius=Math.max(3.7,18*Math.sqrt(count/maxCount));
+      const m=group[0],count=groupCount(group),radius=Math.max(3.2,16*Math.sqrt(count/maxCount));
       const countText=options.countLabel?options.countLabel(count):String(count);
       const anchor=create('g',{class:'interactive-marker'+(group.every(x=>x.residence)?' residence-marker':''),tabindex:'0',role:'button','aria-label':group.map(x=>x.label).join('; ')+' — '+countText,'data-count':count,'data-radius':radius});
       anchor.setAttribute('transform',`translate(${m.xy[0]} ${m.xy[1]})`);
       const glyph=create('g',{class:'marker-glyph'});
-      const title=create('title');title.textContent=group.map(x=>x.label).join('; ')+(group.length>1?' — '+countText:'');anchor.append(title,glyph);
-      glyph.append(create('circle',{r:Math.max(13,radius+4),class:'marker-hit',fill:'transparent'}));
-      if(group.every(x=>x.approx))glyph.append(create('path',{d:`M0 -${radius*1.2} L${radius*1.2} 0 L0 ${radius*1.2} L-${radius*1.2} 0 Z`,class:'map-region-dot','vector-effect':'non-scaling-stroke'}));
-      else glyph.append(create('circle',{r:radius,class:'map-dot','vector-effect':'non-scaling-stroke'}));
+      const title=create('title');title.textContent=[...new Set(group.map(x=>x.shortLabel||x.placeLabel||x.name))].join(' / ');anchor.append(title,glyph);
+      const hit=create('circle',{r:Math.max(13,radius+4),class:'marker-hit',fill:'transparent'});glyph.append(hit);
+      const approximate=group.every(x=>x.approx);const dot=approximate?create('path',{class:'map-region-dot','vector-effect':'non-scaling-stroke'}):create('circle',{r:radius,class:'map-dot','vector-effect':'non-scaling-stroke'});glyph.append(dot);
       const label=create('text',{x:Math.max(radius+4,9),y:-Math.max(radius*.65,8),class:'interactive-map-label'});
-      label.textContent=group.length>1?(m.placeLabel||m.name)+' · '+count:(m.shortLabel||m.name);
-      glyph.append(label);markerLayer.append(anchor);points.push({anchor,glyph,label,group,major:group.some(x=>x.major)});
-      const select=()=>{selected=group;updateSelection();options.onSelect?.(group);};
+      label.textContent=m.shortLabel||m.placeLabel||m.name;
+      glyph.append(label);markerLayer.append(anchor);points.push({anchor,glyph,label,hit,dot,approximate,count,xy:m.xy,group,major:group.some(x=>x.major)});
+      const select=()=>{selected=group;apply();options.onSelect?.(group);};
       anchor.addEventListener('click',e=>{if(suppressClick){e.preventDefault();return;}e.stopPropagation();select()});
       anchor.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();select()}});
     }
@@ -74,7 +73,38 @@
     function apply(){
       const d=constraints(),r=size();svg.setAttribute('viewBox',`${camera.x-d.w/2} ${camera.y-d.h/2} ${d.w} ${d.h}`);
       const unitsPerPx=d.w/r.w;
-      points.forEach(o=>{o.glyph.setAttribute('transform',`scale(${unitsPerPx})`);o.label.classList.toggle('label-visible',!!o.major||d.w<170||selected===o.group);});
+      // Layout in CSS pixels: shrink proportional symbols on small screens and avoid overlapping labels.
+      const compact=r.w<650,maxRadius=compact?9:16,minRadius=compact?2.8:3.2,font=compact?10:11;
+      const screenPoints=points.map(o=>{
+        const radius=Math.max(minRadius,maxRadius*Math.sqrt(o.count/maxCount)),rr=o.approximate?radius*1.2:radius;
+        o.anchor.setAttribute('data-radius',String(radius));o.glyph.setAttribute('transform',`scale(${unitsPerPx})`);
+        o.hit.setAttribute('r',String(Math.max(13,rr+4)));
+        if(o.approximate)o.dot.setAttribute('d',`M0 -${rr} L${rr} 0 L0 ${rr} L-${rr} 0 Z`);else o.dot.setAttribute('r',String(radius));
+        // Names alone in the map; counts remain available in the details panel and accessible labels.
+        o.label.style.fontSize=font+'px';o.label.classList.remove('label-visible');
+        return {o,rr,x:(o.xy[0]-camera.x+d.w/2)/unitsPerPx,y:(o.xy[1]-camera.y+d.h/2)/unitsPerPx};
+      }).filter(p=>p.x>-20&&p.y>-20&&p.x<r.w+20&&p.y<r.h+20);
+      const overlaps=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y;
+      const blocked=[{x:r.w-55,y:0,w:55,h:145},{x:0,y:r.h-30,w:132,h:30}];
+      const taken=[...blocked];
+      const visibleLimit=compact?(d.w<90?14:8):(d.w<170?34:20);
+      const candidates=screenPoints.filter(p=>p.o.major||selected===p.o.group||d.w<170)
+        .sort((a,b)=>Number(selected===b.o.group)-Number(selected===a.o.group)||Number(b.o.major)-Number(a.o.major)||b.o.count-a.o.count);
+      let shown=0;
+      for(const p of candidates){
+        const {o,x,y,rr}=p,isSelected=selected===o.group;if(shown>=visibleLimit&&!isSelected)continue;
+        const width=Math.max(18,o.label.textContent.length*font*.58+8),height=font+5,gap=rr+5;
+        const layouts=[{dx:gap,dy:-5,anchor:'start',left:x+gap,top:y-5-height},
+          {dx:-gap,dy:-5,anchor:'end',left:x-gap-width,top:y-5-height},
+          {dx:0,dy:-gap,anchor:'middle',left:x-width/2,top:y-gap-height},
+          {dx:0,dy:gap+font,anchor:'middle',left:x-width/2,top:y+gap+font-height}];
+        const fits=l=>l.left>=4&&l.top>=4&&l.left+width<=r.w-4&&l.top+height<=r.h-4;
+        const box=l=>({x:l.left-3,y:l.top-2,w:width+6,h:height+4});
+        const avoidsDots=l=>!screenPoints.some(q=>q!==p&&overlaps(box(l),{x:q.x-q.rr-2,y:q.y-q.rr-2,w:2*q.rr+4,h:2*q.rr+4}));
+        let chosen=layouts.find(l=>fits(l)&&!taken.some(b=>overlaps(box(l),b))&&avoidsDots(l));
+        if(!chosen&&isSelected)chosen=layouts.find(l=>fits(l)&&!blocked.some(b=>overlaps(box(l),b)));
+        if(!chosen)continue;o.label.setAttribute('x',chosen.dx);o.label.setAttribute('y',chosen.dy);o.label.setAttribute('text-anchor',chosen.anchor);o.label.classList.add('label-visible');taken.push(box(chosen));shown++;
+      }
       seaLabels.forEach(l=>l.setAttribute('font-size',String(Math.max(4,unitsPerPx*10))));
       const kmPerMapUnit=4.1;const targetKm=100*unitsPerPx*kmPerMapUnit;const nice=[10,25,50,100,200,500,1000,2000].find(x=>x>=targetKm)||2000;
       scale.textContent=`≈ ${nice} km`;scale.style.minWidth=`${Math.max(30,Math.min(120,nice/(unitsPerPx*kmPerMapUnit)))}px`;

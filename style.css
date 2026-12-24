@@ -107,3 +107,5 @@ main{min-width:0;width:100%}
 .interactive-marker.residence-marker .map-dot{fill:#426876}
 .interactive-marker.residence-marker .map-region-dot{stroke:#426876}
 .map-residence-key{color:#426876}
+
+@media(max-width:650px){.interactive-map-label{font-size:10px;stroke-width:2.4px}.interactive-marker:hover:not(.selected) .interactive-map-label:not(.label-visible){display:none}.map-viewport{height:clamp(310px,102vw,390px)}.map-zoom-controls button{width:34px;height:34px}.map-scale{font-size:10px}.map-top h2{font-size:1.28rem}.map-top .small{font-size:.8rem;line-height:1.5}}
