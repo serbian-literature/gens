@@ -151,3 +151,5 @@ body.lyric{--accent:#984239;--accent2:#743831;--soft:#f5eae5}
 .length-sort-icon[data-sort-mode=longest],.length-sort-icon[data-sort-mode=shortest]{color:var(--accent,#a34c45)}
 .sort-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(min-width:761px){#catalogue .controls label{grid-column:span 2}}
+
+.source-metadata{display:grid;grid-template-columns:minmax(8rem,1fr) minmax(0,3fr);gap:.35rem 1rem;margin:.8rem 0;font-size:.9rem;line-height:1.5}.source-metadata dt{font-weight:600;color:var(--muted,#70665b)}.source-metadata dd{margin:0;overflow-wrap:anywhere}.source-metadata dd a{font-weight:600}.source-metadata+ p.small{margin:.6rem 0}.source-metadata a{color:var(--accent,#922f2b)}@media(max-width:600px){.source-metadata{grid-template-columns:1fr;gap:.15rem}.source-metadata dd{margin-bottom:.45rem}}
