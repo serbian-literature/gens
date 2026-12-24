@@ -186,3 +186,6 @@ body.lyric{--accent:#984239;--accent2:#743831;--soft:#f5eae5}
 .artist-entry h4{border-bottom:1px solid var(--border);padding-bottom:.35rem}.artist-entry li a{font-weight:500}.artist-entry li a:hover{color:var(--accent)}
 @media(max-width:900px){.masthead .navwrap{flex-wrap:wrap;justify-content:space-between}.masthead nav{order:3;flex-basis:100%;justify-content:center}.masthead .brand{font-size:1.35rem}.masthead .brand::before{width:26px;height:26px}}
 @media(max-width:550px){.masthead .navwrap{flex-direction:row;gap:.45rem .65rem}.masthead nav a{font-size:.8rem;padding:.45rem .5rem}.masthead nav{gap:.18rem .35rem}.languages button{font-size:.75rem;padding:4px 6px}.person-card .person-card-main{display:block;padding:.9rem .65rem .5rem}.person-card.has-portrait .person-card-main img{width:68px;height:94px;margin-bottom:.3rem}.person-card>.portrait-credit{margin:0 .65rem .65rem}}
+
+/* Home mode selector: artwork and title only. */
+.genre h3{margin:0;line-height:1.35}.genre>div{min-width:0}.genre img{align-self:center}@media(max-width:620px){.genre>div{text-align:center;padding:.15rem .1rem .3rem}}
