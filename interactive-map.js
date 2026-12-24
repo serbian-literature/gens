@@ -1,0 +1,114 @@
+/* Offline, interactive SVG map. Geometry: Natural Earth; point provenance is in the catalogue. */
+(() => {
+  const NS='http://www.w3.org/2000/svg';
+  const create=(tag,attrs={})=>{const el=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));return el;};
+  const cameras=new Map();
+  function mount(node,geo,markers,options={}) {
+    if(!node||!geo)return;
+    const [, ,W,H]=geo.viewBox.split(' ').map(Number),key=options.key||'map';
+    const preferred=options.initial||{x:W*.39,y:H*.32,width:Math.min(W,390)};
+    let camera=cameras.get(key)||{...preferred};
+    let selected=null;
+    node.innerHTML='';
+    const shell=document.createElement('div');shell.className='map-viewport';node.append(shell);
+    const svg=create('svg',{class:'interactive-svg',role:'group','aria-label':options.label||'Interactive map',tabindex:'0'});
+    shell.append(svg);
+    const background=create('rect',{x:0,y:0,width:W,height:H,class:'map-water'});svg.append(background);
+    const layer=create('g');svg.append(layer);
+    for(const d of geo.land)layer.append(create('path',{d,class:'map-land','fill-rule':'evenodd','vector-effect':'non-scaling-stroke'}));
+    for(const d of geo.rivers)layer.append(create('path',{d,class:'map-river','vector-effect':'non-scaling-stroke'}));
+    const seaLabels=[];
+    for(const l of geo.labels){const el=create('text',{class:'map-sea',x:l.xy[0],y:l.xy[1]});el.textContent=options.english?l.name_en:options.translit(l.name_sr);layer.append(el);seaLabels.push(el);}
+    const markerLayer=create('g');svg.append(markerLayer);
+    const points=[];
+    const grouped=new Map();
+    for(const m of markers){
+      // Coincident settlements/regions are grouped without inventing offset coordinates.
+      const k=[Math.round(m.xy[0]*2)/2,Math.round(m.xy[1]*2)/2].join(',');
+      if(!grouped.has(k))grouped.set(k,[]);grouped.get(k).push(m);
+    }
+    for(const group of grouped.values()){
+      const m=group[0],anchor=create('g',{class:'interactive-marker'+(group.every(x=>x.residence)?' residence-marker':''),tabindex:'0',role:'button','aria-label':group.map(x=>x.label).join('; ')});
+      anchor.setAttribute('transform',`translate(${m.xy[0]} ${m.xy[1]})`);
+      const glyph=create('g',{class:'marker-glyph'});
+      const title=create('title');title.textContent=group.map(x=>x.label).join('; ');anchor.append(title,glyph);
+      glyph.append(create('circle',{r:13,class:'marker-hit',fill:'transparent'}));
+      if(group.every(x=>x.approx))glyph.append(create('path',{d:'M0 -6 L6 0 L0 6 L-6 0 Z',class:'map-region-dot','vector-effect':'non-scaling-stroke'}));
+      else glyph.append(create('circle',{r:5.4,class:'map-dot','vector-effect':'non-scaling-stroke'}));
+      const label=create('text',{x:9,y:-8,class:'interactive-map-label'});
+      label.textContent=group.length>1?(m.placeLabel||m.name)+' · '+group.length:(m.shortLabel||m.name);
+      glyph.append(label);markerLayer.append(anchor);points.push({anchor,glyph,label,group,major:group.some(x=>x.major)});
+      const select=()=>{selected=group;updateSelection();options.onSelect?.(group);};
+      anchor.addEventListener('click',e=>{if(suppressClick){e.preventDefault();return;}e.stopPropagation();select()});
+      anchor.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();select()}});
+    }
+    const controls=document.createElement('div');controls.className='map-zoom-controls';
+    for(const [label,name,action] of [['+',options.labels.zoomIn,()=>zoom(1/1.42)],['−',options.labels.zoomOut,()=>zoom(1.42)],['⌂',options.labels.reset,()=>{camera={...preferred};apply()}]]){
+      const b=document.createElement('button');b.type='button';b.textContent=label;b.title=name;b.setAttribute('aria-label',name);b.addEventListener('click',action);controls.append(b);
+    }
+    shell.append(controls);
+    const scale=document.createElement('div');scale.className='map-scale';shell.append(scale);
+    function size(){const r=svg.getBoundingClientRect();return {w:Math.max(1,r.width),h:Math.max(1,r.height),aspect:Math.max(.4,r.width/Math.max(1,r.height))};}
+    function constraints(){
+      const {aspect}=size(),maxWidth=Math.max(W,H*aspect),minWidth=32;
+      camera.width=Math.max(minWidth,Math.min(maxWidth,camera.width));
+      const ch=camera.width/aspect;
+      // A little map margin is left on large viewports; panning stays within the geographic frame.
+      camera.x=camera.width>=W?W/2:Math.max(camera.width/2,Math.min(W-camera.width/2,camera.x));
+      camera.y=ch>=H?H/2:Math.max(ch/2,Math.min(H-ch/2,camera.y));
+      return {w:camera.width,h:ch};
+    }
+    function updateSelection(){points.forEach(o=>o.anchor.classList.toggle('selected',selected===o.group));}
+    function apply(){
+      const d=constraints(),r=size();svg.setAttribute('viewBox',`${camera.x-d.w/2} ${camera.y-d.h/2} ${d.w} ${d.h}`);
+      const unitsPerPx=d.w/r.w;
+      points.forEach(o=>{o.glyph.setAttribute('transform',`scale(${unitsPerPx})`);o.label.classList.toggle('label-visible',!!o.major||d.w<170||selected===o.group);});
+      seaLabels.forEach(l=>l.setAttribute('font-size',String(Math.max(4,unitsPerPx*10))));
+      const kmPerMapUnit=4.1;const targetKm=100*unitsPerPx*kmPerMapUnit;const nice=[10,25,50,100,200,500,1000,2000].find(x=>x>=targetKm)||2000;
+      scale.textContent=`≈ ${nice} km`;scale.style.minWidth=`${Math.max(30,Math.min(120,nice/(unitsPerPx*kmPerMapUnit)))}px`;
+      cameras.set(key,{...camera});updateSelection();
+      controls.children[0].disabled=camera.width<=32.1;
+      controls.children[1].disabled=camera.width>=Math.max(W,H*r.aspect)-.1;
+    }
+    function zoom(factor,clientX,clientY){
+      const r=svg.getBoundingClientRect(),dim=constraints(),a=clientX==null?.5:(clientX-r.left)/r.width,b=clientY==null?.5:(clientY-r.top)/r.height;
+      const wx=camera.x+(a-.5)*dim.w,wy=camera.y+(b-.5)*dim.h;
+      camera.width*=factor;const d=constraints();
+      camera.x=wx-(a-.5)*d.w;camera.y=wy-(b-.5)*d.h;apply();
+    }
+    let suppressClick=false;const active=new Map();
+    let baseline=null;
+    function baselineFromPointers(){
+      const list=[...active.values()];
+      if(list.length>=2){const [a,b]=list;baseline={type:'pinch',distance:Math.hypot(a.x-b.x,a.y-b.y),mid:{x:(a.x+b.x)/2,y:(a.y+b.y)/2}};}
+      else if(list.length===1){baseline={type:'drag',x:list[0].x,y:list[0].y};}
+      else baseline=null;
+    }
+    svg.addEventListener('pointerdown',e=>{if(e.button!==0&&e.pointerType!=='touch')return;
+      if(!active.size)suppressClick=false;active.set(e.pointerId,{x:e.clientX,y:e.clientY});baselineFromPointers();
+      if(!e.target.closest('.interactive-marker')||active.size>1){svg.setPointerCapture(e.pointerId);}
+      shell.classList.add('dragging');
+    });
+    svg.addEventListener('pointermove',e=>{
+      if(!active.has(e.pointerId)||!baseline)return;
+      active.set(e.pointerId,{x:e.clientX,y:e.clientY});const list=[...active.values()];
+      if(list.length>=2&&baseline.type==='pinch'){
+        const [a,b]=list,dist=Math.hypot(a.x-b.x,a.y-b.y),mid={x:(a.x+b.x)/2,y:(a.y+b.y)/2};
+        if(baseline.distance>0&&dist>0){const d=constraints(),r=size();camera.x-=(mid.x-baseline.mid.x)*d.w/r.w;camera.y-=(mid.y-baseline.mid.y)*d.h/r.h;zoom(baseline.distance/dist,mid.x,mid.y);suppressClick=true;}
+        baseline={type:'pinch',distance:dist,mid};
+      }else if(list.length===1&&baseline.type==='drag'){
+        const dx=e.clientX-baseline.x,dy=e.clientY-baseline.y;
+        if(suppressClick||Math.hypot(dx,dy)>4){if(!svg.hasPointerCapture(e.pointerId))svg.setPointerCapture(e.pointerId);suppressClick=true;const d=constraints(),r=size();camera.x-=dx*d.w/r.w;camera.y-=dy*d.h/r.h;apply();baseline={type:'drag',x:e.clientX,y:e.clientY};}
+      }
+    });
+    function end(e){active.delete(e.pointerId);if(svg.hasPointerCapture(e.pointerId))svg.releasePointerCapture(e.pointerId);baselineFromPointers();if(!active.size)shell.classList.remove('dragging');}
+    svg.addEventListener('pointerup',end);svg.addEventListener('pointercancel',end);
+    svg.addEventListener('pointerleave',e=>{if(active.has(e.pointerId)&&!svg.hasPointerCapture(e.pointerId))end(e)});
+    svg.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(Math.max(-1,Math.min(1,e.deltaY*.002))),e.clientX,e.clientY)},{passive:false});
+    svg.addEventListener('keydown',e=>{const d=constraints(),step=d.w*.12;let handled=true;switch(e.key){case '+':case '=':zoom(.72);break;case '-':case '_':zoom(1.4);break;case 'Home':camera={...preferred};apply();break;case 'ArrowLeft':camera.x-=step;apply();break;case 'ArrowRight':camera.x+=step;apply();break;case 'ArrowUp':camera.y-=step;apply();break;case 'ArrowDown':camera.y+=step;apply();break;default:handled=false;}if(handled)e.preventDefault()});
+    apply();
+    const observer=new ResizeObserver(()=>apply());observer.observe(svg);setTimeout(()=>{if(!svg.isConnected)observer.disconnect()},0);
+    return {zoom,reset(){camera={...preferred};apply()},destroy(){observer.disconnect()}};
+  }
+  window.GensMap={mount};
+})();

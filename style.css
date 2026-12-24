@@ -47,3 +47,63 @@ body.lyric .works .card:nth-child(3n+2):before,body.lyric .entity-card:nth-child
 .map-label-major{display:block;font-size:9px;opacity:.85}.map-marker:hover .map-label,.map-marker:focus .map-label{font-size:11px;opacity:1;font-weight:bold}
 #catalogue .controls{grid-template-columns:minmax(190px,1fr) repeat(4,minmax(125px,auto)) auto}.controls select:disabled{opacity:.45;cursor:not-allowed}.page-hero a.small{color:var(--accent)}.singer-credit{font-size:.86rem;color:var(--muted)}
 @media(max-width:1150px){#catalogue .controls{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:620px){#catalogue .controls{grid-template-columns:repeat(2,minmax(0,1fr))}.masthead nav{flex-wrap:wrap;justify-content:center;gap:.65rem}.masthead nav a{padding:.35rem .1rem;font-size:.81rem}}
+
+/* Responsive paintings: fixed intrinsic dimensions describe proportions, never layout width. */
+main{min-width:0;width:100%}
+.hero,.page-hero,.about-art,.entity-grid,.works,.genres{min-width:0}
+.hero>*,.page-hero>*,.about-art>*,.entity-grid>*,.works>*,.genres>*{min-width:0}
+.picture{display:flex;flex-direction:column;align-items:center;max-inline-size:100%;inline-size:fit-content;min-inline-size:0;margin-inline:auto;justify-self:center;text-align:center}
+.picture img{display:block;inline-size:auto;block-size:auto;max-inline-size:100%;height:auto;object-fit:contain}
+.picture figcaption{max-inline-size:100%;inline-size:100%;overflow-wrap:anywhere;text-align:center}
+.card .card-bottom{flex-wrap:wrap}
+.badge{white-space:normal}
+.hero h1,.page-hero h1{overflow-wrap:anywhere}
+@media(max-width:620px){
+ main{padding-inline:clamp(12px,4vw,18px)}
+ .hero,.page-hero{grid-template-columns:minmax(0,1fr);gap:1rem;align-items:start}
+ .hero>div,.page-hero>div{width:100%;max-width:100%}
+ .hero h1{font-size:clamp(2.7rem,12vw,3.6rem);letter-spacing:.13em}
+ .hero p,.page-hero p{font-size:1rem;line-height:1.65;margin:.8rem 0;overflow-wrap:break-word}
+ .hero h2{font-size:clamp(1.3rem,5.5vw,1.65rem);line-height:1.35}
+ .hero .ornament,.page-hero .ornament{margin:1rem 0;width:9rem}
+ .hero .picture,.page-hero .picture{justify-self:center;inline-size:fit-content;max-inline-size:100%;margin:.2rem auto .4rem}
+ .hero .picture img{max-block-size:350px;max-inline-size:100%;border:4px solid var(--warm)}
+ .page-hero .picture img{max-block-size:320px;max-inline-size:100%;border:4px solid var(--warm)}
+ .picture figcaption{font-size:.84rem;margin-top:.6rem}
+ .page-hero{padding-bottom:1.2rem;margin-bottom:.7rem}
+ .art-frieze{max-width:100%;height:54px;margin-top:.6rem}
+ .footer-art img{max-width:100%}
+ .masthead .navwrap{min-width:0;width:100%;padding-inline:clamp(9px,3vw,16px)}
+ .masthead nav{max-width:100%;gap:.4rem .65rem}
+}
+@media(max-width:360px){.masthead nav a{font-size:.78rem}.languages button{padding:.28rem .43rem}.hero .picture img,.page-hero .picture img{max-block-size:285px}}
+
+/* Interactive maps with pan, mouse-wheel and pinch zoom, keyboard and tap markers. */
+.map-panel{min-width:0}
+.map-canvas{width:100%;min-width:0}
+.map-viewport{position:relative;isolation:isolate;width:100%;min-width:0;height:clamp(340px,46vw,530px);background:#dbe5e5;border:1px solid #b7b9ac;border-radius:7px;overflow:hidden}
+.interactive-svg{display:block;width:100%;height:100%;touch-action:none;user-select:none;cursor:grab;background:#dbe5e5}
+.map-viewport.dragging .interactive-svg{cursor:grabbing}
+.interactive-marker{cursor:pointer;outline:none}
+.interactive-marker .map-dot{fill:#9b3c2c;stroke:#fff9e8;stroke-width:1.7px}
+.interactive-marker .map-region-dot{fill:#fffaf0;stroke:#9b3c2c;stroke-width:1.8px}
+.interactive-marker:hover .map-dot,.interactive-marker:focus .map-dot,.interactive-marker.selected .map-dot{fill:#476745;stroke:#fff;stroke-width:2.5px}
+.interactive-marker:hover .map-region-dot,.interactive-marker:focus .map-region-dot,.interactive-marker.selected .map-region-dot{fill:#dcead5;stroke:#476745;stroke-width:2.5px}
+.interactive-map-label{font-family:Arial,sans-serif;font-size:11px;font-weight:600;fill:#3e2b21;paint-order:stroke fill;stroke:#fff9ec;stroke-width:3px;stroke-linejoin:round;display:none;pointer-events:none}
+.interactive-map-label.label-visible,.interactive-marker:hover .interactive-map-label,.interactive-marker:focus .interactive-map-label,.interactive-marker.selected .interactive-map-label{display:block}
+.map-zoom-controls{position:absolute;top:12px;right:12px;display:flex;flex-direction:column;gap:1px;border:1px solid #bcb3a1;border-radius:6px;box-shadow:0 3px 12px #3c30231c;background:var(--warm);overflow:hidden}
+.map-zoom-controls button{display:grid;place-items:center;border:0;border-radius:0;width:38px;height:38px;font-size:1.3rem;padding:0;line-height:1;background:#fffdf7;color:var(--ink);border-bottom:1px solid var(--border)}
+.map-zoom-controls button:last-child{border-bottom:0;font-size:1.05rem}.map-zoom-controls button:disabled{opacity:.4;cursor:not-allowed}
+.map-zoom-controls button:hover{background:var(--soft)}
+.map-scale{position:absolute;bottom:10px;left:10px;pointer-events:none;text-align:center;border-bottom:2px solid #5a645b;border-right:1px solid #5a645b;border-left:1px solid #5a645b;font-size:.67rem;padding:0 .3rem;color:#39473f;background:#ffffefcc}
+.map-selection{min-width:0;margin:.7rem 0 0}
+.map-selection:empty{display:none}
+.map-selection>.small{margin:.1rem 0;color:var(--muted)}
+.map-info-card{display:flex;align-items:center;justify-content:space-between;gap:.8rem;border:1px solid var(--border);background:#fffdf7;border-radius:5px;padding:.85rem 1rem;margin:.4rem 0}
+.map-info-card strong{font-family:Lora,Georgia,serif;font-weight:600;font-size:1.1rem}
+.map-info-card .map-source{display:inline-block;color:var(--accent);margin-top:.2rem}
+.map-info-link{color:var(--accent);font-weight:600;font-size:.85rem;white-space:nowrap}
+@media(max-width:620px){.map-viewport{height:390px}.map-zoom-controls{top:9px;right:9px}.map-zoom-controls button{width:40px;height:40px}.map-info-card{align-items:start;flex-direction:column;gap:.5rem}.map-info-link{white-space:normal}.map-legend{font-size:.72rem}}
+.interactive-marker.residence-marker .map-dot{fill:#426876}
+.interactive-marker.residence-marker .map-region-dot{stroke:#426876}
+.map-residence-key{color:#426876}
