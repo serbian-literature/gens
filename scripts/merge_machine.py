@@ -10,6 +10,7 @@ for file in sorted((root.parent/'machine-stage').glob('*batch*.json')):
  if not isinstance(rows,list):continue
  for r in rows:
   i=r.get('id')
+  if r.get('complete') is False or r.get('translation_status')=='abridged':continue
   if i in seen and not any(w.get('id')==i and w.get('translation_type')=='machine' for w in existing):continue
   p=source.get(i)
   if p and p.get('source_status')=='linked_original':continue
