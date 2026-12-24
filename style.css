@@ -142,6 +142,12 @@ body.lyric{--accent:#984239;--accent2:#743831;--soft:#f5eae5}
 
 /* Keep the eight catalogue filters aligned, including length order. */
 #catalogue .controls{grid-template-columns:repeat(4,minmax(0,1fr))}
-#length-sort-note{margin:-.45rem 0 1rem;line-height:1.5}
-#length-sort-note[hidden]{display:none}
 @media(max-width:760px){#catalogue .controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Small, accessible length-order control below the catalogue filters. */
+.catalogue-sort{display:flex;justify-content:flex-end;align-items:center;margin:-.55rem 0 .3rem}
+.length-sort-icon{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px;border:1px solid transparent;background:none;color:var(--muted,#71645a);border-radius:4px;cursor:pointer}
+.length-sort-icon:hover,.length-sort-icon:focus-visible{color:var(--accent,#a34c45);border-color:var(--border,#d9cfc2);outline-offset:2px}
+.length-sort-icon[data-sort-mode=longest],.length-sort-icon[data-sort-mode=shortest]{color:var(--accent,#a34c45)}
+.sort-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(min-width:761px){#catalogue .controls label{grid-column:span 2}}
