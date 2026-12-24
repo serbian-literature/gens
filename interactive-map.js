@@ -6,13 +6,20 @@
   function mount(node,geo,markers,options={}) {
     if(!node||!geo)return;
     const [, ,W,H]=geo.viewBox.split(' ').map(Number),key=options.key||'map';
-    const preferred=options.initial||{x:W*.39,y:H*.32,width:Math.min(W,390)};
+    let preferred=options.initial||{x:W*.39,y:H*.32,width:Math.min(W,390)};
     let camera=cameras.get(key)||{...preferred};
     let selected=null;
     node.innerHTML='';
     const shell=document.createElement('div');shell.className='map-viewport';node.append(shell);
     const svg=create('svg',{class:'interactive-svg',role:'group','aria-label':options.label||'Interactive map',tabindex:'0'});
     shell.append(svg);
+    // Singer map opens on all documented towns, regardless of viewport aspect.
+    if(options.key==='singer' && markers.length){
+      const xs=markers.map(m=>m.xy[0]),ys=markers.map(m=>m.xy[1]);
+      const bounds=svg.getBoundingClientRect(),aspect=Math.max(.4,bounds.width/Math.max(1,bounds.height));
+      preferred={x:(Math.min(...xs)+Math.max(...xs))/2,y:(Math.min(...ys)+Math.max(...ys))/2,width:Math.max(140,Math.max(...xs)-Math.min(...xs)+25,(Math.max(...ys)-Math.min(...ys)+28)*aspect)};
+      if(!cameras.has(key))camera={...preferred};
+    }
     const background=create('rect',{x:0,y:0,width:W,height:H,class:'map-water'});svg.append(background);
     const layer=create('g');svg.append(layer);
     for(const d of geo.land)layer.append(create('path',{d,class:'map-land','fill-rule':'evenodd','vector-effect':'non-scaling-stroke'}));

@@ -10,6 +10,8 @@ ids={p['id'] for p in base}
 seen={norm(p['text']):p['id'] for p in base}
 recover=[]; trans=[]; details={}; rejected=[]; fragments=[]
 p5=load(s/'vol5/poems.json');t5={r['id']:r for r in load(s/'vol5/translations.json')}
+if (s/'vol5-next/poems.json').exists():
+ p5+=load(s/'vol5-next/poems.json');t5.update({r['id']:r for r in load(s/'vol5-next/translations.json')})
 volurls={p['volume']:p['volume_url'] for p in base}
 for file in sorted((s/'vol1').glob('recovery-batch*.json')):
  for r in load(file):
