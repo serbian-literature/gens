@@ -5,21 +5,21 @@
   "source_credit": "Source poems (historical Vuk editions); individual permanent revision links; Wikisource contributors CC BY-SA 4.0. No audio, musical notation or protected contemporary editor remarks reproduced.",
   "scope": "Complete verse body in each source page, not excerpt; historical fragments published by Vuk retained as fragments. Duplicate identical texts grouped by other_catalogue_positions. Ambiguous links excluded or qualified. Original printed notes separated; historical spelling retained.",
   "counts": {
-    "lyric": 1233,
+    "lyric": 1232,
     "epic": 497
   },
-  "total": 1730,
-  "verses": 142288,
+  "total": 1729,
+  "verses": 142272,
   "index_total": 2016,
   "available_source_pages": 1769,
   "missing_source_pages": 247,
-  "excluded_linked_positions": 39,
+  "excluded_linked_positions": 40,
   "by_volume": {
     "1": 633,
     "2": 99,
     "3": 88,
     "4": 64,
-    "5": 600,
+    "5": 599,
     "6": 82,
     "7": 58,
     "8": 74,
@@ -36,5 +36,12 @@
     "8": 74,
     "9": 32
   },
-  "completeness": "This is a substantial initial Vuk Wikisource corpus, not a complete transcription of all printed collections; absent or conflicting links listed in source-index.json and excluded.json. No work counted without actual poetic text."
+  "completeness": "This is a substantial initial Vuk Wikisource corpus, not a complete transcription of all printed collections; absent or conflicting links listed in source-index.json and excluded.json. No work counted without actual poetic text.",
+  "fragments_as_published": [
+    "vuk-2-033",
+    "vuk-8-035",
+    "vuk-8-040",
+    "vuk-8-049",
+    "vuk-9-003"
+  ]
 }

@@ -1,0 +1,1741 @@
+{
+  "methodology_sr": "Само изричите атрибуције у Вуковом предговору или проверљива библиографска потврда. Име певача не подразумева ауторство. Непознате атрибуције нису нагађане.",
+  "methodology_en": "Only explicit attributions in Karadžić’s preface or verifiable bibliographic confirmation are included. Performer does not imply author. Unknown attributions are not inferred.",
+  "singers": [
+    {
+      "id": "tesan-podrugovic",
+      "name_sr": "Тешан Подруговић",
+      "name_en": "Tešan Podrugović",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-3-019",
+        "vuk-2-029",
+        "vuk-2-014",
+        "vuk-2-039",
+        "vuk-2-042",
+        "vuk-2-045",
+        "vuk-2-056",
+        "vuk-2-057",
+        "vuk-2-064",
+        "vuk-2-066",
+        "vuk-2-067",
+        "vuk-2-068",
+        "vuk-2-079",
+        "vuk-2-087",
+        "vuk-2-094",
+        "vuk-3-002",
+        "vuk-3-021",
+        "vuk-3-018",
+        "vuk-3-034",
+        "vuk-3-039",
+        "vuk-3-068",
+        "vuk-4-003"
+      ]
+    },
+    {
+      "id": "filip-visnjic",
+      "name_sr": "Филип Вишњић",
+      "name_en": "Filip Višnjić",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-2-074",
+        "vuk-3-070",
+        "vuk-3-014",
+        "vuk-4-024",
+        "vuk-4-026",
+        "vuk-4-028",
+        "vuk-4-029",
+        "vuk-4-030",
+        "vuk-4-032",
+        "vuk-4-033",
+        "vuk-4-034",
+        "vuk-4-036",
+        "vuk-4-035",
+        "vuk-4-039",
+        "vuk-4-043"
+      ]
+    },
+    {
+      "id": "starac-milija",
+      "name_sr": "Старац Милија",
+      "name_en": "Old Milija",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-2-040",
+        "vuk-2-044",
+        "vuk-3-042"
+      ]
+    },
+    {
+      "id": "starac-rasko",
+      "name_sr": "Старац Рашко",
+      "name_en": "Old Raško",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-2-026",
+        "vuk-2-032",
+        "vuk-2-033",
+        "vuk-2-034",
+        "vuk-2-035",
+        "vuk-3-006",
+        "vuk-3-010",
+        "vuk-3-047",
+        "vuk-3-011",
+        "vuk-4-031"
+      ]
+    },
+    {
+      "id": "stojan-hajduk",
+      "name_sr": "Стојан хајдук",
+      "name_en": "Stojan the Hajduk",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-3-022",
+        "vuk-3-054",
+        "vuk-2-025"
+      ]
+    },
+    {
+      "id": "djura-milutinovic",
+      "name_sr": "Ђура Милутиновић",
+      "name_en": "Đura Milutinović",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-4-002-appendix",
+        "vuk-4-001",
+        "vuk-4-006",
+        "vuk-4-010",
+        "vuk-4-004",
+        "vuk-4-051"
+      ]
+    },
+    {
+      "id": "gaja-balac",
+      "name_sr": "Гаја Балаћ",
+      "name_en": "Gaja Balać",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-2-077",
+        "vuk-3-035",
+        "vuk-3-051",
+        "vuk-3-064",
+        "vuk-3-088",
+        "vuk-3-017"
+      ]
+    },
+    {
+      "id": "slepa-zivana",
+      "name_sr": "Слепа Живана",
+      "name_en": "Blind Živana",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-2-020",
+        "vuk-2-021",
+        "vuk-2-061",
+        "vuk-2-063",
+        "vuk-2-076",
+        "vuk-3-061"
+      ]
+    },
+    {
+      "id": "andjelko-vukovic",
+      "name_sr": "Анђелко Вуковић",
+      "name_en": "Anđelko Vuković",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-3-029",
+        "vuk-3-045",
+        "vuk-3-026",
+        "vuk-4-004-appendix"
+      ]
+    },
+    {
+      "id": "anonymous-bosnian-merchant",
+      "name_sr": "Трговац из Босне (неименован)",
+      "name_en": "Unnamed merchant from Bosnia",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-2-078",
+        "vuk-2-052"
+      ]
+    },
+    {
+      "id": "gruja-meandzic",
+      "name_sr": "Груја Меанџић",
+      "name_en": "Gruja Meandžić",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-2-060",
+        "vuk-2-090",
+        "vuk-3-087"
+      ]
+    },
+    {
+      "id": "filip-boskovic-milovan-musikin",
+      "name_sr": "Филип Бошковић и Милован Мушикин",
+      "name_en": "Filip Bošković and Milovan Mušikin",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-4-049",
+        "vuk-4-050"
+      ]
+    },
+    {
+      "id": "anonymous-rudnik-villager",
+      "name_sr": "Сељак из Рудничке нахије (неименован)",
+      "name_en": "Unnamed villager from the Rudnik district",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-2-065",
+        "vuk-4-046",
+        "vuk-4-040"
+      ]
+    },
+    {
+      "id": "rovo",
+      "name_sr": "Рово",
+      "name_en": "Rovo",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-2-009",
+        "vuk-2-005"
+      ]
+    },
+    {
+      "id": "slepa-stepanija",
+      "name_sr": "Слепа Степанија",
+      "name_en": "Blind Stepanija",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-2-001",
+        "vuk-2-022",
+        "vuk-2-049"
+      ]
+    },
+    {
+      "id": "pavle-iric",
+      "name_sr": "Павле Ирић",
+      "name_en": "Pavle Irić",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-2-080",
+        "vuk-2-086"
+      ]
+    },
+    {
+      "id": "slepa-grgurevci",
+      "name_sr": "Слепица из Гргуреваца",
+      "name_en": "Blind woman from Grgurevci",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-2-046",
+        "vuk-2-053",
+        "vuk-2-051",
+        "vuk-2-069"
+      ]
+    },
+    {
+      "id": "jovan-micic",
+      "name_sr": "Јован Мићић",
+      "name_en": "Jovan Mićić",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-3-028"
+      ]
+    },
+    {
+      "id": "stefan-karadzic",
+      "name_sr": "Стефан Караџић",
+      "name_en": "Stefan Karadžić",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-2-098",
+        "vuk-4-005",
+        "vuk-3-057",
+        "vuk-2-050"
+      ]
+    },
+    {
+      "id": "anonymous-old-woman",
+      "name_sr": "Неименована стара жена",
+      "name_en": "Unnamed elderly woman",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-2-088"
+      ]
+    },
+    {
+      "id": "damljan-dulovic",
+      "name_sr": "Дамљан Дуловић",
+      "name_en": "Damljan Dulović",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-4-007"
+      ]
+    },
+    {
+      "id": "mihailo-marinovic",
+      "name_sr": "Михаило Мариновић",
+      "name_en": "Mihailo Marinović",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-4-057"
+      ]
+    },
+    {
+      "id": "todor-ikov",
+      "name_sr": "Тодор Иков",
+      "name_en": "Todor Ikov",
+      "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+      "poem_ids": [
+        "vuk-4-012",
+        "vuk-4-013",
+        "vuk-4-017",
+        "vuk-4-018",
+        "vuk-4-019",
+        "vuk-4-021",
+        "vuk-4-022",
+        "vuk-4-023"
+      ]
+    }
+  ],
+  "by_poem": {
+    "vuk-3-019": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 3, стр. 100.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Пошетала Ајка Атлагића",
+        "edition_volume": 3,
+        "edition_page": 100,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-029": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 2, стр. 125.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Кад се жени Српски цар Стјепане",
+        "edition_volume": 2,
+        "edition_page": 125,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-014": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 2, стр. 68.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Уранио старац калуђере",
+        "edition_volume": 2,
+        "edition_page": 68,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-039": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 2, стр. 211.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Порануле три Српске војводе",
+        "edition_volume": 2,
+        "edition_page": 211,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-042": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 2, стр. 236.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Или грми ил се земља тресе",
+        "edition_volume": 2,
+        "edition_page": 236,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-045": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 2, стр. 278.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Цар Лазаре сједе за вечеру",
+        "edition_volume": 2,
+        "edition_page": 278,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-056": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 2, стр. 321.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Сједе Марко за вечеру с мајком",
+        "edition_volume": 2,
+        "edition_page": 321,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-057": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 2, стр. 330.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Рано рани Туркиња ђевојка",
+        "edition_volume": 2,
+        "edition_page": 330,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-064": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 2, стр. 365.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Пита мајка Краљевића Марка",
+        "edition_volume": 2,
+        "edition_page": 365,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-066": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 2, стр. 376.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Кулу гради црни Арапине",
+        "edition_volume": 2,
+        "edition_page": 376,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-067": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 2, стр. 390.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Вино пије Муса Арбанаса",
+        "edition_volume": 2,
+        "edition_page": 390,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-068": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 2, стр. 400.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Славу слави Краљевићу Марко",
+        "edition_volume": 2,
+        "edition_page": 400,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-079": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 2, стр. 460.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Кад се жени Смедеревац Ђуро",
+        "edition_volume": 2,
+        "edition_page": 460,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-087": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 2, стр. 505.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Запросио Поповић Стојане",
+        "edition_volume": 2,
+        "edition_page": 505,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-094": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 2, стр. 583.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Пошетао од Будима краљу",
+        "edition_volume": 2,
+        "edition_page": 583,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-3-002": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 3, стр. 1.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Вино пије Новак и Радивој",
+        "edition_volume": 3,
+        "edition_page": 1,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-3-021": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 3, стр. 114.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Још од зоре нема ни помена",
+        "edition_volume": 3,
+        "edition_page": 114,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-3-018": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 3, стр. 92.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Вино пије од Јањока краљу",
+        "edition_volume": 3,
+        "edition_page": 92,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-3-034": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 3, стр. 237.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Књигу пише Новљанин Алија",
+        "edition_volume": 3,
+        "edition_page": 237,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-3-039": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 3, стр. 277.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Још зорица не забијељела",
+        "edition_volume": 3,
+        "edition_page": 277,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-3-068": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 3, стр. 435.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Кад се жени Ришњанин аџија",
+        "edition_volume": 3,
+        "edition_page": 435,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-4-003": [
+      {
+        "singer_id": "tesan-podrugovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак I; књ. 4, стр. 11.",
+        "evidence_sr": "Вук наводи казивача у одељку I предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section I of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Вино пију млади Црногорци",
+        "edition_volume": 4,
+        "edition_page": 11,
+        "additional_source_url": "https://www.kcns.org.rs/agora/tesan-podrugovic-najomiljeniji-vukov-pesnik/"
+      }
+    ],
+    "vuk-2-074": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак II; књ. 2, стр. 430.",
+        "evidence_sr": "Вук наводи казивача у одељку II предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section II of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Поранио Краљевићу Марко",
+        "edition_volume": 2,
+        "edition_page": 430
+      }
+    ],
+    "vuk-3-070": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак II; књ. 3, стр. 449.",
+        "evidence_sr": "Вук наводи казивача у одељку II предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section II of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Књигу пише беже Љубовићу",
+        "edition_volume": 3,
+        "edition_page": 449
+      }
+    ],
+    "vuk-3-014": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак II; књ. 3, стр. 70.",
+        "evidence_sr": "Вук наводи казивача у одељку II предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section II of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Протужило самоуче ђаче",
+        "edition_volume": 3,
+        "edition_page": 70
+      }
+    ],
+    "vuk-4-024": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак II; књ. 4, стр. 117.",
+        "evidence_sr": "Вук наводи казивача у одељку II предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section II of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Боже мили чуда великога",
+        "edition_volume": 4,
+        "edition_page": 117
+      }
+    ],
+    "vuk-4-026": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак II; књ. 4, стр. 149.",
+        "evidence_sr": "Вук наводи казивача у одељку II предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section II of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Полећеше два врана гаврана",
+        "edition_volume": 4,
+        "edition_page": 149
+      }
+    ],
+    "vuk-4-028": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак II; књ. 4, стр. 161.",
+        "evidence_sr": "Вук наводи казивача у одељку II предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section II of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Вино пију три Српске војводе",
+        "edition_volume": 4,
+        "edition_page": 161
+      }
+    ],
+    "vuk-4-029": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак II; књ. 4, стр. 175.",
+        "evidence_sr": "Вук наводи казивача у одељку II предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section II of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Војску купи Кулин капетане",
+        "edition_volume": 4,
+        "edition_page": 175
+      }
+    ],
+    "vuk-4-030": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак II; књ. 4, стр. 186.",
+        "evidence_sr": "Вук наводи казивача у одељку II предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section II of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Полећела два врана гаврана",
+        "edition_volume": 4,
+        "edition_page": 186
+      }
+    ],
+    "vuk-4-032": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак II; књ. 4, стр. 210.",
+        "evidence_sr": "Вук наводи казивача у одељку II предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section II of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Закукала сиња кукавица",
+        "edition_volume": 4,
+        "edition_page": 210
+      }
+    ],
+    "vuk-4-033": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак II; књ. 4, стр. 221.",
+        "evidence_sr": "Вук наводи казивача у одељку II предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section II of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Затјече се паша Али-паша",
+        "edition_volume": 4,
+        "edition_page": 221
+      }
+    ],
+    "vuk-4-034": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак II; књ. 4, стр. 241.",
+        "evidence_sr": "Вук наводи казивача у одељку II предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section II of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Још ни зоре ни бијела дана",
+        "edition_volume": 4,
+        "edition_page": 241
+      }
+    ],
+    "vuk-4-036": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак II; књ. 4, стр. 267.",
+        "evidence_sr": "Вук наводи казивача у одељку II предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section II of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Често књиге земљу прелазише",
+        "edition_volume": 4,
+        "edition_page": 267
+      }
+    ],
+    "vuk-2-040": [
+      {
+        "singer_id": "starac-milija",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак III; књ. 2, стр. 215.",
+        "evidence_sr": "Вук наводи казивача у одељку III предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section III of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Од како је свијет постануо",
+        "edition_volume": 2,
+        "edition_page": 215
+      }
+    ],
+    "vuk-2-044": [
+      {
+        "singer_id": "starac-milija",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак III; књ. 2, стр. 253.",
+        "evidence_sr": "Вук наводи казивача у одељку III предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section III of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Нетко бјеше Страхинићу бане",
+        "edition_volume": 2,
+        "edition_page": 253
+      }
+    ],
+    "vuk-3-042": [
+      {
+        "singer_id": "starac-milija",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак III; књ. 3, стр. 290.",
+        "evidence_sr": "Вук наводи казивача у одељку III предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section III of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Књигу пише Гавран арамбаша",
+        "edition_volume": 3,
+        "edition_page": 290
+      }
+    ],
+    "vuk-2-026": [
+      {
+        "singer_id": "starac-rasko",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак IV; књ. 2, стр. 109.",
+        "evidence_sr": "Вук наводи казивача у одељку IV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section IV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Град градила три брата рођена",
+        "edition_volume": 2,
+        "edition_page": 109
+      }
+    ],
+    "vuk-2-032": [
+      {
+        "singer_id": "starac-rasko",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак IV; књ. 2, стр. 173.",
+        "evidence_sr": "Вук наводи казивача у одељку IV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section IV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Вино пије силан цар Стјепане",
+        "edition_volume": 2,
+        "edition_page": 173
+      }
+    ],
+    "vuk-2-033": [
+      {
+        "singer_id": "starac-rasko",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак IV; књ. 2, стр. 178.",
+        "evidence_sr": "Вук наводи казивача у одељку IV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section IV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Побоље се Српски цар Стјепане",
+        "edition_volume": 2,
+        "edition_page": 178
+      }
+    ],
+    "vuk-2-034": [
+      {
+        "singer_id": "starac-rasko",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак IV; књ. 2, стр. 181.",
+        "evidence_sr": "Вук наводи казивача у одељку IV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section IV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Састала се четири табора",
+        "edition_volume": 2,
+        "edition_page": 181
+      }
+    ],
+    "vuk-2-035": [
+      {
+        "singer_id": "starac-rasko",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак IV; књ. 2, стр. 190.",
+        "evidence_sr": "Вук наводи казивача у одељку IV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section IV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Службу служи славни кнез Лазаре",
+        "edition_volume": 2,
+        "edition_page": 190
+      }
+    ],
+    "vuk-3-006": [
+      {
+        "singer_id": "starac-rasko",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак IV; књ. 3, стр. 23.",
+        "evidence_sr": "Вук наводи казивача у одељку IV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section IV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Вино пије Старина Новаче",
+        "edition_volume": 3,
+        "edition_page": 23
+      }
+    ],
+    "vuk-3-010": [
+      {
+        "singer_id": "starac-rasko",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак IV; књ. 3, стр. 50.",
+        "evidence_sr": "Вук наводи казивача у одељку IV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section IV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Још зорица не забијелила",
+        "edition_volume": 3,
+        "edition_page": 50
+      }
+    ],
+    "vuk-3-047": [
+      {
+        "singer_id": "starac-rasko",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак IV; књ. 3, стр. 322.",
+        "evidence_sr": "Вук наводи казивача у одељку IV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section IV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Још зорица не забијелила",
+        "edition_volume": 3,
+        "edition_page": 322
+      }
+    ],
+    "vuk-3-011": [
+      {
+        "singer_id": "starac-rasko",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак IV; књ. 3, стр. 56.",
+        "evidence_sr": "Вук наводи казивача у одељку IV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section IV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Дозивао царе Сулемане",
+        "edition_volume": 3,
+        "edition_page": 56
+      }
+    ],
+    "vuk-4-031": [
+      {
+        "singer_id": "starac-rasko",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак IV; књ. 4, стр. 195.",
+        "evidence_sr": "Вук наводи казивача у одељку IV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section IV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Знате л браћо јесте л запамтили",
+        "edition_volume": 4,
+        "edition_page": 195
+      }
+    ],
+    "vuk-3-022": [
+      {
+        "singer_id": "stojan-hajduk",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак V; књ. 3, стр. 125.",
+        "evidence_sr": "Вук наводи казивача у одељку V предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section V of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Од како је свијет постануо",
+        "edition_volume": 3,
+        "edition_page": 125
+      }
+    ],
+    "vuk-3-054": [
+      {
+        "singer_id": "stojan-hajduk",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак V; књ. 3, стр. 364.",
+        "evidence_sr": "Вук наводи казивача у одељку V предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section V of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Вино пије тридест капетана",
+        "edition_volume": 3,
+        "edition_page": 364
+      }
+    ],
+    "vuk-2-025": [
+      {
+        "singer_id": "stojan-hajduk",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак V; књ. 2, стр. 98.",
+        "evidence_sr": "Вук наводи казивача у одељку V предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section V of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Књигу пише Жура Вукашине",
+        "edition_volume": 2,
+        "edition_page": 98
+      }
+    ],
+    "vuk-4-002-appendix": [
+      {
+        "singer_id": "djura-milutinovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VI; књ. 4, стр. 489.",
+        "evidence_sr": "Вук наводи казивача у одељку VI предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VI of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Свадила се два брата рођена",
+        "edition_volume": 4,
+        "edition_page": 489
+      }
+    ],
+    "vuk-4-001": [
+      {
+        "singer_id": "djura-milutinovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VI; књ. 4, стр. 1.",
+        "evidence_sr": "Вук наводи казивача у одељку VI предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VI of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Боже мили чуда великога",
+        "edition_volume": 4,
+        "edition_page": 1
+      }
+    ],
+    "vuk-4-006": [
+      {
+        "singer_id": "djura-milutinovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VI; књ. 4, стр. 28.",
+        "evidence_sr": "Вук наводи казивача у одељку VI предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VI of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Паша паде на Дољане равне",
+        "edition_volume": 4,
+        "edition_page": 28
+      }
+    ],
+    "vuk-4-010": [
+      {
+        "singer_id": "djura-milutinovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VI; књ. 4, стр. 62.",
+        "evidence_sr": "Вук наводи казивача у одељку VI предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VI of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Мамут везир вијећ учинио",
+        "edition_volume": 4,
+        "edition_page": 62
+      }
+    ],
+    "vuk-4-004": [
+      {
+        "singer_id": "djura-milutinovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VI; књ. 4, стр. 17.",
+        "evidence_sr": "Вук наводи казивача у одељку VI предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VI of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Процвиљеле три Српске војводе",
+        "edition_volume": 4,
+        "edition_page": 17
+      }
+    ],
+    "vuk-4-051": [
+      {
+        "singer_id": "djura-milutinovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VI; књ. 4, стр. 350.",
+        "evidence_sr": "Вук наводи казивача у одељку VI предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VI of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Књигу пише попе Љешевићу",
+        "edition_volume": 4,
+        "edition_page": 350
+      }
+    ],
+    "vuk-2-077": [
+      {
+        "singer_id": "gaja-balac",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VII; књ. 2, стр. 445.",
+        "evidence_sr": "Вук наводи казивача у одељку VII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Цар честити диван учинио",
+        "edition_volume": 2,
+        "edition_page": 445
+      }
+    ],
+    "vuk-3-035": [
+      {
+        "singer_id": "gaja-balac",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VII; књ. 3, стр. 246.",
+        "evidence_sr": "Вук наводи казивача у одељку VII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Вино пију два Куртића млада",
+        "edition_volume": 3,
+        "edition_page": 246
+      }
+    ],
+    "vuk-3-051": [
+      {
+        "singer_id": "gaja-balac",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VII; књ. 3, стр. 346.",
+        "evidence_sr": "Вук наводи казивача у одељку VII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Мили Боже чуда големога",
+        "edition_volume": 3,
+        "edition_page": 346
+      }
+    ],
+    "vuk-3-064": [
+      {
+        "singer_id": "gaja-balac",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VII; књ. 3, стр. 419.",
+        "evidence_sr": "Вук наводи казивача у одељку VII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Протужило тридест и пет друга",
+        "edition_volume": 3,
+        "edition_page": 419
+      }
+    ],
+    "vuk-3-088": [
+      {
+        "singer_id": "gaja-balac",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VII; књ. 3, стр. 539.",
+        "evidence_sr": "Вук наводи казивача у одељку VII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Полећела два врана гаврана",
+        "edition_volume": 3,
+        "edition_page": 539
+      }
+    ],
+    "vuk-3-017": [
+      {
+        "singer_id": "gaja-balac",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VII; књ. 3, стр. 86.",
+        "evidence_sr": "Вук наводи казивача у одељку VII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Синоћ паша на Језера паде",
+        "edition_volume": 3,
+        "edition_page": 86
+      }
+    ],
+    "vuk-2-020": [
+      {
+        "singer_id": "slepa-zivana",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VIII; књ. 2, стр. 87.",
+        "evidence_sr": "Вук наводи казивача у одељку VIII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VIII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Свеца слави Српски цар Степане",
+        "edition_volume": 2,
+        "edition_page": 87
+      }
+    ],
+    "vuk-2-021": [
+      {
+        "singer_id": "slepa-zivana",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VIII; књ. 2, стр. 89.",
+        "evidence_sr": "Вук наводи казивача у одељку VIII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VIII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Што протужи рано у недељу",
+        "edition_volume": 2,
+        "edition_page": 89
+      }
+    ],
+    "vuk-2-061": [
+      {
+        "singer_id": "slepa-zivana",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VIII; књ. 2, стр. 347.",
+        "evidence_sr": "Вук наводи казивача у одељку VIII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VIII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Појездише до два побратима",
+        "edition_volume": 2,
+        "edition_page": 347
+      }
+    ],
+    "vuk-2-063": [
+      {
+        "singer_id": "slepa-zivana",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VIII; књ. 2, стр. 362.",
+        "evidence_sr": "Вук наводи казивача у одељку VIII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VIII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Шатор пење Краљевићу Марко",
+        "edition_volume": 2,
+        "edition_page": 362
+      }
+    ],
+    "vuk-2-076": [
+      {
+        "singer_id": "slepa-zivana",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VIII; књ. 2, стр. 441.",
+        "evidence_sr": "Вук наводи казивача у одељку VIII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VIII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Служио је Љутица Богдане",
+        "edition_volume": 2,
+        "edition_page": 441
+      }
+    ],
+    "vuk-3-061": [
+      {
+        "singer_id": "slepa-zivana",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак VIII; књ. 3, стр. 410.",
+        "evidence_sr": "Вук наводи казивача у одељку VIII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section VIII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Вино пију шездесет Сењана",
+        "edition_volume": 3,
+        "edition_page": 410
+      }
+    ],
+    "vuk-3-029": [
+      {
+        "singer_id": "andjelko-vukovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак IX; књ. 3, стр. 204.",
+        "evidence_sr": "Вук наводи казивача у одељку IX предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section IX of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Књигу пише од Удбине Панџа",
+        "edition_volume": 3,
+        "edition_page": 204
+      }
+    ],
+    "vuk-3-045": [
+      {
+        "singer_id": "andjelko-vukovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак IX; књ. 3, стр. 312.",
+        "evidence_sr": "Вук наводи казивача у одељку IX предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section IX of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Изгуби се пашина јабука",
+        "edition_volume": 3,
+        "edition_page": 312
+      }
+    ],
+    "vuk-3-026": [
+      {
+        "singer_id": "andjelko-vukovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак IX; књ. 3, стр. 167.",
+        "evidence_sr": "Вук наводи казивача у одељку IX предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section IX of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Вино пију тридесет Сењана",
+        "edition_volume": 3,
+        "edition_page": 167
+      }
+    ],
+    "vuk-4-004-appendix": [
+      {
+        "singer_id": "andjelko-vukovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак IX; књ. 4, стр. 498.",
+        "evidence_sr": "Вук наводи казивача у одељку IX предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section IX of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Фала Богу Фала јединоме",
+        "edition_volume": 4,
+        "edition_page": 498
+      }
+    ],
+    "vuk-2-078": [
+      {
+        "singer_id": "anonymous-bosnian-merchant",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак X; књ. 2, стр. 450.",
+        "evidence_sr": "Вук наводи казивача у одељку X предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section X of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Разбоље се војвода Дојчине",
+        "edition_volume": 2,
+        "edition_page": 450
+      }
+    ],
+    "vuk-2-052": [
+      {
+        "singer_id": "anonymous-bosnian-merchant",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак X; књ. 2, стр. 310.",
+        "evidence_sr": "Вук наводи казивача у одељку X предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section X of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Нешто пишти у Стамболу граду",
+        "edition_volume": 2,
+        "edition_page": 310
+      }
+    ],
+    "vuk-2-060": [
+      {
+        "singer_id": "gruja-meandzic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XI; књ. 2, стр. 345.",
+        "evidence_sr": "Вук наводи казивача у одељку XI предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XI of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Коње јашу до два побратима",
+        "edition_volume": 2,
+        "edition_page": 345
+      }
+    ],
+    "vuk-2-090": [
+      {
+        "singer_id": "gruja-meandzic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XI; књ. 2, стр. 558.",
+        "evidence_sr": "Вук наводи казивача у одељку XI предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XI of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Љуто тужи Ђурађ Чарнојевић",
+        "edition_volume": 2,
+        "edition_page": 558
+      }
+    ],
+    "vuk-3-087": [
+      {
+        "singer_id": "gruja-meandzic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XI; књ. 3, стр. 535.",
+        "evidence_sr": "Вук наводи казивача у одељку XI предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XI of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Пије вино Србин Тукелија",
+        "edition_volume": 3,
+        "edition_page": 535
+      }
+    ],
+    "vuk-4-049": [
+      {
+        "singer_id": "filip-boskovic-milovan-musikin",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XII; књ. 4, стр. 345.",
+        "evidence_sr": "Вук наводи казивача у одељку XII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Бијела је кликовала вила",
+        "edition_volume": 4,
+        "edition_page": 345
+      }
+    ],
+    "vuk-4-050": [
+      {
+        "singer_id": "filip-boskovic-milovan-musikin",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XII; књ. 4, стр. 348.",
+        "evidence_sr": "Вук наводи казивача у одељку XII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Фала Богу Фала јединоме",
+        "edition_volume": 4,
+        "edition_page": 348
+      }
+    ],
+    "vuk-2-065": [
+      {
+        "singer_id": "anonymous-rudnik-villager",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XIII; књ. 2, стр. 368.",
+        "evidence_sr": "Вук наводи казивача у одељку XIII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XIII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Боже мили на свем тебе вала",
+        "edition_volume": 2,
+        "edition_page": 368
+      }
+    ],
+    "vuk-4-046": [
+      {
+        "singer_id": "anonymous-rudnik-villager",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XIII; књ. 4, стр. 326.",
+        "evidence_sr": "Вук наводи казивача у одељку XIII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XIII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Још зорица не забијелила",
+        "edition_volume": 4,
+        "edition_page": 326
+      }
+    ],
+    "vuk-4-040": [
+      {
+        "singer_id": "anonymous-rudnik-villager",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XIII; књ. 4, стр. 288.",
+        "evidence_sr": "Вук наводи казивача у одељку XIII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XIII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Виче вила с Рудничке планине",
+        "edition_volume": 4,
+        "edition_page": 288
+      }
+    ],
+    "vuk-2-009": [
+      {
+        "singer_id": "rovo",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XIV; књ. 2, стр. 33.",
+        "evidence_sr": "Вук наводи казивача у одељку XIV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XIV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Рани мајка девет мили сина",
+        "edition_volume": 2,
+        "edition_page": 33
+      }
+    ],
+    "vuk-2-005": [
+      {
+        "singer_id": "rovo",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XIV; књ. 2, стр. 14.",
+        "evidence_sr": "Вук наводи казивача у одељку XIV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XIV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Два су бора напоредо расла",
+        "edition_volume": 2,
+        "edition_page": 14
+      }
+    ],
+    "vuk-2-001": [
+      {
+        "singer_id": "slepa-stepanija",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XV; књ. 2, стр. 1.",
+        "evidence_sr": "Вук наводи казивача у одељку XV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Мили Боже чуда великога",
+        "edition_volume": 2,
+        "edition_page": 1
+      }
+    ],
+    "vuk-2-022": [
+      {
+        "singer_id": "slepa-stepanija",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XV; књ. 2, стр. 93.",
+        "evidence_sr": "Вук наводи казивача у одељку XV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Боже мили чуда великога",
+        "edition_volume": 2,
+        "edition_page": 93
+      }
+    ],
+    "vuk-2-049": [
+      {
+        "singer_id": "slepa-stepanija",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XV; књ. 2, стр. 297.",
+        "evidence_sr": "Вук наводи казивача у одељку XV предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XV of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Пошетала царица Милица",
+        "edition_volume": 2,
+        "edition_page": 297
+      }
+    ],
+    "vuk-2-080": [
+      {
+        "singer_id": "pavle-iric",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XVI; књ. 2, стр. 469.",
+        "evidence_sr": "Вук наводи казивача у одељку XVI предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XVI of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Пошетала Ђурђева Јерина",
+        "edition_volume": 2,
+        "edition_page": 469
+      }
+    ],
+    "vuk-2-086": [
+      {
+        "singer_id": "pavle-iric",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XVI; књ. 2, стр. 501.",
+        "evidence_sr": "Вук наводи казивача у одељку XVI предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XVI of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Боже мили чуда великога",
+        "edition_volume": 2,
+        "edition_page": 501
+      }
+    ],
+    "vuk-2-046": [
+      {
+        "singer_id": "slepa-grgurevci",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XVII; књ. 2, стр. 286.",
+        "evidence_sr": "Вук наводи казивача у одељку XVII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XVII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Полетио соко тица сива",
+        "edition_volume": 2,
+        "edition_page": 286
+      }
+    ],
+    "vuk-2-053": [
+      {
+        "singer_id": "slepa-grgurevci",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XVII; књ. 2, стр. 314.",
+        "evidence_sr": "Вук наводи казивача у одељку XVII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XVII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Кад Лазару одсекоше главу",
+        "edition_volume": 2,
+        "edition_page": 314
+      }
+    ],
+    "vuk-2-051": [
+      {
+        "singer_id": "slepa-grgurevci",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XVII; књ. 2, стр. 306.",
+        "evidence_sr": "Вук наводи казивача у одељку XVII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XVII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Уранила Косовка девојка",
+        "edition_volume": 2,
+        "edition_page": 306
+      }
+    ],
+    "vuk-2-069": [
+      {
+        "singer_id": "slepa-grgurevci",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XVII; књ. 2, стр. 407.",
+        "evidence_sr": "Вук наводи казивача у одељку XVII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XVII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Поранио Краљевићу Марко",
+        "edition_volume": 2,
+        "edition_page": 407
+      }
+    ],
+    "vuk-3-028": [
+      {
+        "singer_id": "jovan-micic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XVIII; књ. 3, стр. 193.",
+        "evidence_sr": "Вук наводи казивача у одељку XVIII предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XVIII of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Књигу пише Асанагиница",
+        "edition_volume": 3,
+        "edition_page": 193
+      }
+    ],
+    "vuk-2-098": [
+      {
+        "singer_id": "stefan-karadzic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XX; књ. 2, стр. 616.",
+        "evidence_sr": "Вук наводи казивача у одељку XX предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XX of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Мјесец кара звијезду даницу",
+        "edition_volume": 2,
+        "edition_page": 616
+      }
+    ],
+    "vuk-4-005": [
+      {
+        "singer_id": "stefan-karadzic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XX; књ. 4, стр. 22.",
+        "evidence_sr": "Вук наводи казивача у одељку XX предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XX of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Од како је свијет постану",
+        "edition_volume": 4,
+        "edition_page": 22
+      }
+    ],
+    "vuk-2-088": [
+      {
+        "singer_id": "anonymous-old-woman",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XXI; књ. 2, стр. 512.",
+        "evidence_sr": "Вук наводи казивача у одељку XXI предговора, уз почетни стих и упутницу на песму.",
+        "evidence_en": "Karadžić identifies the performer in section XXI of his 1833 preface, with an incipit and a reference to the poem.",
+        "certainty": "documented",
+        "incipit_sr": "Кад се жени Влашићу Радуле",
+        "edition_volume": 2,
+        "edition_page": 512
+      }
+    ],
+    "vuk-3-057": [
+      {
+        "singer_id": "stefan-karadzic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XX.",
+        "evidence_sr": "Вук у одељку XX предговора из 1833. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section XX of the 1833 preface.",
+        "certainty": "documented"
+      }
+    ],
+    "vuk-2-050": [
+      {
+        "singer_id": "stefan-karadzic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1833), Српске народне пјесме IV, државно издање 1896, одељак XX.",
+        "evidence_sr": "Вук у одељку XX предговора из 1833. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section XX of the 1833 preface.",
+        "certainty": "documented"
+      }
+    ],
+    "vuk-4-035": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1862), Српске народне пјесме IV, државно издање 1896, одељак V.",
+        "evidence_sr": "Вук у одељку V предговора из 1862. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section V of the 1862 preface.",
+        "certainty": "documented"
+      }
+    ],
+    "vuk-4-039": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1862), Српске народне пјесме IV, државно издање 1896, одељак V.",
+        "evidence_sr": "Вук у одељку V предговора из 1862. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section V of the 1862 preface.",
+        "certainty": "documented"
+      }
+    ],
+    "vuk-4-043": [
+      {
+        "singer_id": "filip-visnjic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1862), Српске народне пјесме IV, државно издање 1896, одељак V.",
+        "evidence_sr": "Вук у одељку V предговора из 1862. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section V of the 1862 preface.",
+        "certainty": "documented"
+      }
+    ],
+    "vuk-4-007": [
+      {
+        "singer_id": "damljan-dulovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1862), Српске народне пјесме IV, државно издање 1896, одељак II.",
+        "evidence_sr": "Вук у одељку II предговора из 1862. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section II of the 1862 preface.",
+        "certainty": "documented"
+      }
+    ],
+    "vuk-4-057": [
+      {
+        "singer_id": "mihailo-marinovic",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1862), Српске народне пјесме IV, државно издање 1896, одељак II.",
+        "evidence_sr": "Вук у одељку II предговора из 1862. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section II of the 1862 preface.",
+        "certainty": "documented"
+      }
+    ],
+    "vuk-4-012": [
+      {
+        "singer_id": "todor-ikov",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1862), Српске народне пјесме IV, државно издање 1896, одељак IV.",
+        "evidence_sr": "Вук у одељку IV предговора из 1862. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section IV of the 1862 preface.",
+        "certainty": "documented"
+      }
+    ],
+    "vuk-4-013": [
+      {
+        "singer_id": "todor-ikov",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1862), Српске народне пјесме IV, државно издање 1896, одељак IV.",
+        "evidence_sr": "Вук у одељку IV предговора из 1862. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section IV of the 1862 preface.",
+        "certainty": "documented"
+      }
+    ],
+    "vuk-4-017": [
+      {
+        "singer_id": "todor-ikov",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1862), Српске народне пјесме IV, државно издање 1896, одељак IV.",
+        "evidence_sr": "Вук у одељку IV предговора из 1862. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section IV of the 1862 preface.",
+        "certainty": "documented"
+      }
+    ],
+    "vuk-4-018": [
+      {
+        "singer_id": "todor-ikov",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1862), Српске народне пјесме IV, државно издање 1896, одељак IV.",
+        "evidence_sr": "Вук у одељку IV предговора из 1862. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section IV of the 1862 preface.",
+        "certainty": "documented"
+      }
+    ],
+    "vuk-4-019": [
+      {
+        "singer_id": "todor-ikov",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1862), Српске народне пјесме IV, државно издање 1896, одељак IV.",
+        "evidence_sr": "Вук у одељку IV предговора из 1862. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section IV of the 1862 preface.",
+        "certainty": "documented"
+      }
+    ],
+    "vuk-4-021": [
+      {
+        "singer_id": "todor-ikov",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1862), Српске народне пјесме IV, државно издање 1896, одељак IV.",
+        "evidence_sr": "Вук у одељку IV предговора из 1862. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section IV of the 1862 preface.",
+        "certainty": "documented"
+      }
+    ],
+    "vuk-4-022": [
+      {
+        "singer_id": "todor-ikov",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1862), Српске народне пјесме IV, државно издање 1896, одељак IV.",
+        "evidence_sr": "Вук у одељку IV предговора из 1862. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section IV of the 1862 preface.",
+        "certainty": "documented"
+      }
+    ],
+    "vuk-4-023": [
+      {
+        "singer_id": "todor-ikov",
+        "source_url": "https://archive.org/details/srpskenarodnepje04kara",
+        "source_reference": "Вук Стефановић Караџић, Предговор (1862), Српске народне пјесме IV, државно издање 1896, одељак IV.",
+        "evidence_sr": "Вук у одељку IV предговора из 1862. године изричито наводи да је песму забележио од овог казивача.",
+        "evidence_en": "Karadžić explicitly identifies this performer in section IV of the 1862 preface.",
+        "certainty": "documented"
+      }
+    ]
+  },
+  "counts": {
+    "singers": 23,
+    "poems": 112
+  }
+}

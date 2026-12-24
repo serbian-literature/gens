@@ -1,0 +1,130 @@
+[
+  {
+    "id": "fragment-epic-court",
+    "source_id": "car-dusan-dubrovnik",
+    "genre": "epic",
+    "path": "art/fragment-epic-court.jpg",
+    "crop_box_px": [
+      0,
+      150,
+      1920,
+      430
+    ],
+    "source_dimensions_px": [
+      1920,
+      1222
+    ],
+    "width": 1920,
+    "height": 280,
+    "description": "Upper court canopy, landscape and architectural colors",
+    "artist": "Marko Murat",
+    "artist_cyr": "Марко Мурат",
+    "title_sr": "Dolazak cara Dušana u Dubrovnik",
+    "title_cyr": "Долазак цара Душана у Дубровник",
+    "title_en": "Arrival of Emperor Dušan in Dubrovnik",
+    "year": "1900",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3A%D0%A6%D0%B0%D1%80_%D0%94%D1%83%D1%88%D0%B0%D0%BD_%D1%83_%D0%94%D1%83%D0%B1%D1%80%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA%D1%83.jpg",
+    "credit": "National Museum of Serbia",
+    "credit_sr": "Narodni muzej Srbije",
+    "credit_en": "National Museum of Serbia",
+    "license": "Public Domain Mark 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Precisely cropped rectangular fragment of original reproduction; no generated or retouched content."
+  },
+  {
+    "id": "fragment-epic-supper",
+    "source_id": "knezeva-vecera-nm",
+    "genre": "epic",
+    "path": "art/fragment-epic-supper.jpg",
+    "crop_box_px": [
+      230,
+      350,
+      1710,
+      575
+    ],
+    "source_dimensions_px": [
+      1920,
+      1379
+    ],
+    "width": 1480,
+    "height": 225,
+    "description": "Lithographic candlelit room, curtain and warm sepia",
+    "artist": "Adam Stefanović",
+    "artist_cyr": "Адам Стефановић",
+    "title_sr": "Kneževa večera",
+    "title_cyr": "Кнежева вечера",
+    "title_en": "The Prince’s Supper",
+    "year": "19th century",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3AAdam_Stefanovi%C4%87_-_Kne%C5%BEeva_ve%C4%8Dera%2C_XIX_century.jpg",
+    "credit": "National Museum of Serbia",
+    "credit_sr": "Narodni muzej Srbije",
+    "credit_en": "National Museum of Serbia",
+    "license": "Public Domain Mark 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Precisely cropped rectangular fragment of original reproduction; no generated or retouched content."
+  },
+  {
+    "id": "fragment-lyric-orchard",
+    "source_id": "vocnjak",
+    "genre": "lyric",
+    "path": "art/fragment-lyric-orchard.jpg",
+    "crop_box_px": [
+      60,
+      320,
+      1860,
+      610
+    ],
+    "source_dimensions_px": [
+      1920,
+      1591
+    ],
+    "width": 1800,
+    "height": 290,
+    "description": "Trees, houses, orchard brushwork",
+    "artist": "Sava Šumanović",
+    "artist_cyr": "Сава Шумановић",
+    "title_sr": "Voćnjak",
+    "title_cyr": "Воћњак",
+    "title_en": "Orchard",
+    "year": "1928",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3ASava_%C5%A0umanovi%C4%87_-_Vo%C4%87njak_%281928%29.jpg",
+    "credit": "Pavle Beljanski Memorial Collection",
+    "credit_sr": "Spomen-zbirka Pavla Beljanskog",
+    "credit_en": "Pavle Beljanski Memorial Collection",
+    "license": "Public Domain Mark 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Precisely cropped rectangular fragment of original reproduction; no generated or retouched content."
+  },
+  {
+    "id": "fragment-lyric-mulberry",
+    "source_id": "deca-dud",
+    "genre": "lyric",
+    "path": "art/fragment-lyric-mulberry.jpg",
+    "crop_box_px": [
+      20,
+      80,
+      1290,
+      300
+    ],
+    "source_dimensions_px": [
+      1311,
+      1700
+    ],
+    "width": 1270,
+    "height": 220,
+    "description": "Mulberry canopy and green brushwork",
+    "artist": "Uroš Predić",
+    "artist_cyr": "Урош Предић",
+    "title_sr": "Deca pod dudom",
+    "title_cyr": "Деца под дудом",
+    "title_en": "Children under the Mulberry Tree",
+    "year": "1887",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3AUro%C5%A1_Predi%C4%87_-_Deca_pod_dudom%2C_1887.jpg",
+    "credit": "National Museum of Serbia",
+    "credit_sr": "Narodni muzej Srbije",
+    "credit_en": "National Museum of Serbia",
+    "license": "Public Domain Mark 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Precisely cropped rectangular fragment of original reproduction; no generated or retouched content."
+  }
+]
