@@ -25,6 +25,7 @@ tr=existing+added
 with zipfile.ZipFile(corpus/'gens-tekstovi.zip','w',compression=zipfile.ZIP_DEFLATED,compresslevel=7) as z:
  for p in poems:
   if p.get('txt_path'):z.writestr(p['txt_path'],p['text'])
+  if p.get('linked_translation_en'):z.writestr('en/abridged-'+p['id']+'.txt',p['linked_translation_en'])
  for r in tr:
   if r.get('path'):z.writestr(r['path'],r['text'])
  z.writestr('IZVORI.json',json.dumps([{k:v for k,v in p.items() if k!='text'} for p in poems],ensure_ascii=False,separators=(',',':')))
