@@ -10,12 +10,15 @@ for file in sorted((root.parent/'machine-stage').glob('*batch*.json')):
  if not isinstance(rows,list):continue
  for r in rows:
   i=r.get('id')
-  if i in seen:continue
+  if i in seen and not any(w.get('id')==i and w.get('translation_type')=='machine' for w in existing):continue
   p=source.get(i)
   if not p or not r.get('text','').strip() or not r.get('title_en','').strip() or r.get('source_sha256')!=hashlib.sha256(p['text'].encode()).hexdigest():
    rejected.append([file.name,i,'missing or mismatched source']);continue
   r['translator']='ChatGPT';r['translation_type']='machine';r['edition']='English machine translation for GENS';r['year']=2026;r['path']='en/machine-'+i+'.txt';r['category']=p['category'];r['source_url']=p['source_revision_url'];r['sha256']=hashlib.sha256(r['text'].encode()).hexdigest();r['fragment_as_published']=i in json.loads((corpus/'manifest.json').read_text()).get('fragments_as_published',[])
-  added.append(r);seen.add(i)
+  if i in seen:
+   for ix,w in enumerate(existing):
+    if w.get('id')==i and w.get('translation_type')=='machine':existing[ix]=r;break
+  else:added.append(r);seen.add(i)
 tr=existing+added
 (corpus/'translations.json').write_text(json.dumps(tr,ensure_ascii=False,separators=(',',':'))+'\n')
 with zipfile.ZipFile(corpus/'gens-tekstovi.zip','w',compression=zipfile.ZIP_DEFLATED,compresslevel=7) as z:
