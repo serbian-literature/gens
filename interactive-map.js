@@ -34,16 +34,21 @@
       const k=[Math.round(m.xy[0]*2)/2,Math.round(m.xy[1]*2)/2].join(',');
       if(!grouped.has(k))grouped.set(k,[]);grouped.get(k).push(m);
     }
+    // Use one count per record in each coincident group; a singer can have several source-location records at the same point.
+    const groupCount=group=>[...new Map(group.map(m=>[m.id,Math.max(0,Number(m.count)||0)])).values()].reduce((a,b)=>a+b,0);
+    const maxCount=Math.max(1,...[...grouped.values()].map(groupCount));
     for(const group of grouped.values()){
-      const m=group[0],anchor=create('g',{class:'interactive-marker'+(group.every(x=>x.residence)?' residence-marker':''),tabindex:'0',role:'button','aria-label':group.map(x=>x.label).join('; ')});
+      const m=group[0],count=groupCount(group),radius=Math.max(3.7,18*Math.sqrt(count/maxCount));
+      const countText=options.countLabel?options.countLabel(count):String(count);
+      const anchor=create('g',{class:'interactive-marker'+(group.every(x=>x.residence)?' residence-marker':''),tabindex:'0',role:'button','aria-label':group.map(x=>x.label).join('; ')+' — '+countText,'data-count':count,'data-radius':radius});
       anchor.setAttribute('transform',`translate(${m.xy[0]} ${m.xy[1]})`);
       const glyph=create('g',{class:'marker-glyph'});
-      const title=create('title');title.textContent=group.map(x=>x.label).join('; ');anchor.append(title,glyph);
-      glyph.append(create('circle',{r:13,class:'marker-hit',fill:'transparent'}));
-      if(group.every(x=>x.approx))glyph.append(create('path',{d:'M0 -6 L6 0 L0 6 L-6 0 Z',class:'map-region-dot','vector-effect':'non-scaling-stroke'}));
-      else glyph.append(create('circle',{r:5.4,class:'map-dot','vector-effect':'non-scaling-stroke'}));
-      const label=create('text',{x:9,y:-8,class:'interactive-map-label'});
-      label.textContent=group.length>1?(m.placeLabel||m.name)+' · '+group.length:(m.shortLabel||m.name);
+      const title=create('title');title.textContent=group.map(x=>x.label).join('; ')+(group.length>1?' — '+countText:'');anchor.append(title,glyph);
+      glyph.append(create('circle',{r:Math.max(13,radius+4),class:'marker-hit',fill:'transparent'}));
+      if(group.every(x=>x.approx))glyph.append(create('path',{d:`M0 -${radius*1.2} L${radius*1.2} 0 L0 ${radius*1.2} L-${radius*1.2} 0 Z`,class:'map-region-dot','vector-effect':'non-scaling-stroke'}));
+      else glyph.append(create('circle',{r:radius,class:'map-dot','vector-effect':'non-scaling-stroke'}));
+      const label=create('text',{x:Math.max(radius+4,9),y:-Math.max(radius*.65,8),class:'interactive-map-label'});
+      label.textContent=group.length>1?(m.placeLabel||m.name)+' · '+count:(m.shortLabel||m.name);
       glyph.append(label);markerLayer.append(anchor);points.push({anchor,glyph,label,group,major:group.some(x=>x.major)});
       const select=()=>{selected=group;updateSelection();options.onSelect?.(group);};
       anchor.addEventListener('click',e=>{if(suppressClick){e.preventDefault();return;}e.stopPropagation();select()});
