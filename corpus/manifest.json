@@ -1240,5 +1240,13 @@
     "sanu-00165",
     "sanu-00166",
     "sanu-00556"
-  ]
+  ],
+  "tale_counts": {
+    "witnesses": 123,
+    "groups": 111,
+    "english_renditions": 15,
+    "source_only": 108,
+    "atu_mapped": 10,
+    "textual_motif_links": 8
+  }
 }
