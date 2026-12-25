@@ -146,9 +146,6 @@ body.lyric{--accent:#984239;--accent2:#743831;--soft:#f5eae5}
 
 /* Small, accessible length-order control below the catalogue filters. */
 .catalogue-sort{display:flex;justify-content:flex-end;align-items:center;margin:-.55rem 0 .3rem}
-.length-sort-icon{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px;border:1px solid transparent;background:none;color:var(--muted,#71645a);border-radius:4px;cursor:pointer}
-.length-sort-icon:hover,.length-sort-icon:focus-visible{color:var(--accent,#a34c45);border-color:var(--border,#d9cfc2);outline-offset:2px}
-.length-sort-icon[data-sort-mode=longest],.length-sort-icon[data-sort-mode=shortest]{color:var(--accent,#a34c45)}
 .sort-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(min-width:761px){#catalogue .controls label{grid-column:span 2}}
 
@@ -388,3 +385,11 @@ body.lyric{--accent:#984239;--accent2:#743831;--soft:#f5eae5}
 .character-verses details[open] .char-action span:first-child,.character-verses details:not([open]) .char-action span+span{display:none}
 .character-page .epithets>.expression-card:only-of-type{grid-column:1/-1}
 .character-page .expression-card:has(+.char-key):first-child{grid-column:1/-1}
+
+/* Native sort menu: opening the control does not change the order. */
+.length-sort-control{position:relative;display:inline-flex;align-items:center;min-width:0;max-width:100%;color:var(--muted,#71645a);margin:0}
+.length-sort-control #length-sort-icon{position:absolute;z-index:1;left:.55rem;top:50%;transform:translateY(-50%);display:flex;pointer-events:none;line-height:0}
+.length-sort-control select{font:inherit;color:inherit;box-sizing:border-box;min-height:44px;max-width:100%;padding:.5rem .8rem .5rem 2.35rem;border:1px solid var(--border,#d9cfc2);border-radius:4px;background:var(--paper,#f7f2e7);cursor:pointer}
+.length-sort-control select:hover,.length-sort-control select:focus-visible,.length-sort-control select[data-sort-mode=longest],.length-sort-control select[data-sort-mode=shortest]{color:var(--accent,#a34c45)}
+.length-sort-control select:focus-visible{outline:2px solid var(--accent,#a34c45);outline-offset:2px}
+@media(max-width:650px){.length-sort-control{max-width:100%}.length-sort-control select{max-width:100%;font-size:.86rem}}
