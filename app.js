@@ -250,20 +250,31 @@ function hero(){return '<section class="hero"><div><div class="eyebrow">'+t('К�
 function genreButton(g,img){return '<button class="genre" data-genre="'+g+'" aria-pressed="'+(state.genre===g)+'"><img src="'+esc(art(img)?.path||'')+'" alt=""><div><h3>'+label(g)+'</h3></div></button>'}
 // The archive names informants independently of the Vuk singer authority list.
 // Keep joint credits together and do not infer identities from collectors or titles.
-function recordedCredit(p){
- if(p.id==='vuk-5-665')return 'Симана Пиштеље'; // First note to Несретни сватови.
+const confirmedAdditionalInformants=new Set(['Стана М. Ћулибрк','Мара И. Грбић','Јела Несторовић','Вукица Ковачевић','Руја Мићић','Софија Солдо','Часлав Лазаревић','Ана Јосић','Тонка Панић']);
+function recordedCredits(p){
+ if(p.id==='vuk-5-665')return ['Симана Пиштеље']; // First note to Несретни сватови.
  const raw=(p.source_metadata?.['Казивач']||'').trim();
- if(raw) return raw.split(/[,;]/)[0].replace(/\s+/g,' ').trim().replace(/\.$/,'');
- return (p.source_metadata?.['Казивач према извору']||'').trim();
+ if(!raw){const s=(p.source_metadata?.['Казивач према извору']||'').trim();return s?[s]:[]}
+ const segments=raw.split(';'),head=s=>s.split(',')[0].replace(/\s+/g,' ').trim().replace(/\.$/,'');
+ const first=head(segments[0]);
+ const directSplits={
+  'Бригадирке Кикиндско-кнежевачке бригаде: Зора Трепић':['Зора Трепић'],
+  'Стана Јапунџић и Милица Шкрбић':['Стана Јапунџић','Милица Шкрбић'],
+  'Дара Аџић и Стоја':['Дара Аџић','Стоја']
+ };
+ const names=[...(directSplits[first]||[first]),...segments.slice(1).map(head).filter(n=>confirmedAdditionalInformants.has(n))];
+ if(first==='Рацковић Ружа'&&segments[0].includes('Петровић Јованка, Ђукић Савка'))names.push('Петровић Јованка','Ђукић Савка');
+ return [...new Set(names.filter(Boolean))];
 }
+function recordedCredit(p){return recordedCredits(p).join('; ')}
 function lyricCredit(p){return p.category==='lyric'?recordedCredit(p):''}
 function creditLabel(s){return en()?translit(s):sr(s)}
 function creditLine(p){
- const name=recordedCredit(p);
- return name?'<div class="small narrator">'+t('Казивач','Informant')+' · '+esc(creditLabel(name))+'</div>':'';
+ const names=recordedCredits(p);
+ return names.length?'<div class="small narrator">'+(names.length>1?t('Казивачи','Informants'):t('Казивач','Informant'))+' · '+esc(names.map(creditLabel).join('; '))+'</div>':'';
 }
 function performerMatches(p){
- return !state.singer||(state.singer.startsWith('record:')?recordedCredit(p)===state.singer.slice(7):singerFor(p).some(x=>x.singer_id===state.singer));
+ return !state.singer||(state.singer.startsWith('record:')?recordedCredits(p).includes(state.singer.slice(7)):singerFor(p).some(x=>x.singer_id===state.singer));
 }
 function refreshPerformers(){
  const select=$('#singer-filter'),lyric=state.genre==='lyric',options=new Map();
@@ -272,11 +283,11 @@ function refreshPerformers(){
   if(p.category!==state.genre||!sourceMatches(p)||!volumeMatches(p))continue;
   if(lyric){
    if(state.lyricType&&lyricTypeFor(p)!==state.lyricType)continue;
-   const key=recordedCredit(p);if(key)options.set('record:'+key,creditLabel(key));
+   for(const key of recordedCredits(p))options.set('record:'+key,creditLabel(key));
   }else{
    if(state.cycle&&cycleFor(p)?.cycle!==state.cycle)continue;
    const known=singerFor(p);for(const {singer_id:id} of known)if(epicNames.has(id))options.set(id,epicNames.get(id));
-   const key=recordedCredit(p);if(key&&!known.length)options.set('record:'+key,creditLabel(key));
+   if(!known.length)for(const key of recordedCredits(p))options.set('record:'+key,creditLabel(key));
   }
  }
  if(!options.has(state.singer))state.singer='';
@@ -417,9 +428,9 @@ function annotatedLine(l){
  }).join('');
 }
 function witnesses(p,raw=false){
- const credit=recordedCredit(p);
+ const credits=recordedCredits(p);
  const named=singerFor(p).map(x=>singerData.singers.find(s=>s.id===x.singer_id)).filter(Boolean).map(s=>raw?s.name_sr:singerName(s));
- return named.length?named:credit?[raw?credit:en()?translit(credit):sr(credit)]:[];
+ return named.length?named:credits.map(credit=>raw?credit:en()?translit(credit):sr(credit));
 }
 const recordSite=p=>p.source_metadata?.['Место и време бележења']||'';
 const verseURL=(p,n)=>location.origin+location.pathname+'#delo/'+p.id+(n?'/'+n:'');
