@@ -110,27 +110,34 @@ function meterName(k){
 }
 const meterCompare=(a,b)=>(parseInt(a)||1e4)-(parseInt(b)||1e4)||a.localeCompare(b);
 function verseAnalysis(p,collect){
- if(!collect&&meterCache.has(p))return meterCache.get(p);
- const counts=new Map();let total=0;
+ if(meterCache.has(p)){
+  const cached=meterCache.get(p);
+  if(collect)for(const [terms,k,line,i] of cached.samples)collect(terms.split(' '),k,line,i,terms);
+  return cached;
+ }
+ const samples=[];
+ const counts=new Map(),first=new Map();let total=0;
  if(verseSource(p))p.text.split('\n').forEach((raw,i)=>{
   const line=raw.replace(/\[[^\]]*\]/g,' ').replace(/\s+/g,' ').trim();
   const words=line.normalize('NFD').replace(/[\u0300\u0301\u0304\u030f\u0311]/g,'').normalize('NFC').toLowerCase().replace(/[’'‘ʼ]/gu,'').match(/\p{L}+/gu);
   if(!words)return;
   const key=measureLine(words);if(key==='0')return;
-  total++;counts.set(key,(counts.get(key)||0)+1);
-  if(collect)collect(words,key,line,i+1);
+  if(!first.has(key))first.set(key,i+1);total++;counts.set(key,(counts.get(key)||0)+1);
+  const phrase=words.join(' ');
+  samples.push([phrase,key,line,i+1]);
+  if(collect)collect(words,key,line,i+1,phrase);
  });
  const ranked=[...counts].sort((a,b)=>b[1]-a[1]||meterCompare(a[0],b[0]));
  const dominant=!total?'unknown':ranked[0][1]===ranked[1]?.[1]?'mixed':ranked[0][0];
  const variation=total?1-ranked.reduce((s,[,n])=>s+(n/total)**2,0):0;
- const result={p,dominant,ranked,total,variation};
+ const result={p,dominant,ranked,total,variation,first,samples};
  meterCache.set(p,result);return result;
 }
-function meterControls(){
- if(state.genre!=='epic')return '';
- const types=[...new Set(poems.filter(p=>p.category==='epic').map(p=>verseAnalysis(p).dominant))].sort(meterCompare);
+function meterControls(stats=false){
+ if(!stats&&state.genre!=='epic')return '';
+ const types=[...new Set(poems.filter(p=>p.category===state.genre).map(p=>verseAnalysis(p).dominant))].sort(meterCompare);
  const optionMeter=(v,name,sel)=>'<option value="'+v+'" '+(sel===v?'selected':'')+'>'+esc(name)+'</option>';
- return '<div class="meter-tools"><label>'+t('Преовлађујући стих','Dominant metre')+'<select id="meter-choice">'+optionMeter('',t('Сви типови','All metres'),meterChoice)+types.map(k=>optionMeter(k,meterName(k),meterChoice)).join('')+'</select></label><label>'+t('Редослед','Order')+'<select id="meter-order">'+[['','Подразумевани','Default'],['up','Број слогова ↑','Syllables ↑'],['down','Број слогова ↓','Syllables ↓']].map(([v,s,e])=>optionMeter(v,t(s,e),meterOrder)).join('')+'</select></label><a href="#stihovi">'+t('Статистика стихова','Verse statistics')+' →</a></div>';
+ return '<div class="meter-tools"><label>'+t('Преовлађујући стих','Dominant metre')+'<select id="meter-choice">'+optionMeter('',t('Сви типови','All metres'),meterChoice)+types.map(k=>optionMeter(k,meterName(k),meterChoice)).join('')+'</select></label>'+(stats?'':('<label>'+t('Редослед','Order')+'<select id="meter-order">'+[['','Подразумевани','Default'],['up','Број слогова ↑','Syllables ↑'],['down','Број слогова ↓','Syllables ↓']].map(([v,s,e])=>optionMeter(v,t(s,e),meterOrder)).join('')+'</select></label><a href="#stihovi">'+t('Статистика стихова','Verse statistics')+' →</a>'))+'</div>';
 }
 function bindMeters(){
  if(!$('#meter-choice'))return;
@@ -147,16 +154,20 @@ function arrangeMeters(rows){
  return rows;
 }
 function corpusVerses(genre){
- if(verseStats.has(genre))return verseStats.get(genre);
- const local=poems.filter(p=>p.category===genre),records=groupRows(local.filter(verseSource)),words=new Map(),meters=new Map(),lines=new Map(),works=[];
+ const matches=filteredPoems();
+ const local=groupRows(matches).filter(p=>!meterChoice||verseAnalysis(p).dominant===meterChoice);
+ const records=meterChoice?local.filter(verseSource):groupRows(matches.filter(verseSource));
+ const signature=local.length+':'+records.map(p=>p.id).join('|');
+ if(verseStats.get(genre)?.signature===signature)return verseStats.get(genre);
+ const words=new Map(),meters=new Map(),lines=new Map(),works=[];
  const inc=(map,k)=>map.set(k,(map.get(k)||0)+1);
  let total=0,tokens=0;
  for(const p of records){
-  const data=verseAnalysis(p,(terms,k,line,i)=>{
+  const data=verseAnalysis(p,(terms,k,line,i,normalized)=>{
    total++;inc(meters,k);
    for(const w of terms){inc(words,w);tokens++}
    if(genre!=='epic')return;
-   const normalized=terms.join(' ');
+
    if(!lines.has(normalized))lines.set(normalized,{line,count:0,refs:[]});
    const row=lines.get(normalized);row.count++;
    if(row.refs.at(-1)?.[0]!==p)row.refs.push([p,i]);
@@ -164,7 +175,7 @@ function corpusVerses(genre){
   if(data.total)works.push(data);
  }
  const desc=(a,b)=>b[1]-a[1];
- const out={catalogue:groupRows(local).length,n:works.length,total,tokens,words:[...words].sort(desc),meters:[...meters].sort(desc),
+ const out={works,signature,catalogue:local.length,n:works.length,total,tokens,words:[...words].sort(desc),meters:[...meters].sort(desc),
  lines:[...lines.values()].filter(x=>x.count>1).sort((a,b)=>b.count-a.count||b.refs.length-a.refs.length).slice(0,50),
  variance:works.filter(r=>r.total>=20).sort((a,b)=>b.variation-a.variation||b.total-a.total).slice(0,20)};
  verseStats.set(genre,out);return out;
@@ -172,22 +183,43 @@ function corpusVerses(genre){
 const versePct=x=>new Intl.NumberFormat(en()?'en-GB':'sr-RS',{style:'percent',maximumFractionDigits:2}).format(x);
 const verseText=s=>esc(en()?translit(s):sr(s));
 function rankList(items,limit=10){
+ if(!items.length)return '<p class="small">'+t('Нема резултата за овај избор.','No results for this selection.')+'</p>';
  const list=(arr,start)=>'<ol start="'+start+'">'+arr.join('')+'</ol>';
  return list(items.slice(0,limit),1)+(items.length>limit?'<details><summary>'+t('Прикажи још','Show more')+' · '+(items.length-limit)+'</summary>'+list(items.slice(limit),limit+1)+'</details>':'');
 }
 function showVerses(){
+ const g=state.genre;
+ main.innerHTML='<section class="verse-page"><div class="eyebrow">GENS</div><h1>'+t('Стихови','Verse')+'</h1><div class="verse-switch">'+['epic','lyric'].map(k=>'<button data-verse="'+k+'" aria-pressed="'+(k===g)+'">'+label(k)+'</button>').join('')+'</div><div id="catalogue">'+poemFilters()+'<div class="stat-tools">'+meterControls(true)+'<button id="clear-verse">'+t('Поништи филтере','Reset filters')+'</button></div></div><div id="verse-results"></div></section>';
+ const host=$('#verse-results');let timer;
+ const refresh=delay=>{
+  clearTimeout(timer);
+  const update=()=>{if(host.isConnected)drawVerses()};
+  if(delay)timer=setTimeout(update,220);else update();
+ };
+ bindPoemFilters(refresh);
+ $('#meter-choice').onchange=e=>{meterChoice=e.target.value;state.page=1;refresh()};
+ $('#clear-verse').onclick=()=>{resetPoemFilters();showVerses()};
+ main.querySelectorAll('[data-verse]').forEach(b=>b.onclick=()=>{
+  if(state.genre===b.dataset.verse)return;
+  resetPoemFilters();state.genre=b.dataset.verse;localStorage.setItem('gens-genre',state.genre);render()
+ });
+ drawVerses();
+}
+function drawVerses(){
  const g=state.genre,epic=g==='epic',s=corpusVerses(g);
+ if(!s.total){
+  $('#verse-results').innerHTML='<p class="verse-total" role="status">'+poemCount(s.catalogue)+' · '+t('Нема доступних стихова за овај избор.','No available lines for these filters.')+'</p>';return
+ }
  const box=(h,body,full='')=>'<section class="verse-box '+full+'"><h2>'+h+'</h2>'+body+'</section>';
- const chart=box(t('Учесталост типова стиха','Metre frequencies'),s.meters.map(([k,n])=>'<div class="meter-row"><span>'+meterName(k)+'</span><span class="meter-track"><i style="width:'+100*n/s.meters[0][1]+'%"></i></span><b>'+fmt(n)+' · '+versePct(n/s.total)+'</b></div>').map((x,i)=>i===8?'<details><summary>'+t('Остали типови','Other metres')+'</summary>'+x:x).join('')+(s.meters.length>8?'</details>':''));
+ const chart=box(t('Учесталост типова стиха','Metre frequencies'),metreRows(s));
  const words=box(t('Најчешће речи','Most frequent words'),'<label class="word-size"><input type="checkbox" id="word-size" '+(longWords?'checked':'')+'> '+t('Само речи од најмање 4 слова','Only words of 4 or more letters')+'</label><div id="word-list"></div>');
  const wordList=()=>rankList(s.words.filter(([word])=>!longWords||word.length>=4).slice(0,100).map(([word,n])=>'<li><b>'+fmt(n)+'</b>'+verseText(word)+'</li>'),10);
  const lines=epic?box(t('Најчешћи стихови','Most frequent lines'),rankList(s.lines.map(x=>'<li><details><summary><b>'+fmt(x.count)+'</b>'+verseText(x.line)+'</summary><p>'+poemCount(x.refs.length)+'</p>'+x.refs.map(([p,i])=>'<a href="'+poemURL(p)+'/'+i+'">'+esc(poemTitle(p))+' · '+t('стих ','line ')+i+' ↗</a>').join('')+'</details></li>'))):'';
  const varied=epic?box(t('Песме са највећом разноликошћу стиха','Poems with the most varied metres'),'<p>'+t('Удео парова различитог типа при два независна избора стиха. Укључене су песме са бар 20 стихова.','Chance that two independently sampled lines have different metres. Poems with at least 20 lines.')+'</p>'+rankList(s.variance.map(r=>'<li><b>'+versePct(r.variation)+'</b><a href="'+poemURL(r.p)+'">'+esc(poemTitle(r.p))+'</a><small>'+verseCount(r.total)+' · '+r.ranked.slice(0,2).map(([k,n])=>meterName(k)+' ('+fmt(n)+')').join(' · ')+'</small></li>'))):'';
- main.innerHTML='<section class="verse-page"><div class="eyebrow">GENS</div><h1>'+t('Стихови','Verse')+'</h1><div class="verse-switch">'+['epic','lyric'].map(k=>'<button data-verse="'+k+'" aria-pressed="'+(k===g)+'">'+label(k)+'</button>').join('')+'</div><p class="verse-total">'+t('Обухват','Coverage')+' · '+fmt(s.n)+' / '+poemCount(s.catalogue)+' · '+verseCount(s.total)+' · '+countLabel(s.tokens,'реч','речи','речи','word','words')+'</p><details class="verse-method"><summary>'+t('Како су бројани стихови и речи?','How are lines and words counted?')+'</summary><p>'+t('По један доступан изворни текст по песми, без дуплих варијанти, описа и превода. Сва понављања се рачунају, укључујући припеве. Занемарују се величина слова и интерпункција. Падежни облици се броје засебно.','One available original per poem. Alternate copies, descriptions and translations are excluded. Repeats and refrains count. Case and punctuation are ignored, inflected forms count separately.')+'</p><p>'+t('Тип стиха је процена према броју самогласника, слоготворном р и границама речи. Граница после четвртог слога указује на могућу цезуру 4 + 6 или 4 + 4. Изговор, акценат и припев могу променити резултат. У каталогу је наведен најчешћи тип, а при изједначењу мешовити стих.','Metre is estimated from vowels, syllabic r and word boundaries. A break after four syllables suggests 4 + 6 or 4 + 4. Pronunciation, stress and refrains may affect results. The catalogue uses the most frequent type and marks ties as mixed.')+'</p></details><div class="verse-grid">'+chart+words+lines+varied+'</div></section>';
+ $('#verse-results').innerHTML='<p class="verse-total" aria-live="polite">'+t('Обухват','Coverage')+' · '+fmt(s.n)+' / '+poemCount(s.catalogue)+' · '+verseCount(s.total)+' · '+countLabel(s.tokens,'реч','речи','речи','word','words')+'</p><details class="verse-method"><summary>'+t('Како су бројани стихови и речи?','How are lines and words counted?')+'</summary><p>'+t('По један доступан изворни текст по песми, без дуплих варијанти, описа и превода. Сва понављања се рачунају, укључујући припеве. Занемарују се величина слова и интерпункција. Падежни облици се броје засебно.','One available original per poem. Alternate copies, descriptions and translations are excluded. Repeats and refrains count. Case and punctuation are ignored, inflected forms count separately.')+'</p><p>'+t('Тип стиха је процена према броју самогласника, слоготворном р и границама речи. Граница после четвртог слога указује на могућу цезуру 4 + 6 или 4 + 4. Изговор, акценат и припев могу променити резултат. У каталогу је наведен најчешћи тип, а при изједначењу мешовити стих.','Metre is estimated from vowels, syllabic r and word boundaries. A break after four syllables suggests 4 + 6 or 4 + 4. Pronunciation, stress and refrains may affect results. The catalogue uses the most frequent type and marks ties as mixed.')+'</p></details><div class="verse-grid">'+chart+words+lines+varied+'</div>';
+ bindMetreRows(s);
  $('#word-list').innerHTML=wordList();$('#word-size').onchange=e=>{longWords=e.target.checked;$('#word-list').innerHTML=wordList()};
- main.querySelectorAll('[data-verse]').forEach(b=>b.onclick=()=>{state.genre=b.dataset.verse;localStorage.setItem('gens-genre',state.genre);state.page=1;render()});
 }
-
 const verseLengths=new WeakMap();
 function availableVerseCount(p){if(verseLengths.has(p))return verseLengths.get(p);const n=!verseSource(p)?null:p.text.split('\n').filter(line=>/[\p{L}\p{N}]/u.test(line)).length;const count=n>0?n:null;verseLengths.set(p,count);return count}
 function lengthLabel(p){const n=availableVerseCount(p);return n===null?t('Број стихова није утврђен','Verse count not verified'):verseCount(n)}
@@ -270,11 +302,55 @@ function guideIndex(r){
  const notes={likovi:['Преглед обухвата изабране ликове. Имена тражимо у различитим падежима и проверавамо контекст. Имењаци и посредни помени остају извор грешке. Епски лик није биографија историјске особе.','Selected characters indexed by name forms and context. Namesakes and indirect references remain uncertain. Epic characters are distinct from historical persons.'],mesta:['Места се издвајају из стихова. Карта обухвата само лоциране називе. Место радње и место бележења могу се разликовати.','Names come from verses. Only located places appear on the map. The setting may differ from the recording site.'],pevaci:['Именик обухвата документоване атрибуције из Вукових збирки. Казивачи теренских записа доступни су у филтеру лирских песама.','This directory covers documented Vuk attributions. Field informants appear in the lyric filter.'],sakupljaci:['Имена преузимамо из издања и архивских описа. Подаци о приређивачу не потврђују ко је забележио сваки стих.','Names follow editions and archive descriptions. An editor need not have recorded every verse.']};
  if(notes[r])main.querySelector('h1')?.insertAdjacentHTML('afterend','<p class="small">'+t(...notes[r])+'</p>');
 }
-function showWorks(){const ep=groupRows(poems.filter(p=>p.category==='epic')).length,ly=groupRows(poems.filter(p=>p.category==='lyric')).length;main.innerHTML=hero()+'<div class="genres">'+genreButton('epic','kosovka')+genreButton('lyric','devojka-kanarinac')+'</div><div class="stats">'+[[groupRows(poems).length,t('Песме','Poems')],[poems.length,t('Текстови и варијанте','Texts and variants')],[ep,t('Епске','Epic')],[ly,t('Лирске','Lyric')],[trById.size,t('Потпуни преводи','Complete translations')]].map(([n,l])=>'<div class="stat"><strong>'+fmt(n)+'</strong><small>'+l+'</small></div>').join('')+'</div>'+gensScope(ep,ly)+'<section id="catalogue"><div class="section-head"><h2>'+label(state.genre)+'</h2><span class="small" id="work-count"></span></div><div class="controls poem-controls"><div class="poem-query"><input id="search" type="search" placeholder="'+t('Претражите песме…','Search poems…')+'" aria-label="'+t('Претрага','Search')+'" value="'+esc(state.query)+'"><select id="scope" aria-label="'+t('Област претраге','Search field')+'"><option value="title">'+t('Наслов','Title')+'</option><option value="text">'+t('Наслов и стихови','Title and verses')+'</option></select></div>'+'<select hidden id="volume"  aria-label="'+t('Књига','Volume')+'"><option value="">'+t('Све књиге','All volumes')+'</option>'+[...new Set(poems.filter(p=>p.category===state.genre&&sourceCollection(p)==='vuk').map(p=>sourcePosition(p).volume))].sort((a,b)=>a-b).map(n=>'<option value="'+n+'">'+esc(volLabel(n))+'</option>').join('')+'</select><input id="catalogue-no" hidden type="search" inputmode="numeric" pattern="[0-9]*" placeholder="'+t('Број песме','Poem number')+'" aria-label="'+t('Број песме у књизи','Poem number within volume')+'"><select id="source-filter"  aria-label="'+t('Извор','Source')+'">'+sourceOptions()+'</select><select id="cycle-filter" aria-label="'+(state.genre==='lyric'?t('Тип лирске песме','Lyric type'):t('Циклус','Cycle'))+'">'+genreFilterOptions(state.genre==='lyric')+'</select><select id="singer-filter" hidden></select><label><input type="checkbox" id="translated" '+(state.onlyTranslated?'checked':'')+'> '+t('С преводом','With translation')+'</label></div><div class="catalogue-sort">'+meterControls()+'<button type="button" id="length-sort" class="length-sort-icon"></button><span id="length-sort-status" class="sort-sr-only" role="status" aria-live="polite"></span></div><div id="work-list" class="works"></div><div id="pagination" class="pagination"></div></section>'+homeGallery();
-adjustVolume();refreshPerformers();bindMeters();
-$('#catalogue-no').oninput=e=>{state.catalogueNo=e.target.value.trim();state.page=1;listWorks()};
-$('#scope').value=state.scope;updateSortIcon();$('#length-sort').onclick=()=>{meterOrder='';if($('#meter-order'))$('#meter-order').value='';state.sort=nextLengthSort();state.page=1;updateSortIcon();listWorks()};$('#source-filter').value=state.source;$('#source-filter').onchange=e=>{state.source=e.target.value;adjustVolume();refreshPerformers();state.page=1;listWorks()};$('#volume').value=state.volume;$('#cycle-filter').value=state.genre==='lyric'?state.lyricType:state.cycle;$('#singer-filter').value=state.singer;$('#cycle-filter').onchange=e=>{if(state.genre==='lyric')state.lyricType=e.target.value;else state.cycle=e.target.value;refreshPerformers();state.page=1;listWorks()};$('#singer-filter').onchange=e=>{state.singer=e.target.value;state.page=1;listWorks()};$('#search').addEventListener('input',e=>{state.query=e.target.value;state.page=1;listWorks()});$('#scope').onchange=e=>{state.scope=e.target.value;state.page=1;listWorks()};$('#volume').onchange=e=>{state.volume=e.target.value;refreshPerformers();state.page=1;listWorks()};$('#translated').onchange=e=>{state.onlyTranslated=e.target.checked;state.page=1;listWorks()};document.querySelectorAll('[data-genre]').forEach(b=>b.onclick=()=>{state.genre=b.dataset.genre;localStorage.setItem('gens-genre',state.genre);state.volume='';state.catalogueNo='';state.source='';state.cycle='';state.lyricType='';state.singer='';state.page=1;render();$('#catalogue').scrollIntoView({block:'start',behavior:'smooth'})});listWorks()}
-function listWorks(){const q=norm(state.query.trim()),ref=catalogueReference(q);let rows=poems.filter(p=>p.category===state.genre&&volumeMatches(p)&&sourceMatches(p)&&(!state.onlyTranslated||trById.has(p.id)||p.linked_translation_en)&&(state.genre==='lyric'?(!state.lyricType||lyricTypeFor(p)===state.lyricType):(!state.cycle||cycleFor(p)?.cycle===state.cycle))&&performerMatches(p)&&(!state.catalogueNo||positionMatches(p,state.catalogueNo,state.volume,state.source.split(':')[1]))).filter(p=>ref?sourceCollection(p)==='vuk'&&positionMatches(p,ref.number,ref.volume,ref.year):!q||norm(p.title_sr+' '+(trById.get(p.id)?.title_en||p.linked_title_en||'')+(state.scope==='text'?' '+p.text+' '+(trById.get(p.id)?.text||p.linked_translation_en||''):'')).includes(q));rows=arrangeMeters(sortWorkRows(groupRows(rows)));const size=36,pages=Math.max(1,Math.ceil(rows.length/size));state.page=Math.min(state.page,pages);$('#work-count').textContent=poemCount(rows.length);$('#work-list').innerHTML=rows.slice((state.page-1)*size,state.page*size).map(workCard).join('')||'<div class="empty">'+t('Нема песама које одговарају претрази.','No poems match your search.')+'</div>';$('#pagination').innerHTML='<button id="prev" '+(state.page<=1?'disabled':'')+'>← '+t('Претходна','Previous')+'</button><span class="small">'+state.page+' / '+pages+'</span><button id="next" '+(state.page>=pages?'disabled':'')+'>'+t('Следећа','Next')+' →</button>';$('#prev').onclick=()=>{state.page--;listWorks();$('#catalogue').scrollIntoView({behavior:'smooth'})};$('#next').onclick=()=>{state.page++;listWorks();$('#catalogue').scrollIntoView({behavior:'smooth'})}}
+function resetPoemFilters(){
+ Object.assign(state,{query:'',source:'',volume:'',catalogueNo:'',cycle:'',lyricType:'',singer:'',onlyTranslated:false,scope:'title',page:1,sort:'catalogue'});
+ meterChoice='';meterOrder='';longWords=false;
+}
+function bindPoemFilters(refresh){
+ adjustVolume();refreshPerformers();
+ const change=(fn,delay=false)=>e=>{fn(e.target);state.page=1;refresh(delay)};
+ $('#catalogue-no').oninput=change(el=>state.catalogueNo=el.value.trim(),true);
+ $('#scope').value=state.scope;
+ $('#scope').onchange=change(el=>state.scope=el.value);
+ $('#source-filter').value=state.source;
+ $('#source-filter').onchange=change(el=>{state.source=el.value;adjustVolume();refreshPerformers()});
+ $('#cycle-filter').value=state.genre==='lyric'?state.lyricType:state.cycle;
+ $('#cycle-filter').onchange=change(el=>{state[state.genre==='lyric'?'lyricType':'cycle']=el.value;refreshPerformers()});
+ $('#singer-filter').onchange=change(el=>state.singer=el.value);
+ $('#search').oninput=change(el=>state.query=el.value,true);
+ $('#volume').onchange=change(el=>{state.volume=el.value;refreshPerformers()});
+ $('#translated').onchange=change(el=>state.onlyTranslated=el.checked);
+}
+function metreRows(s){
+ return '<p class="small">'+t('Изаберите тип стиха да видите у којим се песмама јавља.','Select a metre to see which poems contain it.')+'</p>'+s.meters.map(([k,n],i)=>
+ (i===8?'<details><summary>'+t('Остали типови','Other metres')+'</summary>':'')+
+ '<details class="meter-group" data-metre="'+k+'"><summary class="meter-row"><span>'+meterName(k)+'</span><span class="meter-track"><i style="width:'+100*n/s.meters[0][1]+'%"></i></span><b>'+fmt(n)+' · '+versePct(n/s.total)+'</b></summary><div class="meter-poems"></div></details>').join('')+(s.meters.length>8?'</details>':'');
+}
+function bindMetreRows(s){
+ main.querySelectorAll('[data-metre]').forEach(el=>el.ontoggle=()=>{
+  const host=el.querySelector('.meter-poems');
+  if(!el.open||host.childElementCount)return;
+  const key=el.dataset.metre;
+  const matches=s.works.filter(w=>w.first.has(key)).map(w=>({p:w.p,i:w.first.get(key),n:w.ranked.find(([k])=>k===key)[1]})).sort((a,b)=>b.n-a.n||poemTitle(a.p).localeCompare(poemTitle(b.p),state.lang));
+  const more=document.createElement('button');more.type='button';
+  host.innerHTML='<p>'+poemCount(matches.length)+' · '+t('Веза води до првог примера.','Links open the first example.')+'</p><div></div>';
+  let limit=0;
+  function append(){
+   const batch=matches.slice(limit,limit+12);
+   host.querySelector('div').insertAdjacentHTML('beforeend',batch.map(({p,i,n})=>'<a href="'+poemURL(p)+'/'+i+'"><strong>'+esc(poemTitle(p))+' ↗</strong><span>'+verseCount(n)+'</span><small>'+esc(sourceLabel(p))+'</small><q>'+verseText(verseLines(p)[i-1])+'</q></a>').join(''));
+   limit+=batch.length;
+   more.textContent=t('Прикажи још','Show more')+' · '+fmt(matches.length-limit);
+   if(limit===matches.length)more.remove();
+  }
+  host.append(more);more.onclick=()=>{const start=limit;append();host.querySelector('div').children[start]?.focus({preventScroll:true})};append();
+ });
+}
+
+function poemFilters(){return '<div class="controls poem-controls"><div class="poem-query"><input id="search" type="search" placeholder="'+t('Претражите песме…','Search poems…')+'" aria-label="'+t('Претрага','Search')+'" value="'+esc(state.query)+'"><select id="scope" aria-label="'+t('Област претраге','Search field')+'"><option value="title">'+t('Наслов','Title')+'</option><option value="text">'+t('Наслов и стихови','Title and verses')+'</option></select></div>'+'<select hidden id="volume"  aria-label="'+t('Књига','Volume')+'"><option value="">'+t('Све књиге','All volumes')+'</option>'+[...new Set(poems.filter(p=>p.category===state.genre&&sourceCollection(p)==='vuk').map(p=>sourcePosition(p).volume))].sort((a,b)=>a-b).map(n=>'<option value="'+n+'">'+esc(volLabel(n))+'</option>').join('')+'</select><input id="catalogue-no" hidden type="search" inputmode="numeric" pattern="[0-9]*" placeholder="'+t('Број песме','Poem number')+'" aria-label="'+t('Број песме у књизи','Poem number within volume')+'"><select id="source-filter"  aria-label="'+t('Извор','Source')+'">'+sourceOptions()+'</select><select id="cycle-filter" aria-label="'+(state.genre==='lyric'?t('Тип лирске песме','Lyric type'):t('Циклус','Cycle'))+'">'+genreFilterOptions(state.genre==='lyric')+'</select><select id="singer-filter" hidden></select><label><input type="checkbox" id="translated" '+(state.onlyTranslated?'checked':'')+'> '+t('С преводом','With translation')+'</label></div>'}
+function showWorks(){const ep=groupRows(poems.filter(p=>p.category==='epic')).length,ly=groupRows(poems.filter(p=>p.category==='lyric')).length;main.innerHTML=hero()+'<div class="genres">'+genreButton('epic','kosovka')+genreButton('lyric','devojka-kanarinac')+'</div><div class="stats">'+[[groupRows(poems).length,t('Песме','Poems')],[poems.length,t('Текстови и варијанте','Texts and variants')],[ep,t('Епске','Epic')],[ly,t('Лирске','Lyric')],[trById.size,t('Потпуни преводи','Complete translations')]].map(([n,l])=>'<div class="stat"><strong>'+fmt(n)+'</strong><small>'+l+'</small></div>').join('')+'</div>'+gensScope(ep,ly)+'<section id="catalogue"><div class="section-head"><h2>'+label(state.genre)+'</h2><span class="small" id="work-count"></span></div>'+poemFilters()+'<div class="catalogue-sort">'+meterControls()+'<button type="button" id="length-sort" class="length-sort-icon"></button><span id="length-sort-status" class="sort-sr-only" role="status" aria-live="polite"></span></div><div id="work-list" class="works"></div><div id="pagination" class="pagination"></div></section>'+homeGallery();
+bindPoemFilters(listWorks);bindMeters();updateSortIcon();$('#length-sort').onclick=()=>{meterOrder='';if($('#meter-order'))$('#meter-order').value='';state.sort=nextLengthSort();state.page=1;updateSortIcon();listWorks()};document.querySelectorAll('[data-genre]').forEach(b=>b.onclick=()=>{state.genre=b.dataset.genre;localStorage.setItem('gens-genre',state.genre);resetPoemFilters();render();$('#catalogue').scrollIntoView({block:'start',behavior:'smooth'})});listWorks()}
+function filteredPoems(){const q=norm(state.query.trim()),ref=catalogueReference(q);let rows=poems.filter(p=>p.category===state.genre&&volumeMatches(p)&&sourceMatches(p)&&(!state.onlyTranslated||trById.has(p.id)||p.linked_translation_en)&&(state.genre==='lyric'?(!state.lyricType||lyricTypeFor(p)===state.lyricType):(!state.cycle||cycleFor(p)?.cycle===state.cycle))&&performerMatches(p)&&(!state.catalogueNo||positionMatches(p,state.catalogueNo,state.volume,state.source.split(':')[1]))).filter(p=>ref?sourceCollection(p)==='vuk'&&positionMatches(p,ref.number,ref.volume,ref.year):!q||norm(p.title_sr+' '+(trById.get(p.id)?.title_en||p.linked_title_en||'')+(state.scope==='text'?' '+p.text+' '+(trById.get(p.id)?.text||p.linked_translation_en||''):'')).includes(q));return rows}
+function listWorks(){const rows=arrangeMeters(sortWorkRows(groupRows(filteredPoems())));const size=36,pages=Math.max(1,Math.ceil(rows.length/size));state.page=Math.min(state.page,pages);$('#work-count').textContent=poemCount(rows.length);$('#work-list').innerHTML=rows.slice((state.page-1)*size,state.page*size).map(workCard).join('')||'<div class="empty">'+t('Нема песама које одговарају претрази.','No poems match your search.')+'</div>';$('#pagination').innerHTML='<button id="prev" '+(state.page<=1?'disabled':'')+'>← '+t('Претходна','Previous')+'</button><span class="small">'+state.page+' / '+pages+'</span><button id="next" '+(state.page>=pages?'disabled':'')+'>'+t('Следећа','Next')+' →</button>';$('#prev').onclick=()=>{state.page--;listWorks();$('#catalogue').scrollIntoView({behavior:'smooth'})};$('#next').onclick=()=>{state.page++;listWorks();$('#catalogue').scrollIntoView({behavior:'smooth'})}}
 function entityName(e){return en()?e.name_en:sr(e.name_sr)}
 function entityLink(e){return '#'+(e.kind==='character'?'lik':'mesto')+'/'+encodeURIComponent(e.id)}
 const mapInstances={};
@@ -419,7 +495,7 @@ function bindFormulas(){
 
 function verse(text,lang,highlight=null,separators=[],poem=null){return '<div class="verse" lang="'+lang+'">'+String(text??'').trim().split('\n').map((l,i)=>l.trim()===''?'<div class="stanza"></div>':'<span class="vline '+(String(highlight)===String(i+1)?'highlight':'')+'" id="'+lang+'-line-'+(i+1)+'">'+(poem?'<a class="line-no" href="'+verseURL(poem,i+1)+'">'+(i+1)+'</a>'+annotatedLine(l):'<span class="line-no" aria-hidden="true">'+(i+1)+'</span>'+esc(l))+'</span>'+(separators.includes(i+1)?'<div class="stanza"></div>':'')).join('')+'</div>'}
 function makeNotes(notes,lang){if(!notes?.length)return '';return '<aside class="notes"><h3>'+t('Напомене из издања','Edition notes')+'</h3>'+notes.map((n,i)=>'<p><strong>'+esc(n.number??i+1)+'.</strong> '+esc(typeof n==='string'?n:lang==='sr'?sr(n.text):n.text)+'</p>').join('')+'</aside>'}
-function showReader(id,line){const alias=duplicateById.get(id);if(alias)id=alias.variant_id;const p=byId.get(id);if(!p){main.innerHTML='<div class="empty">'+t('Песма није пронађена.','Poem not found.')+'</div>';return}state.genre=p.category;document.body.classList.toggle('lyric',p.category==='lyric');if(p.source_status==='linked_original'){main.innerHTML='<div class="reader-header"><a class="back" href="#dela">← '+t('Списак песама','All poems')+'</a><div class="eyebrow">'+label(p.category)+' · '+(sourceCollection(p)==='sanu'?esc(originalLanguage(p)):volLabel(sourcePosition(p).volume))+'</div><h1>'+esc(poemTitle(p))+'</h1>'+variantChooser(p)+sourceTop(p)+'</div><section class="source-panel"><h3>'+t('О песми','About this poem')+'</h3><p>'+esc(en()?p.linked_summary_en:sr(p.linked_summary_sr))+'</p><p class="small">'+(p.linked_translation_en?t('Делимичан машински превод (ChatGPT); изостављени одломци су означени.','Abridged machine translation (ChatGPT); omitted passages are marked.'):t('Ово је кратак опис. Целовит текст песме налази се у наведеном издању.','This is a brief description. The full original poem is available in the cited edition.'))+'</p><p><a href="'+safe(p.source_url)+'" target="_blank" rel="noopener">'+t('Прочитајте текст у дигиталном издању','Read the text in the digital edition')+'</a></p><p>'+esc(en()?translit(sourceEditionLabel(p)):sr(sourceEditionLabel(p)))+'</p></section>'+(p.linked_translation_en?'<article class="pane"><h3 class="pane-lang">English · '+t('Скраћени машински превод','Abridged machine translation')+'</h3>'+verse(p.linked_translation_en,'en')+'</article><section class="download-panel"><h3>'+t('Преузимање текста','Download text')+'</h3><div class="download-buttons"><button id="download-partial">↓ '+t('Скраћени енглески превод','Abridged English translation')+' <small>.txt</small></button></div></section>':'');wireVariantChooser();if($('#download-partial'))$('#download-partial').onclick=()=>{const u=URL.createObjectURL(new Blob([p.linked_translation_en],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=u;a.download='abridged-'+p.id+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};return;}const choices=allTrById.get(id)||[];const tr=choices[Math.min(state.translationIndex,Math.max(0,choices.length-1))];if(!tr)state.readMode='sr';const text=state.lang==='sr-Latn'&&!(sourceCollection(p)==='sanu'&&p.language_code!=='SH')?translit(p.text):p.text;const showSR=state.readMode!=='en',showEN=tr&&state.readMode!=='sr';const modeBtn=(m,l)=>'<button data-read="'+m+'" aria-pressed="'+(state.readMode===m)+'">'+l+'</button>';const srTxt=p.txt_path;const enTxt=tr?.text;const details=sourceDetails[p.id]||{};const matches=entities.filter(e=>e.occurrences.some(o=>o.id===id));main.innerHTML='<div class="reader-header"><a class="back" href="#dela">← '+t('Списак песама','All poems')+'</a><div class="eyebrow">'+label(p.category)+' · '+(sourceCollection(p)==='sanu'?esc(originalLanguage(p)):volLabel(sourcePosition(p).volume))+'</div><h1>'+esc(poemTitle(p))+'</h1>'+(tr?'<h2>'+esc(en()?(sourceCollection(p)==='sanu'&&p.language_code!=='SH'?p.title_sr:translit(p.title_sr)):tr.title_en)+'</h2>':'') +variantChooser(p)+sourceTop(p)+researchPanel(p)+'<div class="readtools">'+modeBtn('sr',sourceCollection(p)==='sanu'?esc(originalLanguage(p)):sr('Српски'))+(tr?modeBtn('en','English')+modeBtn('split',t('Упоредно читање','Parallel reading')):'')+(choices.length>1?'<label class="small">'+t('Издање превода','Translation edition')+' <select id="translation-choice" aria-label="'+t('Издање превода','Translation edition')+'">'+choices.map((r,i)=>'<option value="'+i+'" '+(i===state.translationIndex?'selected':'')+'>'+esc(translationLabel(r))+(r.year?' · '+esc(r.year):'')+'</option>').join('')+'</select></label>':'')+'</div>'+(isFragment(p)?'<p class="small">'+t('Одломак, у облику у ком је објављен у изворној збирци.','A fragment, as published in the original collection.')+'</p>':'')+(tr?'':'<p class="small">'+t('Енглески превод још није идентификован у збирци.','An English translation has not yet been identified in the collection.')+'</p>')+'</div><div class="reader '+(state.readMode==='split'?'split':'')+'">'+(showSR?'<article class="pane">'+(state.readMode==='split'?'<h3 class="pane-lang">'+esc(sourceCollection(p)==='sanu'?originalLanguage(p):'Српски')+'</h3>':'')+verse(text,sourceCollection(p)==='sanu'&&p.language_code!=='SH'?(p.language_code||'').toLowerCase():state.lang==='sr-Latn'?'sr-Latn':'sr-Cyrl',line,p.source_original_stanza_separators||[],p)+'</article>':'')+(showEN?'<article class="pane"><h3 class="pane-lang">English · '+esc(translationLabel(tr)||'')+'</h3>'+verse(tr.text,'en',null,p.source_original_stanza_separators||[])+'</article>':'')+'</div><section class="download-panel"><h3>'+t('Преузимање текста','Download text')+'</h3><div class="download-buttons">'+(srTxt?'<button data-download="sr"><span aria-hidden="true">↓</span> '+(sourceCollection(p)==='sanu'?t('Изворни текст','Original text'):t('Српски текст','Serbian text'))+' <small>.txt</small></button>':'')+(p.sr_original?'<button data-download="original">↓ '+t('Изворни правопис','Original orthography')+' <small>.txt</small></button>':'')+(enTxt?'<button data-download="en"><span aria-hidden="true">↓</span> '+t('Енглески превод','English translation')+' <small>.txt</small></button>':'')+'</div></section>'+(showSR?makeNotes(p.notes,'sr'):'')+(showEN?makeNotes(tr.notes,'en'):'')+'<section class="source-panel"><h3>'+t('Извор','Source')+'</h3><p>'+esc(en()?translit(sourceEditionLabel(p)):sr(sourceEditionLabel(p)))+'</p>'+(p.source_provenance_sr?'<p class="small">'+esc(en()?p.source_provenance_en:sr(p.source_provenance_sr))+(p.errata_url?' · <a href="'+safe(p.errata_url)+'" target="_blank" rel="noopener">'+t('Штампане исправке','Printed errata')+' ↗</a>':'')+'</p>':'')+(details.origin?'<p>'+esc(en()?translit(details.origin):sr(details.origin))+'</p>':'')+(details.source_bibliography?'<p class="small">'+esc(en()?translit(details.source_bibliography):sr(details.source_bibliography))+'</p>':'')+'<p><a href="'+safe(p.source_url)+'" target="_blank" rel="noopener">'+(p.source_url.includes('wikisource.org')?t('Викизворник: текст песме','Wikisource: poem text'):(sourceCollection(p)==='sanu'?t('Запис у бази','Database record'):t('Факсимил издања','Edition facsimile')))+'</a> · <a href="'+safe(p.source_revision_url||p.source_url)+'" target="_blank" rel="noopener">'+(p.source_url.includes('wikisource.org')?t('Трајна верзија','Permanent revision'):t('Изворна страница','Original page'))+'</a> · <a href="'+safe(p.volume_url||p.source_url)+'" target="_blank" rel="noopener">'+(sourceCollection(p)==='sanu'?t('Изворна збирка','Source collection'):t('Садржај књиге','Volume contents'))+'</a></p>'+(p.source_url.includes('wikisource.org')?'<p class="small">'+t('Приређивање преписа: сарадници Викизворника,','Transcription contributions: Wikisource contributors,')+' <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>':sourceCollection(p)==='sanu'?'':'<p class="small">'+t('Препис према наведеном штампаном издању.','Transcription from the cited printed edition.')+'</p>')+''+(tr?'<h3>'+t('Енглески превод','English translation')+'</h3><p>'+esc(translationLabel(tr))+' · '+esc(tr.edition)+(tr.year?' ('+esc(tr.year)+')':'')+'</p><p><a href="'+safe(tr.source_url)+'" target="_blank" rel="noopener">'+(tr.translation_type==='machine'?t('Изворни текст','Original text'):t('Извор превода','Translation source'))+'</a>'+(tr.edition_url?' · <a href="'+safe(tr.edition_url)+'" target="_blank" rel="noopener">'+t('Цело издање','Complete edition')+'</a>':'')+'</p>'+(tr.fragment_as_published?'<p class="small">'+t('Фрагмент како је објављен у изворном издању.','Fragment as published in the source edition.')+'</p>':''):'')+(cycleFor(p)?'<h3>'+t('Циклус','Cycle')+'</h3><p>'+esc(cycleName(cycleFor(p).cycle))+' · '+esc(en()?cycleFor(p).subcycle_en:sr(cycleFor(p).subcycle_sr))+' · <a href="'+safe(cycleFor(p).source_url)+'" target="_blank" rel="noopener">'+t('Извор класификације','Classification source')+'</a></p>':'')+(singerFor(p).length?'<h3>'+t('Певач','Performer')+'</h3>'+singerFor(p).map(x=>{const s=singerData.singers?.find(y=>y.id===x.singer_id);return s?'<p><a href="#pevac/'+encodeURIComponent(s.id)+'">'+esc(singerName(s))+'</a> · <a href="'+safe(x.source_url)+'" target="_blank" rel="noopener">'+t('Извор атрибуције','Attribution source')+'</a></p>':''}).join(''):'')+(matches.length?'<h3>'+t('Ликови и места','Characters and places')+'</h3><div class="chips">'+matches.map(e=>'<a href="'+entityLink(e)+'">'+esc(entityName(e))+'</a>').join('')+'</div>':'')+'</section>';
+function showReader(id,line){const alias=duplicateById.get(id);if(alias)id=alias.variant_id;const p=byId.get(id);if(!p){main.innerHTML='<div class="empty">'+t('Песма није пронађена.','Poem not found.')+'</div>';return}if(state.genre!==p.category)resetPoemFilters();state.genre=p.category;document.body.classList.toggle('lyric',p.category==='lyric');if(p.source_status==='linked_original'){main.innerHTML='<div class="reader-header"><a class="back" href="#dela">← '+t('Списак песама','All poems')+'</a><div class="eyebrow">'+label(p.category)+' · '+(sourceCollection(p)==='sanu'?esc(originalLanguage(p)):volLabel(sourcePosition(p).volume))+'</div><h1>'+esc(poemTitle(p))+'</h1>'+variantChooser(p)+sourceTop(p)+'</div><section class="source-panel"><h3>'+t('О песми','About this poem')+'</h3><p>'+esc(en()?p.linked_summary_en:sr(p.linked_summary_sr))+'</p><p class="small">'+(p.linked_translation_en?t('Делимичан машински превод (ChatGPT); изостављени одломци су означени.','Abridged machine translation (ChatGPT); omitted passages are marked.'):t('Ово је кратак опис. Целовит текст песме налази се у наведеном издању.','This is a brief description. The full original poem is available in the cited edition.'))+'</p><p><a href="'+safe(p.source_url)+'" target="_blank" rel="noopener">'+t('Прочитајте текст у дигиталном издању','Read the text in the digital edition')+'</a></p><p>'+esc(en()?translit(sourceEditionLabel(p)):sr(sourceEditionLabel(p)))+'</p></section>'+(p.linked_translation_en?'<article class="pane"><h3 class="pane-lang">English · '+t('Скраћени машински превод','Abridged machine translation')+'</h3>'+verse(p.linked_translation_en,'en')+'</article><section class="download-panel"><h3>'+t('Преузимање текста','Download text')+'</h3><div class="download-buttons"><button id="download-partial">↓ '+t('Скраћени енглески превод','Abridged English translation')+' <small>.txt</small></button></div></section>':'');wireVariantChooser();if($('#download-partial'))$('#download-partial').onclick=()=>{const u=URL.createObjectURL(new Blob([p.linked_translation_en],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=u;a.download='abridged-'+p.id+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};return;}const choices=allTrById.get(id)||[];const tr=choices[Math.min(state.translationIndex,Math.max(0,choices.length-1))];if(!tr)state.readMode='sr';const text=state.lang==='sr-Latn'&&!(sourceCollection(p)==='sanu'&&p.language_code!=='SH')?translit(p.text):p.text;const showSR=state.readMode!=='en',showEN=tr&&state.readMode!=='sr';const modeBtn=(m,l)=>'<button data-read="'+m+'" aria-pressed="'+(state.readMode===m)+'">'+l+'</button>';const srTxt=p.txt_path;const enTxt=tr?.text;const details=sourceDetails[p.id]||{};const matches=entities.filter(e=>e.occurrences.some(o=>o.id===id));main.innerHTML='<div class="reader-header"><a class="back" href="#dela">← '+t('Списак песама','All poems')+'</a><div class="eyebrow">'+label(p.category)+' · '+(sourceCollection(p)==='sanu'?esc(originalLanguage(p)):volLabel(sourcePosition(p).volume))+'</div><h1>'+esc(poemTitle(p))+'</h1>'+(tr?'<h2>'+esc(en()?(sourceCollection(p)==='sanu'&&p.language_code!=='SH'?p.title_sr:translit(p.title_sr)):tr.title_en)+'</h2>':'') +variantChooser(p)+sourceTop(p)+researchPanel(p)+'<div class="readtools">'+modeBtn('sr',sourceCollection(p)==='sanu'?esc(originalLanguage(p)):sr('Српски'))+(tr?modeBtn('en','English')+modeBtn('split',t('Упоредно читање','Parallel reading')):'')+(choices.length>1?'<label class="small">'+t('Издање превода','Translation edition')+' <select id="translation-choice" aria-label="'+t('Издање превода','Translation edition')+'">'+choices.map((r,i)=>'<option value="'+i+'" '+(i===state.translationIndex?'selected':'')+'>'+esc(translationLabel(r))+(r.year?' · '+esc(r.year):'')+'</option>').join('')+'</select></label>':'')+'</div>'+(isFragment(p)?'<p class="small">'+t('Одломак, у облику у ком је објављен у изворној збирци.','A fragment, as published in the original collection.')+'</p>':'')+(tr?'':'<p class="small">'+t('Енглески превод још није идентификован у збирци.','An English translation has not yet been identified in the collection.')+'</p>')+'</div><div class="reader '+(state.readMode==='split'?'split':'')+'">'+(showSR?'<article class="pane">'+(state.readMode==='split'?'<h3 class="pane-lang">'+esc(sourceCollection(p)==='sanu'?originalLanguage(p):'Српски')+'</h3>':'')+verse(text,sourceCollection(p)==='sanu'&&p.language_code!=='SH'?(p.language_code||'').toLowerCase():state.lang==='sr-Latn'?'sr-Latn':'sr-Cyrl',line,p.source_original_stanza_separators||[],p)+'</article>':'')+(showEN?'<article class="pane"><h3 class="pane-lang">English · '+esc(translationLabel(tr)||'')+'</h3>'+verse(tr.text,'en',null,p.source_original_stanza_separators||[])+'</article>':'')+'</div><section class="download-panel"><h3>'+t('Преузимање текста','Download text')+'</h3><div class="download-buttons">'+(srTxt?'<button data-download="sr"><span aria-hidden="true">↓</span> '+(sourceCollection(p)==='sanu'?t('Изворни текст','Original text'):t('Српски текст','Serbian text'))+' <small>.txt</small></button>':'')+(p.sr_original?'<button data-download="original">↓ '+t('Изворни правопис','Original orthography')+' <small>.txt</small></button>':'')+(enTxt?'<button data-download="en"><span aria-hidden="true">↓</span> '+t('Енглески превод','English translation')+' <small>.txt</small></button>':'')+'</div></section>'+(showSR?makeNotes(p.notes,'sr'):'')+(showEN?makeNotes(tr.notes,'en'):'')+'<section class="source-panel"><h3>'+t('Извор','Source')+'</h3><p>'+esc(en()?translit(sourceEditionLabel(p)):sr(sourceEditionLabel(p)))+'</p>'+(p.source_provenance_sr?'<p class="small">'+esc(en()?p.source_provenance_en:sr(p.source_provenance_sr))+(p.errata_url?' · <a href="'+safe(p.errata_url)+'" target="_blank" rel="noopener">'+t('Штампане исправке','Printed errata')+' ↗</a>':'')+'</p>':'')+(details.origin?'<p>'+esc(en()?translit(details.origin):sr(details.origin))+'</p>':'')+(details.source_bibliography?'<p class="small">'+esc(en()?translit(details.source_bibliography):sr(details.source_bibliography))+'</p>':'')+'<p><a href="'+safe(p.source_url)+'" target="_blank" rel="noopener">'+(p.source_url.includes('wikisource.org')?t('Викизворник: текст песме','Wikisource: poem text'):(sourceCollection(p)==='sanu'?t('Запис у бази','Database record'):t('Факсимил издања','Edition facsimile')))+'</a> · <a href="'+safe(p.source_revision_url||p.source_url)+'" target="_blank" rel="noopener">'+(p.source_url.includes('wikisource.org')?t('Трајна верзија','Permanent revision'):t('Изворна страница','Original page'))+'</a> · <a href="'+safe(p.volume_url||p.source_url)+'" target="_blank" rel="noopener">'+(sourceCollection(p)==='sanu'?t('Изворна збирка','Source collection'):t('Садржај књиге','Volume contents'))+'</a></p>'+(p.source_url.includes('wikisource.org')?'<p class="small">'+t('Приређивање преписа: сарадници Викизворника,','Transcription contributions: Wikisource contributors,')+' <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>':sourceCollection(p)==='sanu'?'':'<p class="small">'+t('Препис према наведеном штампаном издању.','Transcription from the cited printed edition.')+'</p>')+''+(tr?'<h3>'+t('Енглески превод','English translation')+'</h3><p>'+esc(translationLabel(tr))+' · '+esc(tr.edition)+(tr.year?' ('+esc(tr.year)+')':'')+'</p><p><a href="'+safe(tr.source_url)+'" target="_blank" rel="noopener">'+(tr.translation_type==='machine'?t('Изворни текст','Original text'):t('Извор превода','Translation source'))+'</a>'+(tr.edition_url?' · <a href="'+safe(tr.edition_url)+'" target="_blank" rel="noopener">'+t('Цело издање','Complete edition')+'</a>':'')+'</p>'+(tr.fragment_as_published?'<p class="small">'+t('Фрагмент како је објављен у изворном издању.','Fragment as published in the source edition.')+'</p>':''):'')+(cycleFor(p)?'<h3>'+t('Циклус','Cycle')+'</h3><p>'+esc(cycleName(cycleFor(p).cycle))+' · '+esc(en()?cycleFor(p).subcycle_en:sr(cycleFor(p).subcycle_sr))+' · <a href="'+safe(cycleFor(p).source_url)+'" target="_blank" rel="noopener">'+t('Извор класификације','Classification source')+'</a></p>':'')+(singerFor(p).length?'<h3>'+t('Певач','Performer')+'</h3>'+singerFor(p).map(x=>{const s=singerData.singers?.find(y=>y.id===x.singer_id);return s?'<p><a href="#pevac/'+encodeURIComponent(s.id)+'">'+esc(singerName(s))+'</a> · <a href="'+safe(x.source_url)+'" target="_blank" rel="noopener">'+t('Извор атрибуције','Attribution source')+'</a></p>':''}).join(''):'')+(matches.length?'<h3>'+t('Ликови и места','Characters and places')+'</h3><div class="chips">'+matches.map(e=>'<a href="'+entityLink(e)+'">'+esc(entityName(e))+'</a>').join('')+'</div>':'')+'</section>';
 wireVariantChooser();bindStudy(p);document.querySelectorAll('[data-download]').forEach(b=>b.onclick=()=>{const row=b.dataset.download==='en'?tr:p;const blob=new Blob([b.dataset.download==='original'?p.sr_original:row.text],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=(b.dataset.download==='original'?'original-'+p.id+'.txt':row.path||row.txt_path||(b.dataset.download==='en'?'en-':'')+p.id+'.txt').split('/').pop();a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});document.querySelectorAll('[data-read]').forEach(b=>b.onclick=()=>{state.readMode=b.dataset.read;showReader(id,line)});if($('#translation-choice'))$('#translation-choice').onchange=e=>{state.translationIndex=Number(e.target.value);showReader(id,line)};if(line)setTimeout(()=>document.querySelector('.vline.highlight')?.scrollIntoView({block:'center'}),60)}
 function singerIndex(){main.innerHTML='<section class="page-hero"><div><div class="eyebrow">GENS · '+t('Усмено предање','Oral tradition')+'</div><h1>'+t('Певачи','Singers')+'</h1><p>'+t('Певачи и казивачи од којих је Вук забележио песме, према његовим изричитим атрибуцијама и провереним изворима.','The singers and reciters from whom Vuk recorded poems, according to explicit attributions and verified sources.')+'</p><p class="small">'+esc(en()?singerData.methodology_en:sr(singerData.methodology_sr))+'</p></div>'+pic('guslar')+'</section>'+frieze(['anastas-guslar','hajduk-veljko','jug-bogdan'])+'<div class="controls"><input id="singer-search" type="search" aria-label="'+t('Претражи певаче','Search singers')+'" placeholder="'+t('Претражите певаче…','Search singers…')+'" value="'+esc(state.singerQuery)+'"></div><div class="entity-grid" id="singer-list"></div>';$('#singer-search').oninput=e=>{state.singerQuery=e.target.value;singerList()};singerList()}
 const profilePortraits=[
@@ -548,6 +624,7 @@ function indexCharacters(index){
   }).concat(extra);
   e.poems=e.occurrences.length;
   e.expressions=d.expressions;
+  e.nameForms=[...d.forms,...e.aliases];
   e.aliases=[...new Set([...e.aliases,...d.forms,...d.expressions.map(x=>x.label)])];
  }
 }
@@ -569,24 +646,34 @@ const epithetForms={
  'нејаки':'нејак[а-я]*','крилати':'крилат[а-я]*','дијете':"дијете|дјете|д[’‘ʼ' ]јете|дете|дите|ђете",
  'млади':'млад[а-я]*','Црни':'црн[а-я]*','од':'од Србије глав[аеио]'
 };
-function markedExpression(text,label,heading=false){
+function nameHighlight(text,e){
+ if(!e)return esc(sr(text));
+ if(!e.namePattern){
+  const forms=[...new Set([e.name_sr,e.name_en,...e.nameForms].filter(Boolean).flatMap(s=>[s,translit(s)]))].sort((a,b)=>b.length-a.length);
+  const pattern=forms.map(x=>x.trim().split(/[\s‐‑–—-]+/u).map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('[\\s‐‑–—-]+')).filter(Boolean).join('|');
+  e.namePattern=new RegExp('(?<!\\p{L})('+pattern+')(?!\\p{L})','giu');
+ }
+ return String(text||'').split(e.namePattern).map((piece,i)=>i%2?'<mark class="name-hit">'+esc(sr(piece))+'</mark>':esc(sr(piece))).join('');
+}
+function markedExpression(text,label,heading=false,e){
+ if(!heading&&!label)return nameHighlight(text,e);
  const display=s=>esc(heading&&en()?translit(s):sr(s));
  const pattern=label&&epithetForms[label.split(' ')[0]];
- if(!pattern)return display(text);
+ if(!pattern)return heading?display(text):nameHighlight(text,e);
  const parts=text.split(new RegExp('(?<!\\p{L})('+pattern+')(?!\\p{L})','giu'));
- return parts.map((part,i)=>i%2?'<mark class="epithet-word">'+display(part)+'</mark>':display(part)).join('');
+ return parts.map((part,i)=>i%2?'<mark class="epithet-word">'+display(part)+'</mark>':heading?display(part):nameHighlight(part,e)).join('');
 }
-function verseLink(p,span,label){
+function verseLink(p,span,label,e){
  const [a,b]=Array.isArray(span)?span:[span,span];
- const quote=verseLines(p).slice(a-1,b).map(l=>markedExpression(l,label)).join('<br>');
+ const quote=verseLines(p).slice(a-1,b).map(l=>markedExpression(l,label,false,e)).join('<br>');
  return '<a class="verse-proof" href="'+poemURL(p)+'/'+a+'"><span>'+a+(b===a?'':'–'+b)+'</span><span>'+quote+'</span><span aria-hidden="true">↗</span></a>';
 }
-function proofBlock(id,spans,label){
+function proofBlock(id,spans,label,e){
  const p=byId.get(id);
- return '<div class="proof-block"><a href="'+poemURL(p)+'">'+esc(poemTitle(p))+'</a> <small>'+esc(sourceLabel(p))+'</small>'+spans.map(span=>verseLink(p,span,label)).join('')+'</div>';
+ return '<div class="proof-block"><a href="'+poemURL(p)+'">'+esc(poemTitle(p))+'</a> <small>'+esc(sourceLabel(p))+'</small>'+spans.map(span=>verseLink(p,span,label,e)).join('')+'</div>';
 }
-function evidenceList(groups){
- return groups.map(({label,hits,size,kind})=>'<details><summary>'+markedExpression(label,kind==='epithet'?label:null,true)+' · '+poemCount(size)+'</summary>'+hits.map(([id,spans])=>proofBlock(id,spans,kind==='epithet'?label:null)).join('')+'</details>').join('');
+function evidenceList(groups,e){
+ return groups.map(({label,hits,size,kind})=>'<details><summary>'+markedExpression(label,kind==='epithet'?label:null,true)+' · '+poemCount(size)+'</summary>'+hits.map(([id,spans])=>proofBlock(id,spans,kind==='epithet'?label:null,e)).join('')+'</details>').join('');
 }
 function epithetPanel(e){
  const groups=(e.expressions||[]).map(x=>{
@@ -598,23 +685,56 @@ function epithetPanel(e){
  const other=groups.filter(x=>x.kind==='formula'&&x.size>1);
  const variants=groups.filter(x=>x.size===1&&x.hits.length>1);
  const shared=['omer','merima','hasan-aga','hasanaginica'].includes(e.id);
- return '<section class="epithets"><h2>'+t('Стални епитети','Recurring epithets')+'</h2><p class="small">'+t('Епитет је реч или израз који сликовито описује лик. Истакнут је белим словима на црвеној подлози. Сталним га сматрамо када се јавља у најмање две различите песме. Падежне и правописне облике спајамо, а варијанте исте песме бројимо једном. Отворите израз да видите стихове.','An epithet is a word or phrase that describes a character. It appears in white on red. We count it as recurring when it appears in at least two distinct poems. We group spelling and case forms and count variants once. Expand a phrase to see the verses.')+'</p>'+
+ return '<section class="epithets"><div class="expression-card"><h2>'+t('Стални епитети','Recurring epithets')+'</h2><p class="small">'+t('Епитет описује лик. Сталан је ако се јавља у бар две различите песме.','An epithet describes a character. It must occur in at least two distinct poems to count as recurring.')+'</p>'+
  (shared?'<p class="small">'+t('Ова одредница окупља појаве истог имена. У различитим песмама оно може означавати различите ликове.','This entry groups occurrences of a name that can refer to different characters in different poems.')+'</p>':'')+
- (evidenceList(epithets)||'<p>'+t('У доступним стиховима засад није потврђен исти опис у две различите песме.','No description has yet been confirmed in two distinct poems in the available texts.')+'</p>')+
- (other.length?'<h3>'+t('Други устаљени изрази уз име','Other recurring name formulas')+'</h3><p class="small">'+t('Овде су издвојени називи звања, сродства и порекла, као и устаљена обраћања.','Titles, kinship terms, places of origin and recurring forms of address appear here.')+'</p>'+evidenceList(other):'')+
- (variants.length?'<h3>'+t('Понавља се у варијантама једне песме','Repeated in variants of a single poem')+'</h3>'+evidenceList(variants):'')+
- '<details class="index-method"><summary>'+t('Како читати потврде · литература','Reading the evidence · references')+'</summary><p>'+t('Преглед обухвата облике пре и после имена и изразе који се настављају у следећем стиху. Број уз израз односи се на песме, а испод су наведени појединачни записи. Наслов сам по себи није потврда епитета.','The index includes expressions before and after the name and across verse breaks. Counts refer to poems. Each separate version is cited below the expression. Titles alone do not establish an epithet.')+'</p><ul><li><a href="https://www.folkloristika.org/pdf/9-1-2024/4.%204.%20Jelisavcic%20Karanovic.pdf">'+sr('М. Јелисавчић Карановић, „Каталог Тешанових јунака“')+'</a> (2024)</li><li><a href="https://doiserbia.nb.rs/phd/fulltext/BG20130513PERIC.pdf">'+sr('Д. Перић, Поетика времена српских усмених епских песама предвуковског бележења и Вукових збирки')+'</a></li></ul></details></section>';
+ (evidenceList(epithets,e)||'<p>'+t('У доступним стиховима засад није потврђен исти опис у две различите песме.','No description has yet been confirmed in two distinct poems in the available texts.')+'</p>')+
+ '</div>'+(other.length?'<div class="expression-card"><h3>'+t('Други устаљени изрази уз име','Other recurring name formulas')+'</h3><p class="small">'+t('Овде су издвојени називи звања, сродства и порекла, као и устаљена обраћања.','Titles, kinship terms, places of origin and recurring forms of address appear here.')+'</p>'+evidenceList(other,e)+'</div>':'')+
+ (variants.length?'<div class="expression-card"><h3>'+t('Понавља се у варијантама једне песме','Repeated in variants of a single poem')+'</h3>'+evidenceList(variants,e)+'</div>':'')+
+ '<div class="char-key"><mark class="name-hit">'+t('Име','Name')+'</mark> <mark class="epithet-word">'+t('Епитет','Epithet')+'</mark></div><details class="index-method"><summary>'+t('Како читати потврде · литература','Reading the evidence · references')+'</summary><p>'+t('Преглед обухвата облике пре и после имена и изразе који се настављају у следећем стиху. Број уз израз односи се на песме, а испод су наведени појединачни записи. Наслов сам по себи није потврда епитета.','The index includes expressions before and after the name and across verse breaks. Counts refer to poems. Each separate version is cited below the expression. Titles alone do not establish an epithet.')+'</p><ul><li><a href="https://www.folkloristika.org/pdf/9-1-2024/4.%204.%20Jelisavcic%20Karanovic.pdf">'+sr('М. Јелисавчић Карановић, „Каталог Тешанових јунака“')+'</a> (2024)</li><li><a href="https://doiserbia.nb.rs/phd/fulltext/BG20130513PERIC.pdf">'+sr('Д. Перић, Поетика времена српских усмених епских песама предвуковског бележења и Вукових збирки')+'</a></li></ul></details></section>';
 }
 function characterPage(e){
- const rows=e.occurrences;
- main.innerHTML='<section class="page-hero"><div><a class="back" href="#likovi">← '+t('Ликови','Characters')+'</a><h1>'+esc(entityName(e))+'</h1><p>'+t('Записи са именом','Records mentioning the name')+' · '+fmt(rows.length)+'<br>'+t('Стихови са именом','Lines mentioning the name')+' · '+fmt(rows.reduce((n,o)=>n+(o.lines?.length??(o.line?1:0)),0))+'</p><div class="ornament">✦</div></div>'+pic(e.art||'jug-bogdan')+'</section>'+epithetPanel(e)+'<h2>'+t('Песме и стихови','Poems and verses')+'</h2><p class="small">'+t('Изаберите запис за све пронађене стихове. Број стиха води до места у тексту.','Expand a record for all indexed verses. Select a verse to open the text there.')+'</p><div class="character-verses">'+rows.map(o=>{
-  const p=byId.get(o.id),lines=o.lines||(o.line?[o.line]:[]);
-  return '<details><summary><span class="small">'+esc(sourceLabel(p))+' · '+(lines.length?t('Стихова','Lines')+' '+fmt(lines.length):t('Само у наслову','Title only'))+'</span><strong>'+esc(poemTitle(p))+'</strong>'+(lines.length?'<q>'+esc(sr(o.quote))+'</q>':'')+'</summary>'+(o.title_match?'<a class="title-hit" href="'+poemURL(p)+'">'+t('Помен у наслову','Mention in title')+' ↗</a>':'')+'<div class="line-hits"></div></details>';
- }).join('')+'</div>';
- document.querySelectorAll('.character-verses details').forEach((el,i)=>el.ontoggle=()=>{
-  const box=el.querySelector('.line-hits'),o=rows[i];
-  if(el.open&&!box.childElementCount)box.innerHTML=(o.lines||(o.line?[o.line]:[])).map(j=>verseLink(byId.get(o.id),j)).join('');
- });
+ const rows=e.occurrences.filter(o=>byId.has(o.id));
+ const positions=o=>o.lines||(o.line?[o.line]:[]);
+ const totalLines=rows.reduce((sum,o)=>sum+positions(o).length,0);
+ const count=new Set(rows.map(o=>canonicalId(byId.get(o.id)))).size;
+ const counts=[[count,t('Песме','Poems')],[rows.length,t('Записи','Records')],[totalLines,t('Стихови са именом','Lines with the name')]];
+ const genres=[...new Set(rows.map(o=>byId.get(o.id).category))];
+ main.innerHTML='<article class="character-page"><header class="page-hero"><div><a class="back" href="#likovi">← '+t('Ликови','Characters')+'</a><h1>'+esc(entityName(e))+'</h1><div class="character-stats">'+counts.map(([n,k])=>'<div><strong>'+fmt(n)+'</strong><span>'+k+'</span></div>').join('')+'</div></div>'+pic(e.art||'jug-bogdan')+'</header>'+epithetPanel(e)+
+ '<section class="mentions-section"><h2>'+t('Песме и стихови','Poems and verses')+'</h2><div class="character-tools"><input type="search" id="character-search" aria-label="'+t('Наслов песме','Poem title')+'" placeholder="'+t('Пронађите песму…','Find a poem…')+'">'+
+ (genres.length>1?'<select id="character-genre" aria-label="'+t('Врста поезије','Genre')+'"><option value="">'+t('Сва поезија','All poetry')+'</option>'+genres.map(g=>'<option value="'+g+'">'+label(g)+'</option>').join('')+'</select>':'')+
+ '<select id="character-order" aria-label="'+t('Редослед записа','Record order')+'"><option value="many">'+t('Највише стихова са именом','Most lines with name')+'</option><option value="title">'+t('По наслову','By title')+'</option><option value="catalogue">'+t('По каталогу','Catalogue order')+'</option></select></div><div class="character-verses"></div><button type="button" class="character-more"></button></section></article>';
+ const grid=$('.character-verses'),more=$('.character-more');
+ function draw(){
+  const q=norm($('#character-search').value||'').trim(),g=$('#character-genre')?.value,order=$('#character-order').value;
+  const list=rows.filter(o=>{const p=byId.get(o.id);return (!g||p.category===g)&&(!q||norm(p.title_sr+' '+poemTitle(p)).includes(q))});
+  if(order==='many')list.sort((a,b)=>positions(b).length-positions(a).length);
+  if(order==='title')list.sort((a,b)=>poemTitle(byId.get(a.id)).localeCompare(poemTitle(byId.get(b.id)),state.lang));
+  grid.innerHTML=list.length?'':'<p>'+t('Нема резултата.','No results.')+'</p>';
+  let shown=0;
+  function append(){
+   for(const o of list.slice(shown,shown+12)){
+    const p=byId.get(o.id),lines=positions(o),el=document.createElement('details');
+    el.innerHTML='<summary><span class="char-kicker">'+label(p.category)+' · '+(lines.length?verseCount(lines.length):t('Само у наслову','Title only'))+'</span><strong>'+nameHighlight(poemTitle(p),e)+'</strong><small>'+esc(sourceLabel(p))+'</small>'+
+     (lines.length?'<q>'+nameHighlight(verseLines(p)[lines[0]-1]||o.quote,e)+'</q>':'')+
+     '<span class="char-action"><span>'+(lines.length?t('Погледај стихове','View lines'):t('Погледај запис','View record'))+'</span><span>'+t('Затвори','Close')+'</span></span></summary>'+
+     '<a class="title-hit" href="'+poemURL(p)+'">'+(o.title_match?t('Помен у наслову','Mention in title'):t('Цела песма','Full poem'))+' ↗</a><div class="line-hits"></div>';
+    grid.append(el);
+    el.ontoggle=()=>{
+     const box=el.querySelector('.line-hits');
+     if(el.open&&!box.childElementCount)box.innerHTML=lines.map(j=>verseLink(p,j,null,e)).join('');
+    };
+    shown++;
+   }
+   more.hidden=shown===list.length;
+   more.textContent=t('Прикажи још','Show more')+' · '+fmt(list.length-shown);
+  }
+  more.onclick=append;append();
+ }
+ $('#character-order').value='many';
+ $('#character-search').oninput=draw;
+ if($('#character-genre'))$('#character-genre').onchange=draw;
+ $('#character-order').onchange=draw;
+ draw();
 }
 
 start();
