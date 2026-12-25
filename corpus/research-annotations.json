@@ -1201,8 +1201,8 @@
         "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000023.jpg"
       },
       "example": {
-        "id": "vuk-2-063",
-        "line": 42
+        "id": "vuk-2-045",
+        "line": 26
       }
     },
     {
@@ -1432,17 +1432,17 @@
     {
       "sr": "бабо",
       "lat": "babo",
-      "pat": "babo|bab[aeui]|babom",
-      "def_sr": "Отац; регионални облик обраћања.",
-      "def_en": "Father; a regional form of address.",
+      "pat": "babo|babom|baba",
+      "def_sr": "Отац; регионални облик обраћања. У другом контексту облик „баба“ може означити старију жену.",
+      "def_en": "Father; a regional form of address. In another context baba may denote an older woman.",
       "source": {
         "sr": "Вук Караџић, Српски рјечник (1852), стр. 10",
         "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 10",
         "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000030.jpg"
       },
       "example": {
-        "id": "vuk-1-005",
-        "line": 2
+        "id": "vuk-1-323",
+        "line": 3
       }
     },
     {
@@ -1569,24 +1569,24 @@
         "url": "https://hjp.znanje.hr/index.php?id=eVxiXA%3D%3D&show=search_by_id"
       },
       "example": {
-        "id": "vuk-1-283",
-        "line": 3
+        "id": "vuk-1-636",
+        "line": 2
       }
     },
     {
       "sr": "паша",
       "lat": "paša",
       "pat": "paš(?:a|e|i|u|o|om|ama)",
-      "def_sr": "Високи османски управни или војни достојанственик.",
-      "def_en": "A senior Ottoman administrative or military dignitary.",
+      "def_sr": "Високи османски управни или војни достојанственик. (Не означава исто што и облик глагола „пасати“.)",
+      "def_en": "A senior Ottoman administrative or military dignitary. (Not the homonymous verb form.)",
       "source": {
         "sr": "Hrvatski jezični portal",
         "en": "Hrvatski jezični portal",
         "url": "https://hjp.znanje.hr/index.php?id=eV9nXhA%3D&keyword=pa%C5%A1a&show=search_by_id"
       },
       "example": {
-        "id": "vuk-1-171",
-        "line": 6
+        "id": "vuk-1-734",
+        "line": 63
       }
     },
     {
@@ -2177,8 +2177,8 @@
         "url": "https://www.enciklopedija.hr/clanak/feredza"
       },
       "example": {
-        "id": "vuk-3-030",
-        "line": 80
+        "id": "vuk-7-022",
+        "line": 164
       }
     },
     {
