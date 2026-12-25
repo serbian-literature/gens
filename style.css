@@ -222,3 +222,28 @@ body.lyric{--accent:#984239;--accent2:#743831;--soft:#f5eae5}
 .reader.split .pane{min-width:0;max-width:100%;overflow-wrap:anywhere}
 .reader.split .pane-lang{overflow-wrap:anywhere}
 @media(max-width:620px){.reader.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.35rem}.reader.split .pane{padding:.48rem .42rem}.reader.split .verse{font-size:clamp(.72rem,3.1vw,.83rem);line-height:1.6}.reader.split .pane-lang{font-size:.68rem;letter-spacing:0;line-height:1.4}.readtools{flex-wrap:wrap}}
+
+.project-intro{scroll-margin-top:6rem}
+.project-intro.reading-both{display:block}
+.project-intro .sample-note,.project-intro .sample-split{display:inline;padding:0;min-height:0;border:0;border-radius:0;background:none;color:inherit;font:inherit;text-decoration:underline dotted;text-underline-offset:.22em;cursor:pointer}
+.project-intro .sample-split{text-decoration-style:solid;color:var(--accent2,#774433)}
+.sample-tip{position:fixed;z-index:60;width:min(310px,calc(100vw - 24px));padding:16px;box-sizing:border-box;background:#274638;color:#fffdf7;box-shadow:0 6px 20px #0003;border-radius:7px;font:1rem/1.55 Georgia,serif}
+.sample-back{display:block;margin:0 0 1rem auto;padding:.65rem 1rem;background:transparent;color:inherit;border:1px solid currentColor;border-radius:6px;cursor:pointer}
+.parallel-description{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line,#d6cfc3);border-radius:8px;font:1.07rem/1.7 Lora,Georgia,serif}
+.parallel-description section{padding:clamp(.6rem,2vw,2rem);overflow-wrap:anywhere;min-width:0}
+.parallel-description section+section{border-left:1px solid var(--line,#d6cfc3)}
+.parallel-description h2{font-size:1.2rem}
+@media(max-width:650px){.parallel-description{font-size:.92rem}.sample-tip{inset:auto 12px 14px!important;width:auto;max-height:50dvh;overflow:auto}}
+
+.gens-about .project-intro.reading-both{display:block}
+#catalogue .poem-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));align-items:center}
+.poem-query{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);grid-column:1/-1;border:1px solid var(--line,#ccc);border-radius:.55rem;overflow:hidden;background:var(--paper,#fff)}
+#catalogue .poem-query :is(input,select){border:0;min-width:0;width:100%;border-radius:0;min-height:48px}
+#catalogue .poem-query input[type=search]{grid-column:1;grid-row:1}#catalogue .poem-query select{grid-column:2;grid-row:1;border-left:1px solid var(--line,#ccc);background:#f1ecdf}
+#catalogue .poem-query:focus-within{outline:2px solid var(--accent2)}
+#catalogue .poem-controls>select{width:100%;min-width:0}
+#volume[hidden]{display:none!important}
+.age-label{display:block;font-size:.79rem;margin:.32rem 0;color:var(--accent2)}
+.epithets{margin-block:1.5rem;padding:1rem 0;border-block:1px solid var(--line)}
+.epithets summary{cursor:pointer;padding:.5rem 0;font:600 1.08rem Lora,Georgia,serif}
+@media(max-width:540px){#catalogue .poem-query select{font-size:.83rem;padding-inline:5px;max-width:43vw}#catalogue .poem-query input{font-size:1rem;padding-inline:7px}}
