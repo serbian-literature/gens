@@ -1242,11 +1242,18 @@
     "sanu-00556"
   ],
   "tale_counts": {
-    "witnesses": 123,
-    "groups": 111,
-    "english_renditions": 15,
-    "source_only": 108,
+    "witnesses": 143,
+    "groups": 131,
+    "english_renditions": 33,
+    "english_witnesses": 31,
+    "source_only": 112,
+    "historical_renditions": 20,
+    "machine_translations": 13,
     "atu_mapped": 10,
-    "textual_motif_links": 8
+    "textual_motif_links": 8,
+    "by_collection": {
+      "vuk-tales": 123,
+      "vrcevic-tales": 20
+    }
   }
 }
