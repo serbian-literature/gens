@@ -1,0 +1,36 @@
+[
+  {
+    "canonical_id": "zlat-1969-53484",
+    "variant_ids": [
+      "zlat-1969-53484",
+      "zlat-1969-53485",
+      "zlat-1969-53486"
+    ],
+    "relation": "source-catalogue-variant",
+    "witness_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BA%D0%B5%2C_%D0%B1%D0%B5%D0%BB%D0%B0_%D0%92%D1%80%D0%B0%D1%9A%D0%B0%D0%BD%D0%BA%D0%B5_(%D0%B7%D0%B1%D0%B8%D1%80%D0%BA%D0%B0)",
+    "evidence_sr": "Записи истог наслова, разврстани према ознакама у каталогу Викизворника. Казивачи и странице се разликују; текстови нису упоређени на Gens-у.",
+    "evidence_en": "Records with the same song title grouped by Wikisource catalogue designations. Informants or printed pages differ; the texts have not been collated on Gens."
+  },
+  {
+    "canonical_id": "zlat-1969-53432",
+    "variant_ids": [
+      "zlat-1969-53432",
+      "zlat-1969-53522"
+    ],
+    "relation": "source-catalogue-variant",
+    "witness_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BA%D0%B5%2C_%D0%B1%D0%B5%D0%BB%D0%B0_%D0%92%D1%80%D0%B0%D1%9A%D0%B0%D0%BD%D0%BA%D0%B5_(%D0%B7%D0%B1%D0%B8%D1%80%D0%BA%D0%B0)",
+    "evidence_sr": "Записи истог наслова, разврстани према ознакама у каталогу Викизворника. Казивачи и странице се разликују; текстови нису упоређени на Gens-у.",
+    "evidence_en": "Records with the same song title grouped by Wikisource catalogue designations. Informants or printed pages differ; the texts have not been collated on Gens."
+  },
+  {
+    "canonical_id": "zlat-1969-53418",
+    "variant_ids": [
+      "zlat-1969-53418",
+      "zlat-1969-53419"
+    ],
+    "relation": "source-catalogue-variant",
+    "witness_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BA%D0%B5%2C_%D0%B1%D0%B5%D0%BB%D0%B0_%D0%92%D1%80%D0%B0%D1%9A%D0%B0%D0%BD%D0%BA%D0%B5_(%D0%B7%D0%B1%D0%B8%D1%80%D0%BA%D0%B0)",
+    "evidence_sr": "Записи истог наслова, разврстани према ознакама у каталогу Викизворника. Казивачи и странице се разликују; текстови нису упоређени на Gens-у.",
+    "evidence_en": "Records with the same song title grouped by Wikisource catalogue designations. Informants or printed pages differ; the texts have not been collated on Gens."
+  }
+]
