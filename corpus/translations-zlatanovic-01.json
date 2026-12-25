@@ -1,0 +1,27 @@
+[
+  {
+    "id": "zlat-1969-53487",
+    "title_en": "Dude, O Dude, Fair Dude",
+    "text": "“Dude, O Dude, fair Dude,\nAre you at home, Dude, are you alone,\nAre you at home, Dude, are you alone?”\n“I am at home, aga, I am not alone,\nI am at home, aga, I am not alone,\nBeside me, aga, is my old mother,\nMy old mother, aga, and my old father!”\n“With your mother, Dude, we will manage easily:\nI will buy her, Dude, rotten pears,\nLet her eat them, Dude, let her burst!\nWith your father, Dude, more gently:\nI will buy him, Dude, strong rakija,\nLet him drink, Dude, let him fall asleep!\nAnd I with you, Dude, in the upper chamber,\nAnd I with you, Dude, in the upper chamber!”\n",
+    "lines": 15,
+    "translation_status": "complete",
+    "translator": "ChatGPT",
+    "translation_attribution": "AI-assisted complete English translation of the exact source witness, preserving repetitions.",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=117734",
+    "txt_path": "en/zlat-1969-53487.txt",
+    "title_sr": "Дуде, мори Дуде, бело Дуде",
+    "source_sha256": "1f656fa2851cb69bd4a45e90d024ba890b0784086574d23af2ac162326b2ad20",
+    "sha256": "8407eb0090757f57528b036d274a451593b280a578b7b4e268caff491a937982",
+    "translation_type": "machine",
+    "edition": "English machine translation for Gens",
+    "year": 2026,
+    "path": "en/zlat-1969-53487.txt",
+    "category": "lyric",
+    "notes": [
+      {
+        "number": 1,
+        "text": "Aga is a title of address; rakija is a fruit spirit. The čardak is an upper chamber. Repetitions and the dialectal form of the refrain are retained."
+      }
+    ]
+  }
+]

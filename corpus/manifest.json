@@ -9,7 +9,7 @@
     "epic": 742
   },
   "total": 5899,
-  "verses": 162131,
+  "verses": 162146,
   "index_total": 2016,
   "available_source_pages": 1769,
   "missing_source_pages": 247,
@@ -36,7 +36,7 @@
     "8": 74,
     "9": 32
   },
-  "completeness": "Wikisource corpus expanded with complete poems transcribed directly from the 1891, 1895 and 1898 printed facsimiles; historical fragments marked, missing or conflicting source positions separately documented. Vila and the Vranje collection now have verified source-position metadata; modern source text is linked rather than copied. 25 additional Vila witnesses are now fully transcribed and individually translated, including historical fragments as published.",
+  "completeness": "Wikisource corpus expanded with complete poems transcribed directly from the 1891, 1895 and 1898 printed facsimiles; historical fragments marked, missing or conflicting source positions separately documented. Vila and the Vranje collection now have verified source-position metadata; modern source text is linked rather than copied. 25 additional Vila witnesses are now fully transcribed and individually translated, including historical fragments as published. The anonymous traditional Vranje song recorded from Ljubica Anđušević is now available as standalone Wikisource verse text and a complete English translation.",
   "fragments_as_published": [
     "vuk-1-192",
     "vuk-2-033",
@@ -530,7 +530,6 @@
     "zlat-1969-53432",
     "zlat-1969-53521",
     "zlat-1969-53469",
-    "zlat-1969-53487",
     "zlat-1969-53409",
     "zlat-1969-53438",
     "zlat-1969-53451",
@@ -1116,7 +1115,6 @@
     "zlat-1969-53432",
     "zlat-1969-53521",
     "zlat-1969-53469",
-    "zlat-1969-53487",
     "zlat-1969-53409",
     "zlat-1969-53438",
     "zlat-1969-53451",
