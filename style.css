@@ -268,3 +268,12 @@ body.lyric{--accent:#984239;--accent2:#743831;--soft:#f5eae5}
 .epithets mark.epithet-word{background:var(--accent);color:#fff;padding:.05em .22em;border-radius:.17em;box-decoration-break:clone;-webkit-box-decoration-break:clone;font-weight:600}
 .epithets .verse-proof{line-height:1.7}
 @media(forced-colors:active){.epithets mark.epithet-word{text-decoration:underline double}}
+
+#singer-filter[hidden],#catalogue-no[hidden]{display:none!important}
+.poem-controls #catalogue-no{min-width:0;grid-column:auto}
+.poem-controls #singer-filter{max-width:100%;text-overflow:ellipsis}
+.card .narrator{overflow-wrap:anywhere;margin-bottom:.4rem;color:var(--accent2)}
+
+/* Illuminated portal initial, tinted for this collection. */
+.masthead .brand::before{--initial:url("sl.svg?v=5");width:36px;height:42px;flex:0 0 36px;border:0;border-radius:0;box-shadow:none;background:transparent var(--initial) center/contain no-repeat}
+@media(max-width:760px){.masthead .brand::before{width:29px;height:34px;flex-basis:29px}}
