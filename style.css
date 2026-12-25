@@ -264,3 +264,7 @@ body.lyric{--accent:#984239;--accent2:#743831;--soft:#f5eae5}
 .character-verses summary q{color:var(--muted)}
 .character-verses,.epithets{overflow-wrap:anywhere}
 @media(max-width:560px){.proof-block,.character-verses details[open]{padding:.6rem}.verse-proof{gap:.35rem;grid-template-columns:minmax(2rem,auto) 1fr auto}}
+
+.epithets mark.epithet-word{background:var(--accent);color:#fff;padding:.05em .22em;border-radius:.17em;box-decoration-break:clone;-webkit-box-decoration-break:clone;font-weight:600}
+.epithets .verse-proof{line-height:1.7}
+@media(forced-colors:active){.epithets mark.epithet-word{text-decoration:underline double}}
