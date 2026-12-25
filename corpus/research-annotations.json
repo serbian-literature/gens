@@ -1,0 +1,2201 @@
+{
+  "sources": {
+    "K": "https://www.nbss.rs/wp-content/uploads/2017/02/sanu.pdf#page=154",
+    "T": "https://libraries.indiana.edu/motif-index-folk-literature"
+  },
+  "motifs": [
+    {
+      "system": "Krstić",
+      "code": "W 1, 1",
+      "sr": "Немогући призори",
+      "en": "Impossible scenes",
+      "page": "410",
+      "source": "https://sr.wikisource.org/wiki/Смејшно_чудо",
+      "sourceType": "secondary scholarly citation",
+      "rows": [
+        {
+          "id": "vuk-1-712",
+          "start": 1,
+          "end": 16,
+          "direct": true
+        },
+        {
+          "id": "vuk-5-640",
+          "start": 1,
+          "end": 8,
+          "direct": true
+        },
+        {
+          "id": "vuk-5-641",
+          "start": 1,
+          "end": 8,
+          "direct": true
+        },
+        {
+          "id": "vuk-5-642",
+          "start": 1,
+          "end": 8,
+          "direct": true
+        }
+      ]
+    },
+    {
+      "system": "Krstić",
+      "code": "W 19, 1",
+      "sr": "Удварање и свадба животиња",
+      "en": "Animal courtship and wedding",
+      "page": "422–423",
+      "source": "https://sr.wikisource.org/sr-el/Кад_је_Вук_Огњени_умро_шта_је_наредио_на_смрти",
+      "sourceType": "secondary scholarly citation",
+      "rows": [
+        {
+          "id": "vuk-1-716",
+          "start": 3,
+          "end": 16,
+          "direct": true
+        },
+        {
+          "id": "vuk-5-635",
+          "start": 1,
+          "end": 14,
+          "direct": true
+        }
+      ]
+    },
+    {
+      "system": "Krstić",
+      "code": "J 2, 7, 1",
+      "sr": "Девојка одбија старог просца",
+      "en": "Maiden rejects an elderly suitor",
+      "page": "245",
+      "source": "https://sr.wikisource.org/sr-el/Текла_вода_слатина",
+      "sourceType": "secondary scholarly citation",
+      "rows": [
+        {
+          "id": "vuk-1-398",
+          "start": 4,
+          "end": 12,
+          "direct": false
+        },
+        {
+          "id": "vuk-1-399",
+          "start": 4,
+          "end": 13,
+          "direct": false
+        },
+        {
+          "id": "vuk-1-603",
+          "start": 1,
+          "end": 4,
+          "direct": false
+        },
+        {
+          "id": "vuk-5-487",
+          "start": 1,
+          "end": 8,
+          "direct": false
+        }
+      ]
+    },
+    {
+      "system": "Krstić",
+      "code": "Q 5, 2",
+      "sr": "Раздвајање хајдучке дружине",
+      "en": "Parting of the hajduk band",
+      "page": "314",
+      "source": "https://sr.wikisource.org/sr-el/Новак_и_Радивој",
+      "sourceType": "secondary scholarly citation",
+      "rows": [
+        {
+          "id": "vuk-3-003",
+          "start": 1,
+          "end": 22,
+          "direct": true
+        }
+      ]
+    },
+    {
+      "system": "Krstić",
+      "code": "H 2, 1, 5",
+      "sr": "Жена мири мужа с братом",
+      "en": "Wife reconciles husband and brother",
+      "page": "183",
+      "source": "https://sr.wikisource.org/sr-el/Алибеговица_и_њен_девер",
+      "sourceType": "secondary scholarly citation",
+      "rows": [
+        {
+          "id": "vuk-2-098",
+          "start": 50,
+          "end": 63,
+          "direct": true
+        },
+        {
+          "id": "vuk-2-098",
+          "start": 97,
+          "end": 102,
+          "direct": true
+        }
+      ]
+    },
+    {
+      "system": "Krstić",
+      "code": "L 9, 1",
+      "sr": "Муж на свадби своје жене",
+      "en": "Husband attends his wife’s remarriage",
+      "page": "267",
+      "source": "https://sr.wikisource.org/sr-el/Преудаја_љубе_Тодора_Поморавца",
+      "sourceType": "secondary scholarly citation",
+      "rows": [
+        {
+          "id": "vuk-3-025",
+          "start": 73,
+          "end": 103,
+          "direct": true
+        },
+        {
+          "id": "vuk-2-062",
+          "start": 263,
+          "end": 293,
+          "direct": true
+        }
+      ]
+    },
+    {
+      "system": "Krstić",
+      "code": "L 12",
+      "sr": "Несрећни сватови",
+      "en": "Unfortunate wedding procession",
+      "page": "268–271",
+      "source": "https://www.folkloristika.org/pdf/2016/s-onog-na-oni-svijet.pdf#page=3",
+      "sourceType": "secondary scholarly citation",
+      "rows": [
+        {
+          "id": "vuk-5-665",
+          "start": 38,
+          "end": 40,
+          "direct": false
+        },
+        {
+          "id": "vuk-5-665",
+          "start": 64,
+          "end": 67,
+          "direct": false
+        }
+      ]
+    },
+    {
+      "system": "Thompson",
+      "code": "B285",
+      "sr": "Свадба инсеката",
+      "en": "Insects’ wedding",
+      "source": "https://en.wikisource.org/wiki/Motif-Index_of_Folk-Literature/Volume_1/B/200",
+      "sourceType": "index transcription",
+      "rows": [
+        {
+          "id": "vuk-5-635",
+          "start": 1,
+          "end": 8,
+          "parallel": false
+        }
+      ]
+    },
+    {
+      "system": "Thompson",
+      "code": "B211.1.3",
+      "sr": "Коњ који говори",
+      "en": "Speaking horse",
+      "source": "https://en.wikisource.org/wiki/Motif-Index_of_Folk-Literature/Volume_1/B/200",
+      "sourceType": "index transcription",
+      "rows": [
+        {
+          "id": "petr-1-010",
+          "start": 4,
+          "end": 10,
+          "parallel": false
+        },
+        {
+          "id": "petr-1-011",
+          "start": 5,
+          "end": 11,
+          "parallel": false
+        },
+        {
+          "id": "vuk-1-407",
+          "start": 9,
+          "end": 13,
+          "parallel": false
+        },
+        {
+          "id": "vuk-1-408",
+          "start": 12,
+          "end": 17,
+          "parallel": false
+        },
+        {
+          "id": "vuk-1-630",
+          "start": 14,
+          "end": 20,
+          "parallel": false
+        },
+        {
+          "id": "vuk-2-025",
+          "start": 201,
+          "end": 204,
+          "parallel": false
+        },
+        {
+          "id": "vuk-5-552",
+          "start": 18,
+          "end": 23,
+          "parallel": false
+        },
+        {
+          "id": "vuk-5-552",
+          "start": 33,
+          "end": 36,
+          "parallel": false
+        }
+      ]
+    },
+    {
+      "system": "Thompson",
+      "code": "B211.3",
+      "sr": "Птица која говори",
+      "en": "Speaking bird",
+      "source": "https://en.wikisource.org/wiki/Motif-Index_of_Folk-Literature/Volume_1/B/200",
+      "sourceType": "index transcription",
+      "rows": [
+        {
+          "id": "vuk-1-565",
+          "start": 6,
+          "end": 10,
+          "parallel": false
+        },
+        {
+          "id": "vuk-2-054",
+          "start": 19,
+          "end": 22,
+          "parallel": false
+        },
+        {
+          "id": "vuk-2-098",
+          "start": 81,
+          "end": 83,
+          "parallel": false
+        },
+        {
+          "id": "vuk-6-004",
+          "start": 183,
+          "end": 188,
+          "parallel": false
+        },
+        {
+          "id": "vuk-6-045",
+          "start": 51,
+          "end": 55,
+          "parallel": false
+        },
+        {
+          "id": "vuk-5-460",
+          "start": 8,
+          "end": 12,
+          "parallel": false
+        },
+        {
+          "id": "vuk-5-545",
+          "start": 8,
+          "end": 12,
+          "parallel": false
+        }
+      ]
+    },
+    {
+      "system": "Thompson",
+      "code": "B211.4",
+      "sr": "Инсекти који говоре",
+      "en": "Speaking insects",
+      "source": "https://en.wikisource.org/wiki/Motif-Index_of_Folk-Literature/Volume_1/B/200",
+      "sourceType": "index transcription",
+      "rows": [
+        {
+          "id": "vuk-1-716",
+          "start": 5,
+          "end": 16,
+          "parallel": false
+        },
+        {
+          "id": "vuk-5-635",
+          "start": 9,
+          "end": 14,
+          "parallel": false
+        }
+      ]
+    },
+    {
+      "system": "Thompson",
+      "code": "D191",
+      "sr": "Човек се претвара у змију",
+      "en": "Person becomes a snake",
+      "source": "https://ctsf.ru/materials/thompson/d.htm",
+      "sourceType": "index transcription",
+      "rows": [
+        {
+          "id": "vuk-2-085",
+          "start": 65,
+          "end": 65,
+          "parallel": false
+        },
+        {
+          "id": "vuk-2-086",
+          "start": 55,
+          "end": 57,
+          "parallel": false
+        }
+      ]
+    },
+    {
+      "system": "Thompson",
+      "code": "D150",
+      "sr": "Човек се претвара у птицу",
+      "en": "Person becomes a bird",
+      "source": "https://ctsf.ru/materials/thompson/d.htm",
+      "sourceType": "index transcription",
+      "rows": [
+        {
+          "id": "vuk-2-086",
+          "start": 53,
+          "end": 54,
+          "parallel": false
+        }
+      ]
+    },
+    {
+      "system": "Thompson",
+      "code": "M312.0.4.1",
+      "sr": "Сан о дрвету који најављује рођење изузетног детета",
+      "en": "Dream of a tree foretelling an extraordinary birth",
+      "source": "https://ctsf.ru/materials/thompson/m.htm",
+      "sourceType": "index transcription",
+      "rows": [
+        {
+          "id": "vuk-5-226",
+          "start": 1,
+          "end": 4,
+          "parallel": false
+        },
+        {
+          "id": "vuk-5-226",
+          "start": 16,
+          "end": 22,
+          "parallel": false
+        }
+      ]
+    },
+    {
+      "system": "Thompson",
+      "code": "M312.0.4",
+      "sr": "Мајчин сан о будућности нерођеног детета",
+      "en": "Mother dreams of the unborn child’s future",
+      "source": "https://ctsf.ru/materials/thompson/m.htm",
+      "sourceType": "index transcription",
+      "rows": [
+        {
+          "id": "vuk-5-227",
+          "start": 1,
+          "end": 3,
+          "parallel": false
+        }
+      ]
+    },
+    {
+      "system": "Thompson",
+      "code": "H12",
+      "sr": "Препознавање по песми",
+      "en": "Recognition by song",
+      "source": "https://ctsf.ru/materials/thompson/h.htm",
+      "sourceType": "index transcription",
+      "rows": [
+        {
+          "id": "vuk-3-025",
+          "start": 91,
+          "end": 103,
+          "parallel": true
+        }
+      ]
+    },
+    {
+      "system": "Thompson",
+      "code": "H335",
+      "sr": "Задаци у вези са женидбом",
+      "en": "Marriage tasks",
+      "source": "https://ctsf.ru/materials/thompson/h.htm",
+      "sourceType": "index transcription",
+      "rows": [
+        {
+          "id": "vuk-2-029",
+          "start": 455,
+          "end": 463,
+          "parallel": true
+        },
+        {
+          "id": "vuk-2-029",
+          "start": 498,
+          "end": 514,
+          "parallel": true
+        },
+        {
+          "id": "vuk-2-029",
+          "start": 516,
+          "end": 525,
+          "parallel": true
+        },
+        {
+          "id": "vuk-2-029",
+          "start": 578,
+          "end": 590,
+          "parallel": true
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "ids": [
+        "vuk-2-023",
+        "vuk-2-024"
+      ],
+      "episodes": [
+        {
+          "sr": "Питање на сабору",
+          "en": "Assembly question",
+          "ranges": {
+            "vuk-2-023": [
+              1,
+              5
+            ],
+            "vuk-2-024": [
+              1,
+              8
+            ]
+          },
+          "note_sr": "Питање о немањићком благу.",
+          "note_en": "A question about the Nemanjić treasure."
+        },
+        {
+          "sr": "Савин одговор",
+          "en": "Sava’s answer",
+          "ranges": {
+            "vuk-2-023": [
+              6,
+              16
+            ],
+            "vuk-2-024": [
+              9,
+              16
+            ]
+          },
+          "note_sr": "Сава брани очеве задужбине.",
+          "note_en": "Sava defends his father’s endowments."
+        },
+        {
+          "sr": "Набрајање задужбина",
+          "en": "List of endowments",
+          "ranges": {
+            "vuk-2-023": [
+              17,
+              35
+            ],
+            "vuk-2-024": [
+              17,
+              45
+            ]
+          },
+          "note_sr": "Дужи запис проширује списак и јавне радове.",
+          "note_en": "The longer witness expands the list and public works."
+        },
+        {
+          "sr": "Завршни благослов",
+          "en": "Final blessing",
+          "ranges": {
+            "vuk-2-023": [
+              36,
+              44
+            ],
+            "vuk-2-024": [
+              46,
+              54
+            ]
+          },
+          "note_sr": "Оба записа завршавају благословом.",
+          "note_en": "Both witnesses close with a blessing."
+        }
+      ]
+    },
+    {
+      "ids": [
+        "vuk-2-098",
+        "vuk-2-099"
+      ],
+      "episodes": [
+        {
+          "sr": "Деоба и спор",
+          "en": "Partition and dispute",
+          "ranges": {
+            "vuk-2-098": [
+              1,
+              28
+            ],
+            "vuk-2-099": [
+              1,
+              24
+            ]
+          },
+          "note_sr": "Уводи се спор браће, али различитим поводом.",
+          "note_en": "The brothers’ dispute is introduced with different causes."
+        },
+        {
+          "sr": "Породични сукоб",
+          "en": "Family conflict",
+          "ranges": {
+            "vuk-2-098": [
+              29,
+              63
+            ],
+            "vuk-2-099": [
+              25,
+              71
+            ]
+          },
+          "note_sr": "Анђелија у првом запису спречава раздор; други развија раздвојени живот.",
+          "note_en": "Anđelija averts discord in the first witness; the other develops separate lives."
+        },
+        {
+          "sr": "Преокрет",
+          "en": "Turning point",
+          "ranges": {
+            "vuk-2-098": [
+              64,
+              88
+            ],
+            "vuk-2-099": [
+              72,
+              82
+            ]
+          },
+          "note_sr": "Соколова поука наспрам братовљеве песме.",
+          "note_en": "The falcon’s analogy contrasts with the brother’s song."
+        },
+        {
+          "sr": "Исход",
+          "en": "Resolution",
+          "ranges": {
+            "vuk-2-098": [
+              89,
+              102
+            ],
+            "vuk-2-099": [
+              83,
+              117
+            ]
+          },
+          "note_sr": "Помирење насупрот сложенијем исходу другог записа.",
+          "note_en": "Reconciliation contrasts with the more complex outcome of the second witness."
+        }
+      ]
+    },
+    {
+      "ids": [
+        "vuk-1-230",
+        "vuk-1-231"
+      ],
+      "episodes": [
+        {
+          "sr": "Небеска женидба",
+          "en": "Celestial wedding",
+          "ranges": {
+            "vuk-1-230": [
+              1,
+              3
+            ],
+            "vuk-1-231": [
+              1,
+              3
+            ]
+          },
+          "note_sr": "Звезда уговара женидбу Месеца муњом.",
+          "note_en": "The star arranges the Moon’s marriage to Lightning."
+        },
+        {
+          "sr": "Свадбене улоге",
+          "en": "Ceremonial roles",
+          "ranges": {
+            "vuk-1-230": [
+              4,
+              16
+            ],
+            "vuk-1-231": [
+              4,
+              11
+            ]
+          },
+          "note_sr": "Разликују се учесници и расподела улога.",
+          "note_en": "The participants and ceremonial roles differ."
+        },
+        {
+          "sr": "Дарови и моћи",
+          "en": "Gifts and powers",
+          "ranges": {
+            "vuk-1-230": [
+              17,
+              22
+            ],
+            "vuk-1-231": [
+              12,
+              19
+            ]
+          },
+          "note_sr": "Дарови се везују за небеске појаве.",
+          "note_en": "Gifts are connected to celestial phenomena."
+        }
+      ]
+    },
+    {
+      "ids": [
+        "vuk-1-398",
+        "vuk-1-399"
+      ],
+      "episodes": [
+        {
+          "sr": "Призор крај воде",
+          "en": "Waterside setting",
+          "ranges": {
+            "vuk-1-398": [
+              1,
+              3
+            ],
+            "vuk-1-399": [
+              1,
+              3
+            ]
+          },
+          "note_sr": "Анђелија и бресква наспрам Маре и босиљка.",
+          "note_en": "Anđelija and peach contrast with Mara and basil."
+        },
+        {
+          "sr": "Одбијање старог просца",
+          "en": "Elderly suitor refused",
+          "ranges": {
+            "vuk-1-398": [
+              4,
+              12
+            ],
+            "vuk-1-399": [
+              4,
+              13
+            ]
+          },
+          "note_sr": "Оба записа одбијају старог просца.",
+          "note_en": "Both witnesses reject the elderly suitor."
+        },
+        {
+          "sr": "Поновљени призор",
+          "en": "Repeat of the setting",
+          "ranges": {
+            "vuk-1-398": [
+              14,
+              16
+            ],
+            "vuk-1-399": [
+              15,
+              17
+            ]
+          },
+          "note_sr": "Почетни призор се враћа.",
+          "note_en": "The opening scene recurs."
+        },
+        {
+          "sr": "Прихватање младог просца",
+          "en": "Young suitor welcomed",
+          "ranges": {
+            "vuk-1-398": [
+              17,
+              25
+            ],
+            "vuk-1-399": [
+              18,
+              30
+            ]
+          },
+          "note_sr": "Други запис развија временске појединости.",
+          "note_en": "The second witness develops time-of-day details."
+        }
+      ]
+    },
+    {
+      "ids": [
+        "vuk-1-542",
+        "vuk-1-543"
+      ],
+      "episodes": [
+        {
+          "sr": "Три туге",
+          "en": "Three sorrows",
+          "ranges": {
+            "vuk-1-542": [
+              1,
+              2
+            ],
+            "vuk-1-543": [
+              1,
+              4
+            ]
+          },
+          "note_sr": "Паралелни увод у три туге.",
+          "note_en": "Parallel introduction to three sorrows."
+        },
+        {
+          "sr": "Узроци туге",
+          "en": "Causes of grief",
+          "ranges": {
+            "vuk-1-542": [
+              3,
+              8
+            ],
+            "vuk-1-543": [
+              5,
+              16
+            ]
+          },
+          "note_sr": "Прва два узрока мењају редослед.",
+          "note_en": "The first two causes change order."
+        },
+        {
+          "sr": "Замишљене последње жеље",
+          "en": "Imagined last wishes",
+          "ranges": {
+            "vuk-1-542": [
+              9,
+              14
+            ],
+            "vuk-1-543": [
+              17,
+              30
+            ]
+          },
+          "note_sr": "Пролазници и цвет наспрам коња и жалости.",
+          "note_en": "Passers-by and flower contrast with horse and mourning."
+        }
+      ]
+    },
+    {
+      "ids": [
+        "petr-1-010",
+        "petr-1-011"
+      ],
+      "episodes": [
+        {
+          "sr": "Прелазак мора",
+          "en": "Crossing the sea",
+          "ranges": {
+            "petr-1-010": [
+              1,
+              3
+            ],
+            "petr-1-011": [
+              1,
+              4
+            ]
+          },
+          "note_sr": "Вила прелази море на коњу.",
+          "note_en": "A fairy crosses the sea on horseback."
+        },
+        {
+          "sr": "Коњева питања",
+          "en": "Horse’s questions",
+          "ranges": {
+            "petr-1-010": [
+              4,
+              10
+            ],
+            "petr-1-011": [
+              5,
+              11
+            ]
+          },
+          "note_sr": "Питања о свету и људима.",
+          "note_en": "Questions about the world and its people."
+        },
+        {
+          "sr": "Вилини одговори",
+          "en": "Fairy’s answers",
+          "ranges": {
+            "petr-1-010": [
+              11,
+              18
+            ],
+            "petr-1-011": [
+              12,
+              19
+            ]
+          },
+          "note_sr": "Косово и простор у првом, Измир и Мисир у другом; исти завршни стихови.",
+          "note_en": "Kosovo and space in the first, Izmir and Egypt in the other; common final lines."
+        }
+      ]
+    },
+    {
+      "ids": [
+        "petr-1-027",
+        "petr-1-028"
+      ],
+      "episodes": [
+        {
+          "sr": "Почетак молитве",
+          "en": "Opening invocation",
+          "ranges": {
+            "petr-1-027": [
+              1,
+              2
+            ],
+            "petr-1-028": [
+              1,
+              1
+            ]
+          },
+          "note_sr": "Почетна обраћања.",
+          "note_en": "Opening invocations."
+        },
+        {
+          "sr": "Небески призор",
+          "en": "Heavenly scene",
+          "ranges": {
+            "petr-1-027": [
+              3,
+              6
+            ],
+            "petr-1-028": [
+              2,
+              6
+            ]
+          },
+          "note_sr": "Сродне небеске представе.",
+          "note_en": "Related heavenly imagery."
+        },
+        {
+          "sr": "Заштита",
+          "en": "Protection",
+          "ranges": {
+            "petr-1-027": [
+              7,
+              8
+            ],
+            "petr-1-028": [
+              7,
+              9
+            ]
+          },
+          "note_sr": "Крст и молба за миран сан.",
+          "note_en": "The cross and a prayer for safe sleep."
+        },
+        {
+          "sr": "Крај молитве",
+          "en": "Close of prayer",
+          "ranges": {
+            "petr-1-027": [
+              9,
+              12
+            ],
+            "petr-1-028": [
+              10,
+              13
+            ]
+          },
+          "note_sr": "Заштита у ноћи; оба записа завршавају Богом.",
+          "note_en": "Protection through the night; both witnesses end with God."
+        }
+      ]
+    },
+    {
+      "ids": [
+        "vuk-5-226",
+        "vuk-5-227"
+      ],
+      "episodes": [
+        {
+          "sr": "Мајчин сан",
+          "en": "Mother’s dream",
+          "ranges": {
+            "vuk-5-226": [
+              1,
+              4
+            ],
+            "vuk-5-227": [
+              1,
+              3
+            ]
+          },
+          "note_sr": "Симболично дрво наспрам изричите најаве.",
+          "note_en": "Symbolic tree versus explicit prophecy."
+        },
+        {
+          "sr": "Тражење тумачења",
+          "en": "Seeking interpretation",
+          "ranges": {
+            "vuk-5-226": [
+              5,
+              15
+            ],
+            "vuk-5-227": [
+              4,
+              15
+            ]
+          },
+          "note_sr": "Тумачење сна наспрам сусрета са пастиром.",
+          "note_en": "Dream interpretation contrasts with meeting a shepherd."
+        },
+        {
+          "sr": "Испуњење",
+          "en": "Fulfilment",
+          "ranges": {
+            "vuk-5-226": [
+              16,
+              22
+            ],
+            "vuk-5-227": [
+              16,
+              29
+            ]
+          },
+          "note_sr": "Тумачење предсказања наспрам прославе рођења.",
+          "note_en": "Interpretation of prophecy contrasts with celebration of the birth."
+        }
+      ]
+    },
+    {
+      "ids": [
+        "vuk-2-085",
+        "vuk-2-086"
+      ],
+      "episodes": [
+        {
+          "sr": "Полазак и припрема",
+          "en": "Departure and preparation",
+          "ranges": {
+            "vuk-2-085": [
+              1,
+              51
+            ],
+            "vuk-2-086": [
+              1,
+              48
+            ]
+          },
+          "note_sr": "Различито развијена припрема за пут.",
+          "note_en": "Different elaboration of the preparations."
+        },
+        {
+          "sr": "Преображај",
+          "en": "Transformation",
+          "ranges": {
+            "vuk-2-085": [
+              52,
+              70
+            ],
+            "vuk-2-086": [
+              49,
+              61
+            ]
+          },
+          "note_sr": "У једном се Секула претвара у змију, у другом су преображена оба супарника.",
+          "note_en": "In one Sekula becomes a snake; in the other both opponents transform."
+        },
+        {
+          "sr": "Забуна",
+          "en": "Mistaken identity",
+          "ranges": {
+            "vuk-2-085": [
+              71,
+              84
+            ],
+            "vuk-2-086": [
+              62,
+              90
+            ]
+          },
+          "note_sr": "Препознавање је онемогућено животињским облицима.",
+          "note_en": "Animal forms obscure recognition."
+        },
+        {
+          "sr": "Завршетак",
+          "en": "Ending",
+          "ranges": {
+            "vuk-2-085": [
+              85,
+              103
+            ],
+            "vuk-2-086": [
+              91,
+              115
+            ]
+          },
+          "note_sr": "Различити завршни разговори.",
+          "note_en": "Different concluding conversations."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "sr": "абајлија",
+      "lat": "abajlija",
+      "pat": "abajlij(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Покривач преко седла.",
+      "def_en": "A covering laid over a saddle.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 1",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 1",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000021.jpg"
+      },
+      "example": {
+        "id": "vuk-2-100",
+        "line": 56
+      }
+    },
+    {
+      "sr": "авдес",
+      "lat": "avdes",
+      "pat": "avdes(?:a|u|om|i)?",
+      "def_sr": "Обредно прање пре муслиманске молитве.",
+      "def_en": "Ritual ablution before Muslim prayer.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 1",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 1",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000021.jpg"
+      },
+      "example": {
+        "id": "vuk-3-014",
+        "line": 154
+      }
+    },
+    {
+      "sr": "авлија",
+      "lat": "avlija",
+      "pat": "avlij(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Ограђено кућно двориште.",
+      "def_en": "An enclosed domestic courtyard.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 1",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 1",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000021.jpg"
+      },
+      "example": {
+        "id": "vuk-1-344",
+        "line": 111
+      }
+    },
+    {
+      "sr": "ага",
+      "lat": "aga",
+      "pat": "ag(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Титула господара или старешине у османском друштву.",
+      "def_en": "A title for a master or official in Ottoman society.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 2",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 2",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000022.jpg"
+      },
+      "example": {
+        "id": "vuk-1-367",
+        "line": 1
+      }
+    },
+    {
+      "sr": "агалук",
+      "lat": "agaluk",
+      "pat": "agala?uk(?:a|u|om|i)?",
+      "def_sr": "Звање или достојанство аге.",
+      "def_en": "The rank or dignity of an aga.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 2",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 2",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000022.jpg"
+      },
+      "example": {
+        "id": "vuk-1-406",
+        "line": 16
+      }
+    },
+    {
+      "sr": "аздија",
+      "lat": "azdija",
+      "pat": "azdij(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Дуга свечана одећа.",
+      "def_en": "A long robe or garment.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 2",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 2",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000022.jpg"
+      },
+      "example": {
+        "id": "vuk-1-345",
+        "line": 22
+      }
+    },
+    {
+      "sr": "адет",
+      "lat": "adet",
+      "pat": "adet(?:a|u|om|i|ima|e)?",
+      "def_sr": "Обичај, устаљена пракса.",
+      "def_en": "An established custom or practice.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 2",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 2",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000022.jpg"
+      },
+      "example": {
+        "id": "vuk-1-406",
+        "line": 18
+      }
+    },
+    {
+      "sr": "аждаха",
+      "lat": "aždaha",
+      "pat": "aždah(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Чудовиште налик великој змији или змају.",
+      "def_en": "A legendary serpent or dragon-like creature.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 2",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 2",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000022.jpg"
+      },
+      "example": {
+        "id": "vuk-2-008",
+        "line": 151
+      }
+    },
+    {
+      "sr": "акшам",
+      "lat": "akšam",
+      "pat": "akšam(?:a|u|om|i)?",
+      "def_sr": "Вечерње доба; у исламској традицији молитва после заласка сунца.",
+      "def_en": "Evening; in Islam the prayer after sunset.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 3",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 3",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000023.jpg"
+      },
+      "example": {
+        "id": "vuk-3-005",
+        "line": 64
+      }
+    },
+    {
+      "sr": "алај",
+      "lat": "alaj",
+      "pat": "alaj(?:a|u|em|i|ima)?",
+      "def_sr": "Свечана поворка или организован скуп.",
+      "def_en": "A ceremonial procession or organised company.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 3",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 3",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000023.jpg"
+      },
+      "example": {
+        "id": "vuk-2-063",
+        "line": 42
+      }
+    },
+    {
+      "sr": "алат",
+      "lat": "alat",
+      "pat": "alat(?:a|u|om|i|ima|e)?",
+      "def_sr": "У песмама може означавати риђег коња или оруђе, зависно од контекста.",
+      "def_en": "Depending on context, a chestnut horse or a tool.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 4",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 4",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000024.jpg"
+      },
+      "example": {
+        "id": "vuk-1-385",
+        "line": 17
+      }
+    },
+    {
+      "sr": "аманет",
+      "lat": "amanet",
+      "pat": "amanet(?:a|u|om|i|ima|e)?",
+      "def_sr": "Нешто поверено на чување или извршење; завет или последња жеља.",
+      "def_en": "A trust, charge, pledge, or last wish entrusted to another.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 4",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 4",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000024.jpg"
+      },
+      "example": {
+        "id": "vuk-2-025",
+        "line": 249
+      }
+    },
+    {
+      "sr": "аман",
+      "lat": "aman",
+      "pat": "aman",
+      "def_sr": "Узвик којим се моли за милост или изражава преклињање.",
+      "def_en": "An exclamation pleading for mercy or expressing entreaty.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 4",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 4",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000024.jpg"
+      },
+      "example": {
+        "id": "vuk-3-008",
+        "line": 134
+      }
+    },
+    {
+      "sr": "алем",
+      "lat": "alem",
+      "pat": "alem(?:a|u|om|i|ima|e)?",
+      "def_sr": "Драги камен, нарочито у описима украса.",
+      "def_en": "A precious stone, often in descriptions of ornaments.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 4",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 4",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000024.jpg"
+      },
+      "example": {
+        "id": "vuk-2-088",
+        "line": 58
+      }
+    },
+    {
+      "sr": "антерија",
+      "lat": "anterija",
+      "pat": "anterij(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Дуга одећа с рукавима ношена испод друге одеће.",
+      "def_en": "A long-sleeved garment worn under outer clothing.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 5",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 5",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000025.jpg"
+      },
+      "example": {
+        "id": "vuk-1-651",
+        "line": 22
+      }
+    },
+    {
+      "sr": "амбар",
+      "lat": "ambar",
+      "pat": "ambar(?:a|u|om|i|ima|e)?",
+      "def_sr": "Спремиште за жито.",
+      "def_en": "A granary or grain store.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 5",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 5",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000025.jpg"
+      },
+      "example": {
+        "id": "vuk-5-322",
+        "line": 3
+      }
+    },
+    {
+      "sr": "амбер",
+      "lat": "amber",
+      "pat": "amber(?:a|u|om|i|ima|e)?",
+      "def_sr": "Мирисна материја употребљавана у парфемима.",
+      "def_en": "An aromatic substance historically used in perfumes.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 5",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 5",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000025.jpg"
+      },
+      "example": {
+        "id": "vuk-1-498",
+        "line": 1
+      }
+    },
+    {
+      "sr": "аршин",
+      "lat": "aršin",
+      "pat": "aršin(?:a|u|om|i|ima|e)?",
+      "def_sr": "Стара мера дужине чија је величина зависила од места и доба.",
+      "def_en": "A historical unit of length whose value varied by region and period.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 7",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 7",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000027.jpg"
+      },
+      "example": {
+        "id": "vuk-1-242",
+        "line": 10
+      }
+    },
+    {
+      "sr": "армаган",
+      "lat": "armagan",
+      "pat": "armagan(?:a|u|om|i|ima|e)?",
+      "def_sr": "Дар или поклон.",
+      "def_en": "A present or gift.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 7",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 7",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000027.jpg"
+      },
+      "example": {
+        "id": "vuk-1-618",
+        "line": 3
+      }
+    },
+    {
+      "sr": "аферим",
+      "lat": "aferim",
+      "pat": "aferim",
+      "def_sr": "Узвик одобравања или похвале.",
+      "def_en": "An exclamation of approval or praise.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 8",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 8",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000028.jpg"
+      },
+      "example": {
+        "id": "vuk-2-024",
+        "line": 47
+      }
+    },
+    {
+      "sr": "ат",
+      "lat": "at",
+      "pat": "at(?:a|u|om|i|ima|e)?",
+      "def_sr": "Коњ, у епским описима често племенитог порекла.",
+      "def_en": "A horse, often of fine breeding in epic verse.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 8",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 8",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000028.jpg"
+      },
+      "example": {
+        "id": "vuk-1-647",
+        "line": 123
+      }
+    },
+    {
+      "sr": "ашик",
+      "lat": "ašik",
+      "pat": "ašik(?:a|u|om|i|ima|e)?",
+      "def_sr": "Заљубљена особа, драги.",
+      "def_en": "A lover or sweetheart.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 9",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 9",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000029.jpg"
+      },
+      "example": {
+        "id": "vuk-1-636",
+        "line": 20
+      }
+    },
+    {
+      "sr": "ашиковати",
+      "lat": "ašikovati",
+      "pat": "ašik(?:ovati|uje|uju|uješ|ujem|ovao|ovala|ovali|ovahu|ovah|ovanja)",
+      "def_sr": "Удварати се, водити љубавни разговор.",
+      "def_en": "To court or converse romantically.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 9",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 9",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000029.jpg"
+      },
+      "example": {
+        "id": "vuk-1-359",
+        "line": 3
+      }
+    },
+    {
+      "sr": "бабине",
+      "lat": "babine",
+      "pat": "babin(?:e|a|ama)",
+      "def_sr": "Посете и дарови поводом рођења детета.",
+      "def_en": "Visits and gifts following the birth of a child.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 10",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 10",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000030.jpg"
+      },
+      "example": {
+        "id": "vuk-1-709",
+        "line": 21
+      }
+    },
+    {
+      "sr": "бабо",
+      "lat": "babo",
+      "pat": "babo|bab[aeui]|babom",
+      "def_sr": "Отац; регионални облик обраћања.",
+      "def_en": "Father; a regional form of address.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 10",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 10",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000030.jpg"
+      },
+      "example": {
+        "id": "vuk-1-005",
+        "line": 2
+      }
+    },
+    {
+      "sr": "бадњак",
+      "lat": "badnjak",
+      "pat": "badnj(?:ak|aka|aku|akom|aci|ake|acima)",
+      "def_sr": "Дрво које се традиционално ложи о Бадњој вечери.",
+      "def_en": "The log traditionally burned on Christmas Eve.",
+      "source": {
+        "sr": "Вук Караџић, Српски рјечник (1852), стр. 11",
+        "en": "Vuk Karadžić, Serbian Dictionary (1852), p. 11",
+        "url": "https://digital.bms.rs/ebiblioteka/pageFlip/publications/1255/000031.jpg"
+      },
+      "example": {
+        "id": "vuk-5-188",
+        "line": 3
+      }
+    },
+    {
+      "sr": "девер",
+      "lat": "dever",
+      "pat": "d(?:j|ij)?ever(?:a|u|om|i|ima|e)?|đever(?:a|u|om|i|ima|e)?",
+      "def_sr": "Мужев брат; у свадби прати и предаје невесту младожењи.",
+      "def_en": "The husband’s brother; also the wedding attendant who escorts the bride.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f1ZmXhU%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-001",
+        "line": 12
+      }
+    },
+    {
+      "sr": "мегдан",
+      "lat": "megdan",
+      "pat": "me[gj]dan(?:a|u|om|i|ima|e)?",
+      "def_sr": "Двобој или јавна борба; може значити и место надметања.",
+      "def_en": "A contest or duel; also the grounds for such a contest.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=e1tgXRQ%3D&keyword=megdan&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-639",
+        "line": 10
+      }
+    },
+    {
+      "sr": "ђогат",
+      "lat": "đogat",
+      "pat": "đogat(?:a|u|om|i|ima|e)?",
+      "def_sr": "Коњ светле или беле длаке.",
+      "def_en": "A white or light-coated horse.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=fF5vWxM%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-724",
+        "line": 56
+      }
+    },
+    {
+      "sr": "кондир",
+      "lat": "kondir",
+      "pat": "kondir(?:a|u|om|i|ima|e)?",
+      "def_sr": "Суд за пиће, често врч.",
+      "def_en": "A drinking vessel, often a pitcher.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=elpnWBg%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-104",
+        "line": 1
+      }
+    },
+    {
+      "sr": "калпак",
+      "lat": "kalpak",
+      "pat": "kalp(?:ak|aka|aku|akom|aci|ake|acima)",
+      "def_sr": "Висока, често крзнена капа.",
+      "def_en": "A tall cap, often made of fur.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=el5mWRY%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-234",
+        "line": 17
+      }
+    },
+    {
+      "sr": "чардак",
+      "lat": "čardak",
+      "pat": "čard(?:ak|aka|aku|akom|aci|ake|acima)",
+      "def_sr": "Кућа или просторија на спрату, често за пријем гостију.",
+      "def_en": "A house or upper-storey chamber, often for receiving guests.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f1tgWRE%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-342",
+        "line": 56
+      }
+    },
+    {
+      "sr": "бег",
+      "lat": "beg",
+      "pat": "beg(?:a|u|om|ovi|ova|ovima|ove)?",
+      "def_sr": "Османска титула угледника, племића или старешине.",
+      "def_en": "An Ottoman title for a notable, noble or official.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=eVxiXA%3D%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-283",
+        "line": 3
+      }
+    },
+    {
+      "sr": "паша",
+      "lat": "paša",
+      "pat": "paš(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Високи османски управни или војни достојанственик.",
+      "def_en": "A senior Ottoman administrative or military dignitary.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=eV9nXhA%3D&keyword=pa%C5%A1a&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-171",
+        "line": 6
+      }
+    },
+    {
+      "sr": "везир",
+      "lat": "vezir",
+      "pat": "vezir(?:a|u|om|i|ima|e)?",
+      "def_sr": "Високи османски државни достојанственик.",
+      "def_en": "A high Ottoman government official.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f19uXRh%2B&keyword=vezir&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-467",
+        "line": 16
+      }
+    },
+    {
+      "sr": "кадија",
+      "lat": "kadija",
+      "pat": "kadij(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Судија који суди по исламском верском праву.",
+      "def_en": "A judge administering Islamic religious law.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=el9gXRg%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-659",
+        "line": 8
+      }
+    },
+    {
+      "sr": "делија",
+      "lat": "delija",
+      "pat": "delij(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Јунак или срчан момак; историјски назив војне службе.",
+      "def_en": "A valiant youth or hero; historically also an Ottoman military designation.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f1lvUBY%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-398",
+        "line": 4
+      }
+    },
+    {
+      "sr": "чауш",
+      "lat": "čauš",
+      "pat": "čauš(?:a|u|em|i|ima|e)?",
+      "def_sr": "На свадби води поворку и брине о реду; такође османски чин.",
+      "def_en": "At a wedding, the marshal of the procession; also an Ottoman rank.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f1tgUBg%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-2-012",
+        "line": 182
+      }
+    },
+    {
+      "sr": "харач",
+      "lat": "harač",
+      "pat": "harač(?:a|u|em|i|ima|e)?",
+      "def_sr": "Историјски намет или данак.",
+      "def_en": "A historical levy or tribute.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=fV5gXBc%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-2-037",
+        "line": 4
+      }
+    },
+    {
+      "sr": "конак",
+      "lat": "konak",
+      "pat": "kon(?:ak|aka|aku|akom|aci|ake|acima)",
+      "def_sr": "Место за преноћиште или становање, понекад достојанственикова резиденција.",
+      "def_en": "Lodging or residence, sometimes the house of a dignitary.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=elpmWRU%3D&keyword=konak&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-297",
+        "line": 18
+      }
+    },
+    {
+      "sr": "дућан",
+      "lat": "dućan",
+      "pat": "dućan(?:a|u|om|i|ima|e)?",
+      "def_sr": "Трговачка радња.",
+      "def_en": "A shop or merchant’s premises.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=fF9vXBI%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-485",
+        "line": 5
+      }
+    },
+    {
+      "sr": "ђердан",
+      "lat": "đerdan",
+      "pat": "đerdan(?:a|u|om|i|ima|e)?",
+      "def_sr": "Огрлица, често од новца или бисера.",
+      "def_en": "A necklace, often made of coins or pearls.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=fF5uXxE%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-289",
+        "line": 7
+      }
+    },
+    {
+      "sr": "ћилим",
+      "lat": "ćilim",
+      "pat": "ćilim(?:a|u|om|i|ima|e)?",
+      "def_sr": "Ткани простир или тепих.",
+      "def_en": "A woven rug or carpet.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f1phURM%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-4-048",
+        "line": 63
+      }
+    },
+    {
+      "sr": "капија",
+      "lat": "kapija",
+      "pat": "kapij(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Велика врата у огради, зиду или грађевини.",
+      "def_en": "A large gate in an enclosure, wall or building.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=el5jWRY%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-724",
+        "line": 43
+      }
+    },
+    {
+      "sr": "чакшире",
+      "lat": "čakšire",
+      "pat": "čakšir(?:e|a|ama)",
+      "def_sr": "Традиционалне мушке панталоне.",
+      "def_en": "Traditional men’s trousers.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f1tjWRA%3D&keyword=%C4%8Dak%C5%A1ire&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-517",
+        "line": 12
+      }
+    },
+    {
+      "sr": "јелек",
+      "lat": "jelek",
+      "pat": "jel(?:ek|eka|eku|ekom|eci|eke|ecima)",
+      "def_sr": "Прслук, често украшен.",
+      "def_en": "A vest, often ornamented.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=fVZgUBg%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-242",
+        "line": 22
+      }
+    },
+    {
+      "sr": "дизгин",
+      "lat": "dizgin",
+      "pat": "dizgin(?:a|u|om|i|ima|e)?",
+      "def_sr": "Узде којима се води коњ.",
+      "def_en": "Reins used to guide a horse.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f1dvXhI%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-2-029",
+        "line": 229
+      }
+    },
+    {
+      "sr": "грош",
+      "lat": "groš",
+      "pat": "groš(?:a|u|em|i|ima|e|eva|evi|evima)?",
+      "def_sr": "Историјска новчана јединица променљиве вредности.",
+      "def_en": "A historical monetary unit of variable value.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=fV9gURU%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-337",
+        "line": 24
+      }
+    },
+    {
+      "sr": "дукат",
+      "lat": "dukat",
+      "pat": "dukat(?:a|u|om|i|ima|e)?",
+      "def_sr": "Стари новац, у песмама најчешће златник.",
+      "def_en": "A historical coin, typically gold in the poems.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=fF5mURY%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-097",
+        "line": 7
+      }
+    },
+    {
+      "sr": "утва",
+      "lat": "utva",
+      "pat": "utv(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Водена птица; у поезији често златокрила.",
+      "def_en": "A waterbird, often golden-winged in verse.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f19gURh6&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-737",
+        "line": 49
+      }
+    },
+    {
+      "sr": "дилбер",
+      "lat": "dilber",
+      "pat": "dilber(?:a|u|om|i|ima|e)?",
+      "def_sr": "Драги, вољени младић; као придев и лепа, драга девојка.",
+      "def_en": "A beloved young man; as an epithet, a beautiful or dear maiden.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f1dkUBU%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-303",
+        "line": 4
+      }
+    },
+    {
+      "sr": "шефтелија",
+      "lat": "šeftelija",
+      "pat": "šeftelij(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Бресква.",
+      "def_en": "Peach, the fruit or tree.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=d1hlWxM%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-5-445",
+        "line": 3
+      }
+    },
+    {
+      "sr": "кум",
+      "lat": "kum",
+      "pat": "kum(?:a|u|om|ovi|ova|ove|ovima)?",
+      "def_sr": "Крштењски кум или свадбени сведок, посебна веза сродства и обреда.",
+      "def_en": "A godfather or wedding sponsor, creating a ritual kinship bond.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=eldjXRc%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-098",
+        "line": 1
+      }
+    },
+    {
+      "sr": "сват",
+      "lat": "svat",
+      "pat": "svat(?:a|u|om|i|ima|e|ovi|ova|ovima|ove)?",
+      "def_sr": "Учесник свадбене поворке.",
+      "def_en": "A member of the wedding procession.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=d1liXxE%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-001",
+        "line": 1
+      }
+    },
+    {
+      "sr": "јорган",
+      "lat": "jorgan",
+      "pat": "jorgan(?:a|u|om|i|ima|e)?",
+      "def_sr": "Дебео покривач за постељу.",
+      "def_en": "A thick quilt or bedcover.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=el9nWhU%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-294",
+        "line": 9
+      }
+    },
+    {
+      "sr": "чесма",
+      "lat": "česma",
+      "pat": "česm(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Уређен извор воде, често јавни.",
+      "def_en": "A fountain or water spout, often public.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f1tvWBg%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-7-024",
+        "line": 32
+      }
+    },
+    {
+      "sr": "седеф",
+      "lat": "sedef",
+      "pat": "sedef(?:a|u|om|i|ima|e)?",
+      "def_sr": "Сјајна унутрашња материја шкољке, употребљавана за украсе.",
+      "def_en": "Mother-of-pearl, used for decoration.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=dlZlXRA%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-382",
+        "line": 3
+      }
+    },
+    {
+      "sr": "калауз",
+      "lat": "kalauz",
+      "pat": "kalauz(?:a|u|om|i|ima|e)?",
+      "def_sr": "Водич који познаје пут.",
+      "def_en": "A guide familiar with the route.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=el9uXBc%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-3-046",
+        "line": 47
+      }
+    },
+    {
+      "sr": "босиљак",
+      "lat": "bosiljak",
+      "pat": "bosilj(?:ak|ka|ku|kom|ci|ke|cima)",
+      "def_sr": "Мирисна биљка која се јавља у љубавним и обредним песмама.",
+      "def_en": "Basil, a fragrant herb found in love and ceremonial songs.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f19iXBI%3D&keyword=bosiljak&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-162",
+        "line": 6
+      }
+    },
+    {
+      "sr": "кандило",
+      "lat": "kandilo",
+      "pat": "kandil(?:o|a|u|om|ima)",
+      "def_sr": "Уљана светиљка која гори пред иконом.",
+      "def_en": "A devotional oil lamp burning before an icon.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=el5lWxY%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-6-048",
+        "line": 11
+      }
+    },
+    {
+      "sr": "чалма",
+      "lat": "čalma",
+      "pat": "čalm(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Повез од платна око главе, турбан.",
+      "def_en": "Cloth wrapped around the head; a turban.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f1tjWRk%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-234",
+        "line": 41
+      }
+    },
+    {
+      "sr": "задужбина",
+      "lat": "zadužbina",
+      "pat": "zadužbin(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Трајно добротворно или верско завештање; често манастир или црква.",
+      "def_en": "A lasting charitable or religious endowment, often a monastery or church.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f15nWRd%2F&keyword=zadu%C5%BEbina&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-217",
+        "line": 60
+      }
+    },
+    {
+      "sr": "ђерђеф",
+      "lat": "đerđef",
+      "pat": "đerđef(?:a|u|om|i|ima|e)?",
+      "def_sr": "Рам на којем је затегнуто платно за вез.",
+      "def_en": "A frame holding fabric taut for embroidery.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=fF5uXxU%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-345",
+        "line": 174
+      }
+    },
+    {
+      "sr": "јаглук",
+      "lat": "jagluk",
+      "pat": "jagl(?:uk|uka|uku|ukom|uci|uke|ucima)",
+      "def_sr": "Марамица, често везена и дарована вољеној особи.",
+      "def_en": "A kerchief, often embroidered and given as a love token.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=fVdgXBA%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-286",
+        "line": 3
+      }
+    },
+    {
+      "sr": "дувак",
+      "lat": "duvak",
+      "pat": "duv(?:ak|aka|aku|akom|aci|ake|acima)",
+      "def_sr": "Невестин вео.",
+      "def_en": "A bridal veil.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=fF5kURM%3D&keyword=duvak&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-344",
+        "line": 36
+      }
+    },
+    {
+      "sr": "ибрик",
+      "lat": "ibrik",
+      "pat": "ibr(?:ik|ika|iku|ikom|ici|ike|icima)",
+      "def_sr": "Посуда с уским грлом за воду или другу течност.",
+      "def_en": "A narrow-necked jug for water or other liquid.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=fVtlXhA%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-2-028",
+        "line": 39
+      }
+    },
+    {
+      "sr": "ћехаја",
+      "lat": "ćehaja",
+      "pat": "ćehaj(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Управитељ, заступник или помоћник старешине у османској управи.",
+      "def_en": "A steward, representative or deputy in Ottoman administration.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=f1phWBM%3D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-3-042",
+        "line": 152
+      }
+    },
+    {
+      "sr": "гајтан",
+      "lat": "gajtan",
+      "pat": "gajtan(?:a|u|om|i|ima|e)?",
+      "def_sr": "Уплетена врпца, често украс на одећи.",
+      "def_en": "A braided cord, often used as clothing trim.",
+      "source": {
+        "sr": "Hrvatski jezični portal",
+        "en": "Hrvatski jezični portal",
+        "url": "https://hjp.znanje.hr/index.php?id=fFhiURU%253D&show=search_by_id"
+      },
+      "example": {
+        "id": "vuk-1-342",
+        "line": 57
+      }
+    },
+    {
+      "sr": "ферман",
+      "lat": "ferman",
+      "pat": "ferman(?:a|u|om|i|ima|e)?",
+      "def_sr": "Писана наредба или указ османског султана.",
+      "def_en": "A written order or decree of an Ottoman sultan.",
+      "source": {
+        "sr": "Хрватска енциклопедија",
+        "en": "Croatian Encyclopaedia",
+        "url": "https://www.enciklopedija.hr/clanak/ferman"
+      },
+      "example": {
+        "id": "vuk-2-057",
+        "line": 76
+      }
+    },
+    {
+      "sr": "хан",
+      "lat": "han",
+      "pat": "han(?:a|u|om|i|ima|e|ovi|ova|ovima|ove)?",
+      "def_sr": "Конак за путнике и њихове животиње; у другом контексту владарска титула.",
+      "def_en": "A roadside inn for travellers and animals; in another context a ruler’s title.",
+      "source": {
+        "sr": "Хрватска енциклопедија",
+        "en": "Croatian Encyclopaedia",
+        "url": "https://www.enciklopedija.hr/clanak/han"
+      },
+      "example": {
+        "id": "vuk-2-066",
+        "line": 199
+      }
+    },
+    {
+      "sr": "фереџа",
+      "lat": "feredža",
+      "pat": "feredž(?:a|e|i|u|o|om|ama)",
+      "def_sr": "Традиционална дуга женска спољна одећа у османској култури.",
+      "def_en": "A traditional long outer garment worn by women in Ottoman culture.",
+      "source": {
+        "sr": "Хрватска енциклопедија",
+        "en": "Croatian Encyclopaedia",
+        "url": "https://www.enciklopedija.hr/clanak/feredza"
+      },
+      "example": {
+        "id": "vuk-3-030",
+        "line": 80
+      }
+    },
+    {
+      "sr": "талир",
+      "lat": "talir",
+      "pat": "talir(?:a|u|om|i|ima|e)?",
+      "def_sr": "Стари велики сребрни новац.",
+      "def_en": "A historical large silver coin.",
+      "source": {
+        "sr": "Хрватска енциклопедија",
+        "en": "Croatian Encyclopaedia",
+        "url": "https://www.enciklopedija.hr/clanak/talir"
+      },
+      "example": {
+        "id": "vuk-1-777",
+        "line": 6
+      }
+    }
+  ]
+}
