@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 362" width="310" height="362">
-<title>С — Српска књижевност</title>
+<title>G — Gens</title>
 <desc>Е.Л., ornamental Cyrillic initial from N. Kutepov, vol. III, 1896–1911. Public domain. https://commons.wikimedia.org/wiki/File:Kutepov%27s_hunting_V3_-_letter_%D0%A1.jpg</desc>
 <defs>
  <filter id="lapis" color-interpolation-filters="sRGB">
@@ -10,5 +10,4 @@
 
  <rect x="15" y="11" width="280" height="340" rx="8" fill="none" stroke="#bc8738" stroke-width="7"/>
  <ellipse cx="155" cy="181" rx="114" ry="122" fill="#fff7df" stroke="#c09444" stroke-width="6"/>
- <path transform="translate(155 181) scale(1.30) translate(-159 -152)" fill="#862f26" d="M214 94V133H204C203 111 190 97 169 97C140 97 129 118 129 152C129 188 143 207 169 207C190 207 205 196 214 173L224 178C215 205 194 220 163 220C124 220 94 195 94 153C94 112 124 84 165 84C184 84 195 92 203 92L208 94H214Z"/>
- </svg>
+<!-- Playfair Display Bold, Claus Eggers Sørensen, SIL OFL --><path fill="#862f26" transform="translate(155 181) scale(0.24456521739130435 -0.24456521739130435) translate(-377.5 -354)" d="M405 722Q473 722 516 703Q559 684 593 657Q605 648 613 648Q632 648 638 708L661 708Q659 669 658 613.5Q657 558 657 466L634 466Q627 526 612.5 570.5Q598 615 559 647Q535 670 499.5 683Q464 696 428 696Q373 696 334 667.5Q295 639 270 590Q245 541 233 479.5Q221 418 221 352Q221 172 270.5 89Q320 6 413 6Q437 6 455 12Q473 18 484 26Q498 36 503 47.5Q508 59 508 78L508 176Q508 222 500.5 244.5Q493 267 471 275Q449 283 407 284L407 304Q428 303 457.5 302.5Q487 302 519 301.5Q551 301 578 301Q620 301 655 302Q690 303 712 304L712 284Q693 283 683.5 277Q674 271 670.5 253Q667 235 667 198L667 0L647 0Q646 17 639.5 37Q633 57 618 57Q611 57 599.5 53.5Q588 50 564 36Q527 15 486 0.5Q445 -14 400 -14Q284 -14 204 29Q124 72 83.5 152.5Q43 233 43 346Q43 460 89.5 544Q136 628 217.5 675Q299 722 405 722Z"/></svg>
