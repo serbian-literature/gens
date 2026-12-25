@@ -1,0 +1,40 @@
+{
+  "scope": "GENS source corpus f7bdc78646dc4d5a913c59ef1f95301201efcab6. Exact digital-text SHA256, null means no local transcription; source is cited URL and explicitly recorded revision, not identity inferred from title.",
+  "columns": [
+    "recordId",
+    "sha256",
+    "sourceURL",
+    "sourceRevision"
+  ],
+  "count": 6049,
+  "parts": [
+    {
+      "path": "corpus/philology-identities-01.json",
+      "count": 1000
+    },
+    {
+      "path": "corpus/philology-identities-02.json",
+      "count": 1000
+    },
+    {
+      "path": "corpus/philology-identities-03.json",
+      "count": 1000
+    },
+    {
+      "path": "corpus/philology-identities-04.json",
+      "count": 1000
+    },
+    {
+      "path": "corpus/philology-identities-05.json",
+      "count": 1000
+    },
+    {
+      "path": "corpus/philology-identities-06.json",
+      "count": 1000
+    },
+    {
+      "path": "corpus/philology-identities-07.json",
+      "count": 49
+    }
+  ]
+}
