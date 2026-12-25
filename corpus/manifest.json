@@ -1249,11 +1249,16 @@
     "source_only": 112,
     "historical_renditions": 20,
     "machine_translations": 13,
-    "atu_mapped": 10,
-    "textual_motif_links": 8,
+    "atu_mapped": 90,
+    "textual_motif_links": 19,
     "by_collection": {
       "vuk-tales": 123,
       "vrcevic-tales": 20
-    }
+    },
+    "atu_codes": 110,
+    "prose_entity_scan_witnesses": 143,
+    "prose_entity_entries": 50,
+    "prose_entity_paragraphs": 330,
+    "prose_entity_mentions": 2258
   }
 }
