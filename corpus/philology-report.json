@@ -1,0 +1,94 @@
+{
+  "scope": "GENS initial technical integration; source corpus Git commit f7bdc78646dc4d5a913c59ef1f95301201efcab6",
+  "corpus": {
+    "poemRecords": 5899,
+    "taleRecords": 143,
+    "distinctPoemGroups": 5352,
+    "distinctTaleGroups": 131,
+    "additionalAliasPositions": 7,
+    "totalSourceRecords": 6049,
+    "cardCoverage": 6049,
+    "exactEditionStatements": 72,
+    "editionStatementsPresent": 6042,
+    "aliasEditionPositionStatements": 7,
+    "sourceLinkPresent": 6049,
+    "localTexts": 5482,
+    "hashes": 5482,
+    "diplomaticLayers": 9,
+    "availability": {
+      "local": 5482,
+      "external": 567
+    },
+    "levels": {
+      "I": 5479,
+      "unknown": 3
+    },
+    "higherGrades": {
+      "II": 0,
+      "III": 0,
+      "IV": 0
+    },
+    "localCompleteness": {
+      "unchecked": 5149,
+      "fragment": 34,
+      "complete": 299
+    },
+    "facsimileSourceRecords": 400,
+    "localFacsimileLinks": 386,
+    "orthographyModernized": 10
+  },
+  "translations": {
+    "versions": 5426,
+    "ordinaryVersions": 5395,
+    "abridged": 31,
+    "cardCoverage": 5426,
+    "origin": {
+      "machine": 5294,
+      "human": 132
+    },
+    "completeness": {
+      "unchecked": 5356,
+      "fragment": 14,
+      "complete": 25,
+      "incomplete": 31
+    },
+    "review": {
+      "undocumented": 5426
+    },
+    "sourceVersionEvidence": {
+      "documented-source-hash-matches-current": 5294,
+      "exact-source-version-undocumented": 132
+    },
+    "exactTranslationHashes": 5426,
+    "levels": {
+      "I": 5426,
+      "unknown": 0,
+      "II": 0,
+      "III": 0,
+      "IV": 0
+    }
+  },
+  "checks": {
+    "initialHashVerification": {
+      "processed": 6042,
+      "nTr": 5395,
+      "previousOriginal": 3783,
+      "matchOriginal": 3783,
+      "previousTr": 5395,
+      "matchTr": 5395
+    },
+    "allOriginalRecordsMapped": true,
+    "allTranslationVersionsMapped": true,
+    "scope": "UTF-8 exact scalar SHA256 comparison against previously documented digests; no new manual comparison against printed source, full structure/collation/encoding tests not complete. I only for documented methods. Completeness based solely on explicit existing documentation, not translation_status alone. No new II, III, IV."
+  },
+  "exampleLinks": [
+    "https://serbian-literature.github.io/gens/#delo/vuk-1-001",
+    "https://serbian-literature.github.io/gens/#delo/vuk-1-161",
+    "https://serbian-literature.github.io/gens/#pripovetka/vuk-tale-1853-01",
+    "https://serbian-literature.github.io/gens/#delo/vuk-4-024",
+    "https://serbian-literature.github.io/gens/#delo/sanu-00040"
+  ],
+  "notes": [
+    "Distinct works are existing verified variant groups, not deduced from titles. Exact edition statements count distinct textual edition labels, not independently disambiguated editions. Source-only positions excluded from grades. Each locally stored translation has independent card and review unknown. Data without exact source provenance remains explicit."
+  ]
+}
