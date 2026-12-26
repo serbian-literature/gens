@@ -109,12 +109,13 @@
       "collectors": 5993,
       "recorders": 18,
       "performers": 3753,
-      "editionTitleNew": 4535,
+      "editionTitleNew": 3936,
       "sourceUnitKnown": 4079,
       "rastko": 123,
       "dayPrecision": 3599,
       "monthPrecision": 3,
-      "yearPrecision": 11
+      "yearPrecision": 11,
+      "comparisonOnlyEditionStatements": 599
     },
     "byCollection": {
       "vuk": {
@@ -126,7 +127,8 @@
         "collectors": 2017,
         "specific": 297,
         "sourceUnitKnown": 228,
-        "editionTitleNew": 751
+        "editionTitleNew": 152,
+        "comparisonOnlyEditionStatements": 599
       },
       "petranovic": {
         "n": 74,

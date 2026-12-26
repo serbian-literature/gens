@@ -64,7 +64,7 @@ function gpEvidence(p,alias,pos,n,info){
  }
  if(c==='vuk'&&p.volume===5&&p.edition_year===1896){
   e.sourceTitle=t('Викизворник, књ. V (заглавље 1896; државно издање у библиотечком каталогу: 1898; непосредни штампани предложак није доказан)','Wikisource, vol. V (heading: 1896; state edition in library catalogue: 1898; immediate printed base not established)');
-  e.editionTitle=t('Српске народне пјесме, књ. V, Биоград, Државна штампарија Краљевине Србије, 1898 (историјско издање за поређење)','Serbian Folk Songs, vol. V, Biograd, State Printing House of the Kingdom of Serbia, 1898 (historical edition for comparison)');
+  e.editionTitle=null;e.editionYear=null;e.publicationPlace=null;e.printer=null;e.printEditor=null;info[t('Историјско издање за поређење (не утврђени предложак)','Historical edition for comparison (not established as printed base)')]=t('Српске народне пјесме, књ. V, Биоград, Државна штампарија Краљевине Србије, 1898; прир. Љубомир Стојановић.','Serbian Folk Songs, vol. V, Biograd, State Printing House of the Kingdom of Serbia, 1898; ed. Ljubomir Stojanović.');
   info[t('Обухват везе до факсимила','Facsimile link scope')]=t('Државно издање из 1898. за поређење; заглавље индекса Викизворника наводи 1896.','The 1898 state edition is provided for comparison; the Wikisource index heading gives 1896.');
   info[t('Потврда године државног издања','State edition year verification')]='https://pretraziva.rs/pregled/srpske-narodne-pjesme-5-razlicne-zenske-pjesme';
  }
