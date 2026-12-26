@@ -18,3 +18,28 @@ function openTranslationCompare(p,versions,kind,line){
  panes.forEach((pane,i)=>pane.addEventListener('scroll',()=>{if(lock)return;lock=true;const max=pane.scrollHeight-pane.clientHeight,other=panes[1-i];other.scrollTop=max?pane.scrollTop/max*(other.scrollHeight-other.clientHeight):0;requestAnimationFrame(()=>lock=false)}));
  dialog.querySelector('button').onclick=()=>dialog.close();dialog.addEventListener('close',()=>dialog.remove(),{once:true});
 }
+/* Split context preview from maps, registers and verse analysis; full text remains an explicit link. */
+function openRecordContext(p,line,kind){
+ const dialog=document.createElement('dialog');dialog.className='gens-compare-dialog gens-context-dialog';
+ const source=p.text.trim().split(kind==='tale'?/\n\s*\n/:/\n/), n=Math.max(1,Math.min(source.length,Number(line)||1)),lo=Math.max(1,n-4),hi=Math.min(source.length,n+4);
+ const display=source.slice(lo-1,hi).map((x,i)=>'<p class="'+(lo+i===n?'context-active':'')+'"><small>'+String(lo+i)+'</small> '+esc(sr(x))+'</p>').join('');
+ const links=poemURL(p)+'/'+n;
+ dialog.innerHTML='<div class="gens-compare-top"><h2>'+t('Контекст одломка','Excerpt context')+'</h2><button type="button" aria-label="'+esc(t('Затвори','Close'))+'">×</button></div><div class="gens-context-columns"><section><h3>'+esc(poemTitle(p))+'</h3><p>'+esc(label(p.category))+' · '+esc(sourceLabel(p))+'</p><p>'+esc(en()?p.edition_en||p.edition:sr(p.edition))+'</p><a class="map-info-link" href="'+links+'" target="_blank" rel="noopener">'+t('Отвори цело дело','Open the full work')+' ↗</a><p><a href="'+safe(p.source_url)+'" target="_blank" rel="noopener">'+t('Извор','Source')+' ↗</a></p></section><section><h3>'+t('Српски · околни текст','Serbian · surrounding text')+'</h3><div class="gens-context-text">'+display+'</div></section></div>';
+ document.body.append(dialog);dialog.showModal();dialog.querySelector('button').onclick=()=>dialog.close();dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+}
+document.addEventListener('click',e=>{
+ if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||typeof path!=='function')return;
+ const route=path()[0];if(!['stihovi','reci-izrazi','likovi','lik','mesta','mesto','pretraga','motivi','recnik','pevaci','pevac','sakupljaci','sakupljac'].includes(route))return;
+ const a=e.target.closest('a[href]');if(!a||a.closest('.gens-context-dialog'))return;
+ let h;try{const u=new URL(a.href,location.href);if(u.origin!==location.origin||u.pathname!==location.pathname)return;h=u.hash.match(/^#(delo|pripovetka)\/([^/]+)\/(\d+)$/)}catch{return}
+ if(!h)return;const p=byId.get(decodeURIComponent(h[2]));if(!p||p.source_status==='linked_original'||!p.text)return;
+ e.preventDefault();e.stopImmediatePropagation();openRecordContext(p,Number(h[3]),h[1]==='pripovetka'?'tale':'poem');
+},true);
+function bindMapDetailPanel(selection,ids){
+ selection.querySelectorAll('.map-info-link').forEach(link=>link.addEventListener('click',e=>{
+ if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ const h=link.getAttribute('href')?.match(/^#mesto\/(.+)$/);if(!h)return;const item=ids.get(decodeURIComponent(h[1]));if(!item)return;
+ e.preventDefault();e.stopPropagation();const previous=selection.innerHTML,occ=(item.visible||[]).filter(o=>byId.has(o.id));let page=1;
+ const draw=()=>{const total=Math.max(1,Math.ceil(occ.length/30));selection.innerHTML='<div class="map-detail-head"><button type="button" class="map-detail-back">← '+t('Назад','Back')+'</button><h3>'+esc(entityName(item))+'</h3><p class="small">'+recordCount(occ.length)+'</p></div><div class="map-records">'+occ.slice((page-1)*30,page*30).map(o=>{const p=byId.get(o.id);return '<a href="'+poemURL(p)+(o.line?'/'+o.line:'')+'"><strong>'+esc(poemTitle(p))+'</strong><small>'+esc(sourceLabel(p))+'</small><q>'+nameHighlight(o.quote,item)+'</q></a>'}).join('')+'</div><div class="pagination"><button type="button" class="map-prev" '+(page===1?'disabled':'')+'>←</button><span>'+page+' / '+total+'</span><button type="button" class="map-next" '+(page===total?'disabled':'')+'>→</button></div><a class="small" href="'+entityLink(item)+'" target="_blank" rel="noopener">'+t('Цео регистар места','Full place register')+' ↗</a>';selection.querySelector('.map-detail-back').onclick=()=>{selection.innerHTML=previous;bindMapDetailPanel(selection,ids)};selection.querySelector('.map-prev').onclick=()=>{page--;draw()};selection.querySelector('.map-next').onclick=()=>{page++;draw()};selection.scrollTop=0};draw()
+ },true))
+}
