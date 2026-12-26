@@ -1,5 +1,85 @@
 /* GENS source-witness adapter. Data remains in the original TXT/JSON corpus.
    Reliability attaches only to the exact digital text, never to a title or collection. */
+
+/* Second source-evidence pass: original corpus and stored text versions stay immutable. */
+const gpBooks={
+ '1:1891':['https://pretraziva.rs/pregled/srpske-narodne-pjesme-1-razlicne-zenske-pjesme','Биоград','Штампарија Краљевине Србије'],
+ '2:1845':['https://digital.bms.rs/ebiblioteka/publications/view/1397','Беч','Штампарија Јерменског манастира'],
+ '2:1895':['https://pretraziva.rs/pregled/srpske-narodne-pjesme-2-pjesme-junacke-najstarije','Биоград','Штампарија Краљевине Србије'],
+ '3:1846':['https://digital.bms.rs/ebiblioteka/publications/view/1156','Беч','Штампарија Јерменског манастира'],
+ '3:1894':['https://pretraziva.rs/pregled/srpske-narodne-pjesme-3-pjesme-junacke-srednjijeh-vremena','Биоград','Штампарија Краљевине Србије'],
+ '4:1896':['https://pretraziva.rs/pregled/srpske-narodne-pjesme-4-pjesme-junacke-novijih-vremena-o-vojevanju-za-slobodu','Биоград','Штампарија Краљевине Србије'],
+ '5:1898':['https://pretraziva.rs/pregled/srpske-narodne-pjesme-5-razlicne-zenske-pjesme','Биоград','Државна штампарија Краљевине Србије','Љубомир Стојановић'],
+ '6:1899':['https://pretraziva.rs/browse/srpske-narodne-pjesme-6-pjesme-junacke-najstarije-i-srednjijeh-vremena','Биоград','Штампарија Краљевине Србије','Љубомир Стојановић'],
+ '7:1900':['https://pretraziva.rs/pregled/srpske-narodne-pjesme-7-pjesme-junacke-srednjijeh-vremena','Биоград','Штампарија Краљевине Србије','Љубомир Стојановић']
+};
+const gpHistoricalTales={1821:['https://digital.bms.rs/ebiblioteka/publications/view/657','Р19Ср II 350.1','138714119'],1853:['https://digital.bms.rs/ebiblioteka/publications/view/1256','Р19Ср II 359.1','130491143']};
+const gpRecovery={'vuk-5-042':'f4e9386bde532c16e03b8b9e2ef2aa773b6e6d10','vuk-1-192':'60a415680d007d97f2ff5b48a999f9d9cfb4d3e8','vuk-5-655':'ebcbbd32d0eabf49ffe7c11e381c742a7b94997a'};
+function gpVolumeEvidence(p,alias=null){
+ const c=sourceCollection(p),pos=sourcePosition(p,alias);
+ if(c==='vuk')return gpBooks[pos.volume+':'+pos.year]||null;
+ if(c==='vuk-tales')return gpHistoricalTales[p.edition_year]||null;
+ return null;
+}
+function gpRecorded(p){
+ const m=p.source_metadata||{},raw=String(m['Место и време бележења']||m['Време бележења']||'');
+ let z=raw.match(/^\s*(\d{1,2})\s*\.\s*(\d{1,2})\.?\s*((?:18|19|20)\d{2})\.?\s*/u);
+ if(z){let [,d,mm,y]=z,q=new Date(Date.UTC(+y,+mm-1,+d));if(q.getUTCDate()===+d&&q.getUTCMonth()===+mm-1)return {date:y+'-'+mm.padStart(2,'0')+'-'+d.padStart(2,'0'),place:raw.slice(z[0].length).replace(/^(?:године,?\s*|[-–,]\s*)/u,'').trim()||null}}
+ z=raw.match(/^\s*[Аа]вгуста\s+((?:18|19|20)\d{2})\.\s*(.*)$/u);if(z)return {date:z[1]+'-08',place:z[2].replace(/^године,?\s*/u,'').trim()||null};
+ z=raw.match(/^\s*(\d{1,2})\.\s*октобар\s+((?:18|19|20)\d{2})\.\s*(.*)$/u);if(z&&+z[1]>=1&&+z[1]<=31)return {date:z[2]+'-10-'+z[1].padStart(2,'0'),place:z[3].trim()||null};
+ let place=m['Место бележења']||m['Место']||null;
+ if(!place&&raw&&sourceCollection(p)==='zlatanovic'&&!/\d/.test(raw))place=raw;
+ if(!place&&sourceCollection(p)==='sanu')place=raw.match(/(?:на\s+)?градилишт[уеe]\s+ауто[-– ]?пута.*$/iu)?.[0]||null;
+ const note=String(m['Напомена о бележењу']||''),years=[...new Set(note.match(/\b(?:18|19|20)\d{2}\b/g)||[])];
+ return {date:years.length===1&&/(?:записао|записала|писао|писала|записив|записа|казивао|казивала)/iu.test(note)?years[0]:null,place}
+}
+function gpEvidence(p,alias,pos,n,info){
+ const c=sourceCollection(p),m=p.source_metadata||{},book=gpVolumeEvidence(p,alias),wiki=/wikisource\.org/i.test(p.source_url||''),r=gpRecorded(p),loc=value=>value?(en()?translit(value):sr(value)):null;
+ let e={sourceWorkTitle:alias?.title_sr||(p.title_kind==='incipit'?null:p.title_sr),collection:c==='sanu'?t('Фолклорна збирка Етнографског института САНУ','Institute of Ethnography SASA folklore collection'):p.edition||null,volume:['sanu','vila','zlatanovic'].includes(c)?null:pos.volume??null,unitNumber:n??null};
+ if(alias){info[t('Обухват везе до факсимила','Facsimile link scope')]=t('Засебан потврђени изворни положај.','Separate verified source position.');return e}
+ if(book&&c==='vuk'){e.publicationPlace=loc(book[1]);e.printer=loc(book[2]);e.printEditor=loc(book[3]);}
+ if(book)info[t('Обухват везе до факсимила','Facsimile link scope')]=gpSpecificFacsimile(p)?t('Снимак конкретног записа. Цела књига: ','Item-specific image. Complete volume: ')+book[0]:c==='vuk-tales'?t('Историјско издање за поређење; није штампани предложак електронског преписа из 1988.','Historical edition for comparison; not the 1988 printed base of the electronic transcription.'):t('Снимак целе књиге; конкретна страна није независно проверена.','Complete-volume scan; the specific item page has not been independently verified.');
+ e.recordingDate=r.date;e.recordingLocation=loc(r.place);
+ e.collector=loc(m['Сакупљач']||p.collector_person_sr||(['vuk','vuk-tales'].includes(c)?'Вук Стефановић Караџић':!['vila','sanu'].includes(c)?p.collector_sr:null));
+ e.recorder=loc(m['Записивач']||m['записивач']||m['казивач и записивач']||m['Забележио']);
+ e.performer=loc(m['Казивач']||m['казивач']||m['Казивач према извору']||m['казивач и записивач']);
+ if(!e.performer&&['vuk','vuk-tales'].includes(c)){let people=singerFor(p).map(a=>singerData.singers?.find(s=>s.id===a.singer_id)).filter(Boolean);if(people.length)e.performer=people.map(s=>en()?s.name_en:sr(s.name_sr)).join('; ')}
+ if(c==='sanu'){
+  e.publisher=t('Етнографски институт САНУ','Institute of Ethnography SASA');e.publicationPlace=t('Београд','Belgrade');e.editor=t('Ђорђина Трубарац Матић','Đorđina Trubarac Matić');
+  e.editionTitle=t('Дигитална база фолклорне збирке Етнографског института САНУ, 2022–, ISSN 2956-0632','Institute of Ethnography SASA Folklore Digital Database, 2022–, ISSN 2956-0632');e.sourceTitle=e.editionTitle;
+  let id=String(p.source_url||'').match(/[?&]mysqlid=(\d+)/)?.[1];if(id)info[t('Идентификатор дигиталне јединице (mysqlid)','Digital record identifier (mysqlid)')]=id;
+  if(p.archive_number!=null||p.source_number!=null)e.unitNumber=String(p.archive_number??p.source_number)+(p.archive_number_ambiguous?' · '+t('број није јединствен','non-unique archive number'):'');
+  if(!r.date&&m['Место и време бележења'])info[t('Датум није безбедно нормализовати; изворни запис','Date cannot safely be normalized; source wording')]=m['Место и време бележења'];
+ }
+ if(c==='vuk-tales'&&/rastko\.rs/i.test(p.source_url||'')){
+  e.editionTitle=t('Сабрана дела Вука Караџића, књ. III: Српске народне приповијетке, Просвета, Београд, 1988; прир. Мирослав Пантић','Collected Works of Vuk Karadžić, vol. III: Serbian Folk Tales, Prosveta, Belgrade, 1988; ed. Miroslav Pantić');e.sourceTitle=e.editionTitle;e.editionYear=1988;e.publisher='Просвета / Prosveta';e.publicationPlace=t('Београд','Belgrade');e.printEditor=t('Мирослав Пантић','Miroslav Pantić');e.editor=t('Зоран Стефановић','Zoran Stefanović');e.versionDate='2001-04-11';e.unitNumber=p.number??null;
+  info[t('Извор података о штампаном предлошку и електронској редакцији','Printed base and electronic-edition credit source')]='https://www.rastko.rs/knjizevnost/usmena/vkaradzic-price/index_c.html';
+  info[t('Дигитализација','Digitization')]=t('Ненад Петровић','Nenad Petrović');info[t('Коректура електронског преписа','Electronic-transcription proofreaders')]=t('Ненад Петровић и Саша Шекарић','Nenad Petrović and Saša Šekarić');info[t('Интернет издање','Internet edition')]='2001-04-11';info[t('Историјско издање','Historical edition')]=p.edition||String(p.edition_year);
+  if(book)info[t('Сигнатура историјског издања у БМС (не штампани предложак преписа)','BMS shelfmark of historical edition (not the transcription’s printed base)')]=book[1]+' · COBISS '+book[2];
+  if(p.edition_year===1870)info[t('Импресум историјског издања из 1870.','Historical 1870 imprint')]=t('Беч, Ана — удова В. С. Караџића; друго умножено издање.','Vienna, Ana — widow of V. S. Karadžić; second reissued edition.')+' · https://www.rastko.rs/knjizevnost/vuk/vkaradzic-price_3.html';
+ }
+ if(c==='vuk'&&wiki&&((p.volume===3&&p.edition_year===1846)||(p.volume===4&&p.edition_year===1862))){
+  let y=p.volume===3?1988:1986;e.editionTitle=t('Сабрана дела Вука Караџића, Српске народне пјесме, књ. '+p.volume+', Просвета, Београд, '+y+' (према заглављу индекса Викизворника)','Collected Works of Vuk Karadžić, Serbian Folk Songs, vol. '+p.volume+', Prosveta, Belgrade, '+y+' (as stated by the Wikisource index)');e.sourceTitle=e.editionTitle;e.editionYear=y;e.publisher='Просвета / Prosveta';e.publicationPlace=t('Београд','Belgrade');e.printer=null;info[t('Историјско издање (непосредни штампани предложак није доказан)','Historical publication (direct printed base is not established)')]=p.edition;info[t('Извор податка о издању','Edition statement source')]=p.volume_url;
+  if(book)info[t('Обухват везе до факсимила','Facsimile link scope')]=t('Снимак историјског издања; није доказ да је текст преписан из њега.','Historical edition scan; not proof of direct transcription from it.');
+ }
+ if(c==='vuk'&&p.volume===5&&p.edition_year===1896){
+  e.sourceTitle=t('Викизворник, књ. V (заглавље 1896; државно издање у библиотечком каталогу: 1898; непосредни штампани предложак није доказан)','Wikisource, vol. V (heading: 1896; state edition in library catalogue: 1898; immediate printed base not established)');
+  e.editionTitle=t('Српске народне пјесме, књ. V, Биоград, Државна штампарија Краљевине Србије, 1898 (историјско издање за поређење)','Serbian Folk Songs, vol. V, Biograd, State Printing House of the Kingdom of Serbia, 1898 (historical edition for comparison)');
+  info[t('Обухват везе до факсимила','Facsimile link scope')]=t('Државно издање из 1898. за поређење; заглавље индекса Викизворника наводи 1896.','The 1898 state edition is provided for comparison; the Wikisource index heading gives 1896.');
+  info[t('Потврда године државног издања','State edition year verification')]='https://pretraziva.rs/pregled/srpske-narodne-pjesme-5-razlicne-zenske-pjesme';
+ }
+ if(c==='petranovic'){e.publicationPlace=t('Сарајево','Sarajevo');e.printer=t('Босанско-вилајетска штампарија','Bosnian Vilayet Printing House');}
+ if(c==='bogisic'){e.publicationPlace=t('Биоград','Biograd');e.printer=t('Државна штампарија','State Printing House');}
+ if(c==='sima'){e.publicationPlace=t('Лајпциг','Leipzig');e.printer=t('Берн. Таухниц јуниор','Bernhard Tauchnitz junior');}
+ if(c==='zlatanovic'){e.publicationPlace=t('Лесковац','Leskovac');e.publisher=t('Раднички универзитет „Коста Стаменковић“','Kosta Stamenković Workers’ University');}
+ if(c==='vrcevic-tales'){e.publisher=t('Српско учено друштво','Serbian Learned Society');e.printer=t('Државна штампарија','State Printing House');e.publicationPlace=t('Биоград','Biograd');}
+ if(c==='vila'&&p.source_bibliography?.includes('1985')){e.printEditor=t('Миодраг Матицки','Miodrag Maticki');e.editionTitle=t('Миодраг Матицки, Народне песме у Вили, 1985. (штампани предложак према библиографији Викизворника)','Miodrag Maticki, Folk Songs in Vila, 1985 (printed base according to Wikisource bibliography)');info[t('Првобитна публикација','Original publication')]=p.edition;}
+ if(p.source_edition_year)e.editionYear=p.source_edition_year;
+ if(p.id==='vuk-5-655'){e.publicationPlace=t('Беч','Vienna');e.publisher=t('Ана, удова В. С. Караџића','Ana, widow of V. S. Karadžić');}
+ if(gpRecovery[p.id])info[t('Документација обнављања изворног текста','Original-text recovery documentation')]='https://github.com/serbian-literature/gens/commit/'+gpRecovery[p.id];
+ return e
+}
+
 const gpFiltersState={home:{},poems:{},tales:{},search:{}};
 const gpLocales=(a,b)=>t(a,b);
 const gpStatus=p=>p.source_status==='linked_original'?'external':p.text&&p.txt_path?'local':p.source_url?'external':'bibliographic';
@@ -21,16 +101,18 @@ function gpMethod(p){
  if(/wikisource\.org/i.test(u))return gpLocales('Електронски препис Викизворника; преузет у GENS.','Wikisource electronic transcription imported into GENS.');
  if(sourceCollection(p)==='sanu'&&p.source_status==='licensed archival transcription')return gpLocales('Лиценцирани електронски архивски препис Етнографског института САНУ.','Licensed electronic archival transcription from the Institute of Ethnography SASA.');
  if(/rastko\.rs/i.test(u))return gpLocales('Електронски препис Пројекта Растко; преузет у GENS.','Project Rastko electronic transcription imported into GENS.');
+ if(gpRecovery[p.id])return p.source_status||gpLocales('Препис обновљен према штампаном факсимилу; документовано у Git историји корпуса.','Transcription restored from the printed facsimile; documented in corpus Git history.');
  if(/transcrib|transcrip|reading|collat/i.test(p.source_status||''))return p.source_status;
  return null;
 }
 const gpLevel=p=>gpStatus(p)==='local'&&gpMethod(p)&&p.source_url?'I':'unknown';
 const gpOrth=p=>/normaliz(?:es|ed)|modern Cyrillic/i.test(p.source_status||'')?'modernized':null;
-const gpFacsimile=p=>{
+const gpSpecificFacsimile=p=>{
  let v=variantData.verified_positions?.[p.id]||{};
  const urls=[...(Array.isArray(p.scan_page_urls)?p.scan_page_urls:[]),p.scan_pdf_url,p.scan_record_url,v.witness_url,p.source_revision_url,p.source_url].filter(x=>typeof x==='string');
  return urls.find(u=>/digital\.bms\.rs\/.*(?:publications|pageFlip)|archive\.org\/details\/[^/]+\/page\/|archive\.org\/download\/.*\.pdf|books\.google\.com\/books.*(?:pg=|id=)|\.pdf(?:[#?]|$)|\.jpg(?:[#?]|$)/i.test(u))||null
 };
+const gpFacsimile=p=>gpSpecificFacsimile(p)||gpVolumeEvidence(p)?.[0]||null;
 function gpLanguage(p){return p.language_code||p.language_label_sr||(sourceCollection(p)==='vuk'||sourceCollection(p)==='vuk-tales'?'sr':null)}
 function gpTrOrigin(r){return r.translation_type==='machine'||/ChatGPT|OpenAI/i.test(r.translator||'')?'machine':r.translation_type==='historical'||r.translator&&r.match_status==='verified'?'human':r.translation_type==='combined'?'mixed':'unknown'}
 function gpTranslationComplete(r,p){if(r.fragment_as_published||r.historical_fragment||r.complete_printed_fragment)return 'fragment';if(r.translation_status==='abridged'||r.linked_translation_status==='abridged')return 'incomplete';if(/complete.*(?:rendering|translation)|all.*(?:lines|verses)/i.test(r.evidence||'')&&r.match_status==='verified')return 'complete';return 'unchecked'}
@@ -91,8 +173,9 @@ function gpRecord(p,alias=null){
  if(p.source_transcription_license)info[gpLocales('Права на препис','Transcription rights')]=p.source_transcription_license;
  if(alias){info[gpLocales('Одвојени изворни положај','Separate source position')]=gpLocales('Овај положај је потврђен у издању, али нема засебну локалну транскрипцију. На страници се чита повезани запис, чији је картон приказан посебно.','This position is verified in the edition, but no separate local transcription is stored. The related reading on this page has its own card.')}
  const id='gens:'+String(alias?.id||p.id);const status=alias?'external':gpStatus(p);
- const bib=p.source_bibliography||details.source_bibliography||'';const citedPages=[...new Set([...bib.matchAll(/(?:стр\.|str\.|pp?\.)\s*(\d+(?:\s*[–-]\s*\d+)?)/giu)].map(m=>m[1]))];const page=alias?.printed_pages||p.printed_pages||p.printed_page||(p.printed_page_start!=null?String(p.printed_page_start)+(p.printed_page_end!=null&&p.printed_page_end!==p.printed_page_start?'–'+p.printed_page_end:''):null)||p.source_page||(citedPages.length===1?citedPages[0]:null);
- const sourceNumber=alias?.number??p.printed_number??p.source_number??(pos.verified?pos.number:null);
+ const bib=alias?'':p.source_bibliography||details.source_bibliography||p.edition||'';const citedPages=[...new Set([...bib.matchAll(/(?:стр\.|str\.|pp?\.)\s*(\d+(?:\s*[–-]\s*\d+)?)/giu)].map(m=>m[1]))];const page=alias?(alias.printed_pages||alias.printed_page||alias.source_page||null):p.printed_pages||p.printed_page||(p.printed_page_start!=null?String(p.printed_page_start)+(p.printed_page_end!=null&&p.printed_page_end!==p.printed_page_start?'–'+p.printed_page_end:''):null)||p.source_page||(citedPages.length===1?citedPages[0]:null);
+ const numbered=[...new Set([...bib.matchAll(/(?:бр\.|[Nn]o\.)\s*(\d+)/giu)].map(m=>m[1]))];
+ const sourceNumber=alias?.number??p.printed_number??p.source_number??(pos.verified?pos.number:null)??((p.category==='tale'||['petranovic','bogisic','sima'].includes(collection))?p.number:null)??(numbered.length===1?Number(numbered[0]):null);
  if(sourceNumber!=null)info[gpLocales('Број јединице у извору','Source item number')]=String(sourceNumber);
  else if(p.sequence!=null)info[gpLocales('Редослед у каталогу, не потврђени штампани број','Catalogue order, not verified printed number')]=String(p.sequence);
  if(pos.volume!=null)info[gpLocales('Књига / том','Volume')]=String(pos.volume);
@@ -100,8 +183,9 @@ function gpRecord(p,alias=null){
  const inst=/digital\.bms\.rs/.test(p.source_url||'')?'Библиотека Матице српске':collection==='sanu'?'Етнографски институт САНУ':/wikisource\.org/.test(p.source_url||'')?'Викизворник':/rastko\.rs/.test(p.source_url||'')?'Пројекат Растко':/archive\.org/.test(p.source_url||'')?'Internet Archive':null;
  const edition=alias?gpLocales('Потврђени положај у издању','Verified edition position')+' · '+String(alias.edition_year||'')+' · '+gpLocales('том','volume')+' '+String(alias.volume||''):(collection==='vila'?(p.source_bibliography||sourceEditionLabel(p)):sourceEditionLabel(p)||p.edition);
  const lang=gpLanguage(p);const statusNote=p.source_status||'';const printedReview=/collat|visually checked|checked against numbered poem headings/i.test(statusNote)?statusNote:(p.source_provenance_sr||p.source_provenance_en)&&/not collated|није сравњен/i.test((p.source_provenance_en||'')+' '+(p.source_provenance_sr||''))?gpLocales('Није сравњено са факсимилом (према постојећим метаподацима).','Not collated against the facsimile (existing metadata).'):null;const sourceType=alias?gpLocales('Штампани извор, спољни снимак','Printed source, external facsimile'):collection==='sanu'?gpLocales('Електронски архивски запис','Electronic archival record'):/wikisource\.org|rastko\.rs/i.test(p.source_url||'')?gpLocales('Електронски препис','Electronic transcription'):gpFacsimile(p)?gpLocales('Штампано издање са везом до снимка','Printed edition with facsimile link'):null;const accessed=bib.match(/(?:Приступ|Accessed)\s*:\s*(\d{1,2}\.\s*\d{1,2}\.\s*\d{4}\.?)/i)?.[1]||null;
+ const ev=gpEvidence(p,alias,pos,sourceNumber,info);
  const srcTitle=alias?.title_sr||p.title_sr,author=en()?(attr?.name_en||p.identified_text_author):(attr?.name_sr||p.identified_text_author_sr||p.identified_text_author);
- return {...(status==='local'?gpVersion(p.text,p.id):{}),section:'GENS',recordId:id,workId:'gens:'+canonicalId(p),sourceId:id+':source',textId:status==='local'?id+':text':null,title:srcTitle,author:author||null,sourceTitle:edition||null,editionTitle:alias?edition:(collection==='sanu'?null:(p.source_bibliography||details.source_bibliography||sourceEditionLabel(p)||null)),sourceType,sourceCollation:alias?null:printedReview,accessed:alias?null:accessed,sourceURL:alias?.source_url||p.source_url||null,sourceRevision:alias?null:revision,facsimileURL:alias?.source_url||gpFacsimile(p),sourcePage:page||(sourceNumber!=null?gpLocales('Број јединице ','Item number ')+sourceNumber:null),editionYear:alias?.edition_year||(collection==='vila'&&/1985/.test(p.source_bibliography||'')?1985:(pos.year||null)),originatingDate:null,firstPublicationDate:null,sourceInstitution:inst,signature:null,sourceRights:p.license||p.source_transcription_license||(/wikisource\.org/.test(p.source_url||'')?'CC BY-SA (Wikisource text contributions)':null),status,completeness:alias?'unchecked':gpComplete(p),level:alias?'unknown':gpLevel(p),method:alias?null:gpMethod(p),coverage:!alias&&gpComplete(p)!=='unchecked'?statusNote||gpLocales('Одломак како је објављен у изворној збирци','Fragment as published in source collection'):null,gaps:!alias&&gpComplete(p)==='fragment'?statusNote||gpLocales('Одломак у изворном издању; није реконструисан.','Fragment in original edition; not reconstructed.'):null,treatment:alias?null:gpOrth(p)?statusNote:null,script:!alias&&p.text?(/[А-Яа-яЉЊЋЂЏљњћђџ]/u.test(p.text)?'Cyrl':'Latn'):null,language:lang,orthography:alias?null:gpOrth(p),editor:!alias&&/wikisource\.org/.test(p.source_url||'')?gpLocales('Сарадници Викизворника (изворни електронски препис)','Wikisource contributors (source transcription)'):null,sourceData:info,verification:[],text:status==='local'?p.text:null,translations:alias?[]:gpTranslationRows(p).map((r,i)=>gpTranslationRecord(p,r,i))}
+ return {...(status==='local'?gpVersion(p.text,p.id):{}),section:'GENS',recordId:id,workId:'gens:'+canonicalId(p),sourceId:id+':source',textId:status==='local'?id+':text':null,title:srcTitle,author:author||null,sourceTitle:edition||null,editionTitle:alias?edition:(collection==='sanu'?null:(p.source_bibliography||details.source_bibliography||sourceEditionLabel(p)||null)),sourceType,sourceCollation:alias?null:printedReview,accessed:alias?null:accessed,sourceURL:alias?.source_url||p.source_url||null,sourceRevision:alias?null:revision,facsimileURL:alias?.source_url||gpFacsimile(p),sourcePage:Array.isArray(page)?page.join(', '):(page||null),editionYear:alias?.edition_year||(collection==='vila'&&/1985/.test(p.source_bibliography||'')?1985:(pos.year||null)),originatingDate:null,firstPublicationDate:null,sourceInstitution:inst,signature:null,sourceRights:p.license||p.source_transcription_license||(/wikisource\.org/.test(p.source_url||'')?'CC BY-SA (Wikisource text contributions)':null),status,completeness:alias?'unchecked':gpComplete(p),level:alias?'unknown':gpLevel(p),method:alias?null:gpMethod(p),coverage:!alias&&gpComplete(p)!=='unchecked'?statusNote||gpLocales('Одломак како је објављен у изворној збирци','Fragment as published in source collection'):null,gaps:!alias&&gpComplete(p)==='fragment'?statusNote||gpLocales('Одломак у изворном издању; није реконструисан.','Fragment in original edition; not reconstructed.'):null,treatment:alias?null:gpOrth(p)?statusNote:null,script:!alias&&status==='local'&&p.text?(/\p{Script=Cyrillic}/u.test(p.text)?'Cyrl':/\p{Script=Latin}/u.test(p.text)?'Latn':null):null,language:lang,orthography:alias?null:gpOrth(p),editor:!alias&&/wikisource\.org/.test(p.source_url||'')?gpLocales('Сарадници Викизворника (изворни електронски препис)','Wikisource contributors (source transcription)'):null,sourceData:info,verification:[],...ev,text:status==='local'?p.text:null,translations:alias?[]:gpTranslationRows(p).map((r,i)=>gpTranslationRecord(p,r,i))}
 }
 function gpPermalink(p,line,alias=null,translationIndex=null){return new URL('#'+(p.category==='tale'?'pripovetka':'delo')+'/'+encodeURIComponent(alias?.id||p.id)+(line!=null?'/'+encodeURIComponent(line):translationIndex!=null?'/0':'')+(translationIndex!=null?'/en/'+translationIndex:''),location.href).href}
 function gpMount(p,line,selected=null,mode='sr',alias=null){

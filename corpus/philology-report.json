@@ -20,8 +20,7 @@
       "external": 567
     },
     "levels": {
-      "I": 5479,
-      "unknown": 3
+      "I": 5482
     },
     "higherGrades": {
       "II": 0,
@@ -33,9 +32,11 @@
       "fragment": 34,
       "complete": 299
     },
-    "facsimileSourceRecords": 400,
-    "localFacsimileLinks": 386,
-    "orthographyModernized": 10
+    "facsimileSourceRecords": 2015,
+    "localFacsimileLinks": 2001,
+    "orthographyModernized": 10,
+    "itemSpecificFacsimilePositions": 400,
+    "wholeVolumeOrHistoricalComparisonAdditional": 1615
   },
   "translations": {
     "versions": 5426,
@@ -90,5 +91,165 @@
   ],
   "notes": [
     "Distinct works are existing verified variant groups, not deduced from titles. Exact edition statements count distinct textual edition labels, not independently disambiguated editions. Source-only positions excluded from grades. Each locally stored translation has independent card and review unknown. Data without exact source provenance remains explicit."
-  ]
+  ],
+  "secondSourceEvidencePass": {
+    "date": "2026-12-26",
+    "scope": "All 6,042 source records re-audited; 7 alias records retain separate documentation. Structured metadata identifies source role, not original composition or new expert review.",
+    "counts": {
+      "local": 5482,
+      "levels": {
+        "I": 5482
+      },
+      "specific": 393,
+      "wholeAdditional": 1615,
+      "facsimileAll": 2008,
+      "facsimileLocal": 2001,
+      "recordingDate": 3613,
+      "recordingLocation": 3776,
+      "collectors": 5993,
+      "recorders": 18,
+      "performers": 3753,
+      "editionTitleNew": 4535,
+      "sourceUnitKnown": 4079,
+      "rastko": 123,
+      "dayPrecision": 3599,
+      "monthPrecision": 3,
+      "yearPrecision": 11
+    },
+    "byCollection": {
+      "vuk": {
+        "n": 2017,
+        "local": 1979,
+        "wholeAdditional": 1553,
+        "facsimileAll": 1850,
+        "facsimileLocal": 1843,
+        "collectors": 2017,
+        "specific": 297,
+        "sourceUnitKnown": 228,
+        "editionTitleNew": 751
+      },
+      "petranovic": {
+        "n": 74,
+        "local": 74,
+        "specific": 74,
+        "facsimileAll": 74,
+        "facsimileLocal": 74,
+        "collectors": 74,
+        "sourceUnitKnown": 74
+      },
+      "bogisic": {
+        "n": 12,
+        "local": 12,
+        "specific": 12,
+        "facsimileAll": 12,
+        "facsimileLocal": 12,
+        "collectors": 12,
+        "sourceUnitKnown": 12
+      },
+      "sanu": {
+        "n": 3612,
+        "local": 3234,
+        "recordingDate": 3602,
+        "recordingLocation": 3611,
+        "collectors": 3612,
+        "performers": 3611,
+        "editionTitleNew": 3612,
+        "sourceUnitKnown": 3612,
+        "dayPrecision": 3599,
+        "monthPrecision": 3
+      },
+      "sima": {
+        "n": 10,
+        "local": 10,
+        "specific": 10,
+        "facsimileAll": 10,
+        "facsimileLocal": 10,
+        "collectors": 10,
+        "sourceUnitKnown": 10,
+        "performers": 7
+      },
+      "vila": {
+        "n": 49,
+        "editionTitleNew": 49,
+        "local": 29
+      },
+      "zlatanovic": {
+        "n": 125,
+        "recordingLocation": 117,
+        "collectors": 125,
+        "performers": 123,
+        "recorders": 6,
+        "local": 1
+      },
+      "vuk-tales": {
+        "n": 123,
+        "local": 123,
+        "wholeAdditional": 62,
+        "facsimileAll": 62,
+        "facsimileLocal": 62,
+        "collectors": 123,
+        "performers": 12,
+        "editionTitleNew": 123,
+        "sourceUnitKnown": 123,
+        "rastko": 123,
+        "recordingDate": 11,
+        "recordingLocation": 48,
+        "recorders": 12,
+        "yearPrecision": 11
+      },
+      "vrcevic-tales": {
+        "n": 20,
+        "local": 20,
+        "collectors": 20,
+        "sourceUnitKnown": 20
+      }
+    },
+    "unchangedSourceText": true,
+    "unknownSanuDates": [
+      [
+        "sanu-00594",
+        "18. 08. 949. на градилишту ауто-пута „Братство и јединство“, деоница код Жупање."
+      ],
+      [
+        "sanu-01262",
+        "01.010. 1949. на градилишту ауто-пута „Братство и јединство“."
+      ],
+      [
+        "sanu-01263",
+        "01.010. 1949. на градилишту ауто-пута „Братство и јединство“."
+      ],
+      [
+        "sanu-01265",
+        "01.010. 1949. на градилишту ауто-пута „Братство и јединство“."
+      ],
+      [
+        "sanu-01266",
+        "01.010. 1949. на градилишту ауто-пута „Братство и јединство“."
+      ],
+      [
+        "sanu-01267",
+        "01.010. 1949. на градилишту ауто-пута „Братство и јединство“."
+      ],
+      [
+        "sanu-01269",
+        "01.010. 1949. на градилишту ауто-пута „Братство и јединство“."
+      ],
+      [
+        "sanu-01270",
+        "01.010. 1949. на градилишту ауто-пута „Братство и јединство“."
+      ],
+      [
+        "sanu-01271",
+        "01.010. 1949. на градилишту ауто-пута „Братство и јединство“."
+      ],
+      [
+        "sanu-02510",
+        null
+      ]
+    ],
+    "limitations": [
+      "Item-level pages and exact textual base not inferred from volume facsimile. 1896 Wiki heading and 1898 verified state edition explicitly distinguished. Historical facsimiles of 1821/1853 tales are comparison editions, not 1988 textual base. Recording dates/roles derived from source field or explicit documentation; singer registry adds additional performer records beyond the direct-source minimum.",
+      "No new independent collation, grade II-IV, completeness upgrades or translation review claimed."
+    ]
+  }
 }
