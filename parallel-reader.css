@@ -1,0 +1,16 @@
+/* Each text scrolls with the other while both columns stay visible. */
+.reader.split.synchronized-reading,.tale-reading.parallel.synchronized-reading{
+  grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;min-width:0;
+}
+.reader.split.synchronized-reading>.pane,.tale-reading.parallel.synchronized-reading>.tale-prose{
+  overflow-y:auto;overflow-x:hidden;scroll-behavior:auto;max-height:72vh;max-height:72dvh;
+  min-width:0;scrollbar-width:thin;scrollbar-color:var(--border,#cbbdb5) transparent;
+}
+.reader.split.synchronized-reading>.pane:focus-visible,.tale-reading.parallel.synchronized-reading>.tale-prose:focus-visible{
+  outline:2px solid var(--accent,#873e34);outline-offset:-2px;
+}
+.tale-reading.parallel.synchronized-reading>.tale-prose{padding-inline:.55rem}
+@media(max-width:620px){
+  .reader.split.synchronized-reading,.tale-reading.parallel.synchronized-reading{gap:.35rem}
+  .reader.split.synchronized-reading>.pane,.tale-reading.parallel.synchronized-reading>.tale-prose{max-height:70vh;max-height:70dvh}
+}
