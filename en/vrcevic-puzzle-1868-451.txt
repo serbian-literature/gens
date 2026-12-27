@@ -1,0 +1,5 @@
+Among how many can 111 eggs be divided?
+
+Some children were playing hide-and-seek around a house, and one of them hid in a thorn hedge and saw a great pile of eggs in a hole. The child shouted for joy: Come, look, for God's sake, how many eggs there are here! The children ran up, collected them all, and counted 111. They began dividing them, but could not manage for everyone to get an equal number, and none would grant precedence to another, until one child said: Let us do this: whoever can find a fair way of dividing the eggs among as many of the others as he finds, so each gets an equal number, let him carry off all the eggs. One child divided them, and each received the same number. — Tell me, among how many others did he divide these 111 eggs?
+
+Answer: Among eleven, and only one egg remained, which they left in the nest of the hen that laid it. — Not so! He divided them among three, and each of the three received 37 eggs.
