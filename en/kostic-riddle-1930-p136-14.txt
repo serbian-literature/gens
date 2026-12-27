@@ -1,0 +1,3 @@
+The emperor sent the empress twelve apples; each has four slices, each slice divides into seven more slices, each of those into twenty-four slices, each twenty-fourth slice into sixty more, and each sixtieth slice into sixty more.
+
+Answer: The year (twelve months), month, week, day, hours, minutes and seconds.
