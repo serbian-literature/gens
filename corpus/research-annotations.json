@@ -10071,6 +10071,1119 @@
       "dictionary_scope": "Listed dictionary senses, illustrated with an existing verse. Polysemous entries not specifically disambiguated are glossary-only.",
       "footnote_verified": false,
       "context_review": "Existing verse inspected for consistency with the cited dictionary entry; not independent scholarly review."
+    },
+    {
+      "sr": "астал",
+      "lat": "astal",
+      "def_sr": "сто",
+      "def_en": "table",
+      "pat": "astala",
+      "example": {
+        "id": "vuk-3-038",
+        "line": 164,
+        "attested_form": "астала"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/astal#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "ашчија",
+      "lat": "aščija",
+      "def_sr": "кувар оријенталних јела",
+      "def_en": "cook of oriental dishes",
+      "pat": "aščije",
+      "example": {
+        "id": "vuk-2-036",
+        "line": 106,
+        "attested_form": "ашчије"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/a%C5%A1%C4%8Dija#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "бахт",
+      "lat": "baht",
+      "def_sr": "срећа",
+      "def_en": "luck",
+      "pat": "bahta",
+      "example": {
+        "id": "vuk-3-023",
+        "line": 28,
+        "attested_form": "бахта"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/baht#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "бајам",
+      "lat": "bajam",
+      "def_sr": "бадем, плод или стабло",
+      "def_en": "almond tree (regional, non-standard)",
+      "pat": "bajami",
+      "example": {
+        "id": "vuk-5-533",
+        "line": 1,
+        "attested_form": "бајами"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/bajam#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "баклава",
+      "lat": "baklava",
+      "def_sr": "оријентална слатка посластица од танких кора",
+      "def_en": "baklava",
+      "pat": "baklavu",
+      "example": {
+        "id": "vuk-1-533",
+        "line": 5,
+        "attested_form": "баклаву"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/baklava#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "баш",
+      "lat": "baš",
+      "def_sr": "старешина, предводник (у сложеници)",
+      "def_en": "head, chief, elder, leader",
+      "pat": "baša",
+      "example": {
+        "id": "vuk-3-017",
+        "line": 57,
+        "attested_form": "баша"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/ba%C5%A1#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "бекрија",
+      "lat": "bekrija",
+      "def_sr": "онај који радо пије и весели се",
+      "def_en": "person fond of drinking, nightly revelling, and good living; roisterer, bon vivant, bacchanal, drunkard",
+      "pat": "bekrija",
+      "example": {
+        "id": "vuk-2-089",
+        "line": 594,
+        "attested_form": "бекрија"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/bekrija#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "белај",
+      "lat": "belaj",
+      "def_sr": "невоља, несрећа",
+      "def_en": "misfortune, calamity, trouble",
+      "pat": "belaja",
+      "example": {
+        "id": "vuk-3-027",
+        "line": 16,
+        "attested_form": "белаја"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/belaj#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "биљур",
+      "lat": "biljur",
+      "def_sr": "горски кристал",
+      "def_en": "mountain crystal",
+      "pat": "biljura",
+      "example": {
+        "id": "vuk-1-345",
+        "line": 194,
+        "attested_form": "биљура"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/biljur#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "брђанин",
+      "lat": "brđanin",
+      "def_sr": "становник брда, горштак",
+      "def_en": "highlander, mountaineer",
+      "pat": "brđanina",
+      "example": {
+        "id": "vuk-6-065",
+        "line": 3,
+        "attested_form": "брђанина"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/br%C4%91anin#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "буџак",
+      "lat": "budžak",
+      "def_sr": "завучен кутак куће",
+      "def_en": "a hidden or secluded corner of a house",
+      "pat": "budžaku",
+      "example": {
+        "id": "vuk-3-064",
+        "line": 130,
+        "attested_form": "буџаку"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/bud%C5%BEak#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "ћепенак",
+      "lat": "ćepenak",
+      "def_sr": "врата или прозор традиционалне дућанске радње",
+      "def_en": "door or window of a Turkish shop",
+      "pat": "ćepenaka",
+      "example": {
+        "id": "vuk-1-672",
+        "line": 4,
+        "attested_form": "ћепенака"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/%C4%87epenak#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "драч",
+      "lat": "drač",
+      "def_sr": "трновит грм, коров",
+      "def_en": "thorny bush, bramble",
+      "pat": "drača",
+      "example": {
+        "id": "vuk-5-312",
+        "line": 1,
+        "attested_form": "драча"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/dra%C4%8D#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "дубрава",
+      "lat": "dubrava",
+      "def_sr": "шума, гај",
+      "def_en": "forest, grove",
+      "pat": "dubrave",
+      "example": {
+        "id": "vuk-1-229",
+        "line": 15,
+        "attested_form": "дубраве"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/dubrava#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "дурати",
+      "lat": "durati",
+      "def_sr": "трпети, издржавати",
+      "def_en": "to endure (hardship, of persons)",
+      "pat": "durati",
+      "example": {
+        "id": "sanu-00770",
+        "line": 16,
+        "attested_form": "дурати"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/durati#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "евлад",
+      "lat": "evlad",
+      "def_sr": "деца, потомство",
+      "def_en": "children, offspring, progeny",
+      "pat": "evlada",
+      "example": {
+        "id": "vuk-1-373",
+        "line": 13,
+        "attested_form": "евлада"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/evlad#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "фес",
+      "lat": "fes",
+      "def_sr": "фес, традиционална капа у облику зарубљене купе",
+      "def_en": "fez (a Turkish hat in the shape of a truncated cone)",
+      "pat": "fesa",
+      "example": {
+        "id": "vuk-1-618",
+        "line": 6,
+        "attested_form": "феса"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/fes#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "фишеклија",
+      "lat": "fišeklija",
+      "def_sr": "кутија за патроне",
+      "def_en": "cartridge box",
+      "pat": "fišeklije",
+      "example": {
+        "id": "sanu-00179",
+        "line": 4,
+        "attested_form": "фишеклије"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/fi%C5%A1eklija#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "фртаљ",
+      "lat": "frtalj",
+      "def_sr": "четвртина",
+      "def_en": "one quarter, one fourth",
+      "pat": "frtalja",
+      "example": {
+        "id": "sanu-01561",
+        "line": 28,
+        "attested_form": "фртаља"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/frtalj#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "фруштук",
+      "lat": "fruštuk",
+      "def_sr": "доручак",
+      "def_en": "breakfast",
+      "pat": "fruštuka",
+      "example": {
+        "id": "sanu-02068",
+        "line": 14,
+        "attested_form": "фруштука"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/fru%C5%A1tuk#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "госпар",
+      "lat": "gospar",
+      "def_sr": "господин",
+      "def_en": "mister, sir",
+      "pat": "gosparu",
+      "example": {
+        "id": "vuk-5-707",
+        "line": 17,
+        "attested_form": "госпару"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/gospar#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "гргеч",
+      "lat": "grgeč",
+      "def_sr": "гргеч, врста рибе",
+      "def_en": "perch",
+      "pat": "grgeči",
+      "example": {
+        "id": "vuk-1-697",
+        "line": 4,
+        "attested_form": "гргечи"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/grge%C4%8D#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "хаџ",
+      "lat": "hadž",
+      "def_sr": "ходочашће у Меку",
+      "def_en": "hajj",
+      "pat": "hadža",
+      "example": {
+        "id": "vuk-3-068",
+        "line": 136,
+        "attested_form": "хаџа"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/had%C5%BE#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "хазнадар",
+      "lat": "haznadar",
+      "def_sr": "благајник, ризничар",
+      "def_en": "treasurer",
+      "pat": "haznadara",
+      "example": {
+        "id": "vuk-3-016",
+        "line": 121,
+        "attested_form": "хазнадара"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/haznadar#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "хећим",
+      "lat": "hećim",
+      "def_sr": "лекар",
+      "def_en": "doctor, physician",
+      "pat": "hećima",
+      "example": {
+        "id": "vuk-2-062",
+        "line": 190,
+        "attested_form": "хећима"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/he%C4%87im#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "јањичар",
+      "lat": "janjičar",
+      "def_sr": "припадник османског јањичарског корпуса",
+      "def_en": "janissary",
+      "pat": "janjičara",
+      "example": {
+        "id": "vuk-2-052",
+        "line": 84,
+        "attested_form": "јањичара"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/janji%C4%8Dar#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "јатак",
+      "lat": "jatak",
+      "def_sr": "скривач, помагач одметника",
+      "def_en": "accomplice",
+      "pat": "jatake",
+      "example": {
+        "id": "vuk-3-050",
+        "line": 31,
+        "attested_form": "јатаке"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/jatak#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "јектика",
+      "lat": "jektika",
+      "def_sr": "туберкулоза",
+      "def_en": "tuberculosis",
+      "pat": "jektiko",
+      "example": {
+        "id": "sanu-03064",
+        "line": 9,
+        "attested_form": "јектико"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/jektika#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "јогунаст",
+      "lat": "jogunast",
+      "def_sr": "тврдоглав, непослушан",
+      "def_en": "capricious; obstinate",
+      "pat": "jogunasto",
+      "example": {
+        "id": "vuk-7-040",
+        "line": 29,
+        "attested_form": "јогунасто"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/jogunast#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "калај",
+      "lat": "kalaj",
+      "def_sr": "калај, врста метала",
+      "def_en": "tin",
+      "pat": "kalaja",
+      "example": {
+        "id": "vuk-3-048",
+        "line": 61,
+        "attested_form": "калаја"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/kalaj#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "калдрма",
+      "lat": "kaldrma",
+      "def_sr": "пут поплочан каменом",
+      "def_en": "a road paved with cobblestones",
+      "pat": "kaldrme",
+      "example": {
+        "id": "vuk-2-024",
+        "line": 40,
+        "attested_form": "калдрме"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/kaldrma#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "карпуза",
+      "lat": "karpuza",
+      "def_sr": "лубеница или диња",
+      "def_en": "melon",
+      "pat": "karpuze",
+      "example": {
+        "id": "sima-1837-076",
+        "line": 67,
+        "attested_form": "карпузе"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/karpuza#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "касаба",
+      "lat": "kasaba",
+      "def_sr": "варошица, мањи град",
+      "def_en": "town",
+      "pat": "kasabe",
+      "example": {
+        "id": "vuk-3-068",
+        "line": 171,
+        "attested_form": "касабе"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/kasaba#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "касапин",
+      "lat": "kasapin",
+      "def_sr": "месар",
+      "def_en": "butcher; slaughterer",
+      "pat": "kasapa",
+      "example": {
+        "id": "vuk-3-026",
+        "line": 117,
+        "attested_form": "касапа"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/kasapin#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "катран",
+      "lat": "katran",
+      "def_sr": "катран",
+      "def_en": "tar",
+      "pat": "katrana",
+      "example": {
+        "id": "vuk-2-025",
+        "line": 119,
+        "attested_form": "катрана"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/katran#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "каук",
+      "lat": "kauk",
+      "def_sr": "висока капа око које се обмотава турбан",
+      "def_en": "caouk: a high stiff Turkish hat around which a turban is typically wound or folded",
+      "pat": "kauka",
+      "example": {
+        "id": "vuk-2-044",
+        "line": 717,
+        "attested_form": "каука"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/kauk#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "крајцар",
+      "lat": "krajcar",
+      "def_sr": "крајцар, стара новчана јединица",
+      "def_en": "kreuzer (coin)",
+      "pat": "krajcara",
+      "example": {
+        "id": "vuk-1-767",
+        "line": 3,
+        "attested_form": "крајцара"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/krajcar#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "кусур",
+      "lat": "kusur",
+      "def_sr": "ситан новац који се враћа при плаћању",
+      "def_en": "change (money given back when more than the exact price of an item is given)",
+      "pat": "kusura",
+      "example": {
+        "id": "vuk-4-057",
+        "line": 337,
+        "attested_form": "кусура"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/kusur#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "лакрдија",
+      "lat": "lakrdija",
+      "def_sr": "лакрдија, комична шала",
+      "def_en": "farce",
+      "pat": "lakrdije",
+      "example": {
+        "id": "vuk-5-700",
+        "line": 59,
+        "attested_form": "лакрдије"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/lakrdija#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "ларма",
+      "lat": "larma",
+      "def_sr": "граја, гласна врева",
+      "def_en": "buzz, noise (mixture of human voices)",
+      "pat": "larmu",
+      "example": {
+        "id": "vuk-7-042",
+        "line": 129,
+        "attested_form": "ларму"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/larma#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "минђуша",
+      "lat": "minđuša",
+      "def_sr": "ушна алка, накит за ухо",
+      "def_en": "earring",
+      "pat": "minđuše",
+      "example": {
+        "id": "vuk-1-166",
+        "line": 18,
+        "attested_form": "минђуше"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/min%C4%91u%C5%A1a#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "мнијети",
+      "lat": "mnijeti",
+      "def_sr": "мислити",
+      "def_en": "to think",
+      "pat": "mnim",
+      "example": {
+        "id": "sima-1837-123",
+        "line": 81,
+        "attested_form": "мним"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/mnijeti#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "мујезин",
+      "lat": "mujezin",
+      "def_sr": "мујезин, позивалац на муслиманску молитву",
+      "def_en": "muezzin",
+      "pat": "mujezina",
+      "example": {
+        "id": "vuk-4-029",
+        "line": 173,
+        "attested_form": "мујезина"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/mujezin#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "неимар",
+      "lat": "neimar",
+      "def_sr": "градитељ",
+      "def_en": "architect; builder",
+      "pat": "neimara",
+      "example": {
+        "id": "vuk-2-026",
+        "line": 55,
+        "attested_form": "неимара"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/neimar#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "пашеног",
+      "lat": "pašenog",
+      "def_sr": "муж женине сестре",
+      "def_en": "co-brother-in-law (one's wife's sister's husband)",
+      "pat": "pašenoga",
+      "example": {
+        "id": "vuk-2-044",
+        "line": 275,
+        "attested_form": "пашенога"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/pa%C5%A1enog#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "саџак",
+      "lat": "sadžak",
+      "def_sr": "троножац за огњиште",
+      "def_en": "trivet, iron tripod (for cooking)",
+      "pat": "sadžake",
+      "example": {
+        "id": "vuk-6-048",
+        "line": 52,
+        "attested_form": "саџаке"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/sad%C5%BEak#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "салаш",
+      "lat": "salaš",
+      "def_sr": "сеоско издвојено газдинство",
+      "def_en": "ranch, homestead",
+      "pat": "salaša",
+      "example": {
+        "id": "vuk-1-793",
+        "line": 5,
+        "attested_form": "салаша"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/sala%C5%A1#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "селвија",
+      "lat": "selvija",
+      "def_sr": "чемпрес",
+      "def_en": "cypress",
+      "pat": "selvijo",
+      "example": {
+        "id": "vuk-5-007-1898",
+        "line": 7,
+        "attested_form": "селвијо"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/selvija#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "севдах",
+      "lat": "sevdah",
+      "def_sr": "љубавна чежња",
+      "def_en": "yearning for love",
+      "pat": "sevdaha",
+      "example": {
+        "id": "sanu-02022",
+        "line": 8,
+        "attested_form": "севдаха"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/sevdah#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "тапија",
+      "lat": "tapija",
+      "def_sr": "исправа којом се доказује право на имовину",
+      "def_en": "deed (legal contract showing bond)",
+      "pat": "tapije",
+      "example": {
+        "id": "vuk-6-049",
+        "line": 49,
+        "attested_form": "тапије"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/tapija#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "узенгија",
+      "lat": "uzengija",
+      "def_sr": "део седла у који коњаник ставља стопало",
+      "def_en": "stirrup",
+      "pat": "uzengijom",
+      "example": {
+        "id": "vuk-7-016",
+        "line": 65,
+        "attested_form": "узенгијом"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/uzengija#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "вересија",
+      "lat": "veresija",
+      "def_sr": "дуг за робу или услуге",
+      "def_en": "non-paid debt or sum for issued merchandise or performed services",
+      "pat": "veresije",
+      "example": {
+        "id": "vuk-2-069",
+        "line": 195,
+        "attested_form": "вересије"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/veresija#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
+    },
+    {
+      "sr": "чаршија",
+      "lat": "čaršija",
+      "def_sr": "градска трговачка четврт",
+      "def_en": "business district, downtown",
+      "pat": "čaršije",
+      "example": {
+        "id": "vuk-1-735",
+        "line": 17,
+        "attested_form": "чаршије"
+      },
+      "source": {
+        "url": "https://en.wiktionary.org/wiki/%C4%8Dar%C5%A1ija#Serbo-Croatian",
+        "sr": "Викиречник (сарадници, CC BY-SA 4.0)",
+        "en": "Wiktionary contributors (CC BY-SA 4.0)"
+      },
+      "context_only": true,
+      "footnote_verified": true,
+      "context_review": "Selected source dictionary sense consistent with attested inflected form in the cited verse. Not independently reviewed.",
+      "dictionary_scope": "Source lemma and attested form; contextual example screened against cited dictionary."
     }
   ],
   "glossary_additive_provenance": {
@@ -10078,6 +11191,7 @@
     "source_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "attribution": "Wiktionary contributors; extracted dictionary glosses; Serbian explanations adapted from these entries",
     "scope": "Existing verse context screened for compatibility with source dictionary senses. Unclear homographs withheld. Ambiguous polysemous entries stay in the glossary, with no automatic inline gloss. No literary texts or translations added.",
-    "withheld_context_mismatches": 53
+    "withheld_context_mismatches": 53,
+    "replacement_entries_from_verified_inflected_forms": 53
   }
 }
