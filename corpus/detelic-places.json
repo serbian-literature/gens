@@ -1,0 +1,195 @@
+{
+  "source": "Мирјана Детелић, Епски градови (2007), DAIS; original online entries linked, descriptions based on public-domain primary poem evidence and independent factual geographic identification, not lexicon paraphrase.",
+  "record": "https://hdl.handle.net/21.15107/rcub_dais_4048",
+  "places": [
+    {
+      "place_id": "beograd",
+      "detelic_id": "1333",
+      "heading": "BEOGRAD",
+      "url": "https://gradovi.balkaninstitut.com/epskigradovi/gradout0b76.html?id=1333&slovo=B&str=2",
+      "summary_sr": "Историјски Београд. У наведеном Вуковом запису именован је као „бели град“; Детелић разграничава и друге градове истог или сродног имена.",
+      "summary_en": "Historical Belgrade. The cited Vuk witness calls it the white city; Detelić distinguishes it from other places with similar names.",
+      "status": "historical",
+      "evidence": [
+        {
+          "poem_id": "vuk-8-032",
+          "line": 30,
+          "quote": "\"Од белога града Београда.",
+          "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A3%D0%B7%D0%B8%D0%BC%D0%B0%D1%9A%D0%B5_%D0%A2%D0%B5%D0%BC%D0%B8%D1%88%D0%B2%D0%B0%D1%80%D0%B0_%D0%BE%D0%B4_%D0%A2%D1%83%D1%80%D0%B0%D0%BA%D0%B0_1716.&oldid=55937",
+          "title_sr": "Узимање Темишвара од Турака 1716.",
+          "detelic_reference": true,
+          "source_sha256": "9f611ef5f6a57d16f3ff5fb29990776ebb3cf48ddc1ed32b526ac7b6b4b70c9e"
+        }
+      ]
+    },
+    {
+      "place_id": "carigrad",
+      "detelic_id": "1172",
+      "heading": "CARIGRAD",
+      "url": "https://gradovi.balkaninstitut.com/epskigradovi/gradoutadbb.html?id=1172&slovo=C&str=1",
+      "summary_sr": "Цариград је историјски Константинопољ, данас Истанбул. У песми о Марку и Алилу име града јавља се у опису простора радње; Детелић повезује одредницу са Истанбулом.",
+      "summary_en": "Constantinople, now Istanbul. The city appears in the opening setting of the song about Marko and Alil; Detelić links the entry to Istanbul.",
+      "status": "historical",
+      "evidence": [
+        {
+          "poem_id": "vuk-2-061",
+          "line": 2,
+          "quote": "Преко красна места Цариграда:",
+          "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%80%D0%BA%D0%BE_%D0%9A%D1%80%D0%B0%D1%99%D0%B5%D0%B2%D0%B8%D1%9B_%D0%B8_%D0%90%D0%BB%D0%B8%D0%BB-%D0%B0%D0%B3%D0%B0&oldid=137374",
+          "title_sr": "Марко Краљевић и Алил-ага",
+          "detelic_reference": true,
+          "source_sha256": "3a9cc2861ea119d4420f6f5ebc1b8db7ba3b21307b6c5fce546f7dd46ac4bda0"
+        }
+      ]
+    },
+    {
+      "place_id": "dubrovnik",
+      "detelic_id": "1247",
+      "heading": "DUBROVNIK",
+      "url": "https://gradovi.balkaninstitut.com/epskigradovi/gradoutf572.html?id=1247&slovo=D&str=3",
+      "summary_sr": "Историјски Дубровник. У Женидби Ђурђа Смедеревца место радње је описано као леп град. Детелић га разматра и у ширем корпусу епике.",
+      "summary_en": "Historical Dubrovnik. In The Marriage of Đurađ of Smederevo it is described as a beautiful city; Detelić treats it in the wider epic corpus.",
+      "status": "historical",
+      "evidence": [
+        {
+          "poem_id": "vuk-2-079",
+          "line": 3,
+          "quote": "У лијепу граду Дубровнику,",
+          "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%96%D0%B5%D0%BD%D0%B8%D0%B4%D0%B1%D0%B0_%D0%82%D1%83%D1%80%D1%92%D0%B0_%D0%A1%D0%BC%D0%B5%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%86%D0%B0&oldid=99311",
+          "title_sr": "Женидба Ђурђа Смедеревца",
+          "detelic_reference": true,
+          "source_sha256": "b1d11cfa530b4195e75f4249311abf4058821a57c34ade91299f10697f11ebac"
+        }
+      ]
+    },
+    {
+      "place_id": "kotor",
+      "detelic_id": "1514",
+      "heading": "KOTOR",
+      "url": "https://gradovi.balkaninstitut.com/epskigradovi/gradoutcbfe.html?id=1514&slovo=K&str=3",
+      "summary_sr": "Историјски град у Боки которској. Вукова песма о Вуку Мићуновићу одређује место радње у односу на град Котор; тај је стих забележен и код Детелић.",
+      "summary_en": "Historical city in the Bay of Kotor. Vuk’s song about Vuk Mićunović situates the action in relation to Kotor; Detelić also records that line.",
+      "status": "historical",
+      "evidence": [
+        {
+          "poem_id": "vuk-4-002",
+          "line": 6,
+          "quote": "На погледу од Котора града,",
+          "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%B3%D0%B8%D0%B1%D0%B8%D1%98%D0%B0_%D0%92%D1%83%D0%BA%D0%B0_%D0%9C%D0%B8%D1%9B%D1%83%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0&oldid=66326",
+          "title_sr": "Погибија Вука Мићуновића",
+          "detelic_reference": true,
+          "source_sha256": "eca821ceb2594abb4baab82fbbc6cf0ec137382f78b7211e81a80eea83d99ae7"
+        }
+      ]
+    },
+    {
+      "place_id": "krusevac",
+      "detelic_id": "1542",
+      "heading": "KRUŠEVAC",
+      "url": "https://gradovi.balkaninstitut.com/epskigradovi/gradouta61c-2.html?id=1542&slovo=K&str=5",
+      "summary_sr": "Историјски Крушевац. У Бановић Страхињи налази се тазбина главног јунака; Детелић наводи управо тај стих.",
+      "summary_en": "Historical Kruševac. In Banović Strahinja it is the home of the hero’s in-laws; Detelić cites that line.",
+      "status": "historical",
+      "evidence": [
+        {
+          "poem_id": "vuk-2-044",
+          "line": 15,
+          "quote": "\"У тазбину у била Крушевца,",
+          "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%91%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A1%D1%82%D1%80%D0%B0%D1%85%D0%B8%D1%9A%D0%B0&oldid=140258",
+          "title_sr": "Бановић Страхиња",
+          "detelic_reference": true,
+          "source_sha256": "e0d53f47015a234f1bff2fe62faa72406b254531fcabaacd79398b26f5fe5486"
+        }
+      ]
+    },
+    {
+      "place_id": "jerusalem",
+      "detelic_id": "1435",
+      "heading": "JERUSALIM",
+      "url": "https://gradovi.balkaninstitut.com/epskigradovi/gradoutcfef.html?id=1435&slovo=J&str=1",
+      "summary_sr": "Историјски Јерусалим као свето место у епици. У Пропасти царства Српскога означава порекло небеске поруке; Детелић наводи тај почетак песме.",
+      "summary_en": "Historical Jerusalem as a holy place in epic poetry. In The Fall of the Serbian Empire it is the origin of a heavenly message; Detelić references the opening.",
+      "status": "historical",
+      "evidence": [
+        {
+          "poem_id": "vuk-2-046",
+          "line": 2,
+          "quote": "од светиње - од Јерусалима,",
+          "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%BE%D0%BF%D0%B0%D1%81%D1%82_%D1%86%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B0_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D0%B3%D0%B0&oldid=137155",
+          "title_sr": "Пропаст царства Српскога",
+          "detelic_reference": true,
+          "source_sha256": "52df15fe9e03e036c8020bf6df9446479520041ce362fbe09e16198741b7d836"
+        },
+        {
+          "poem_id": "vuk-3-011",
+          "line": 30,
+          "quote": "Оде ферман ка Јерусалиму,",
+          "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A6%D0%B0%D1%80_%D0%A1%D1%83%D0%BB%D0%B5%D0%BC%D0%B0%D0%BD_%D0%B8_%D0%A1%D0%B0%D0%B2%D0%BE_%D0%BF%D0%B0%D1%82%D1%80%D0%B8%D1%98%D0%B0%D1%80&oldid=98807",
+          "title_sr": "Цар Сулеман и Саво патријар",
+          "detelic_reference": true,
+          "source_sha256": "e5d84ecc33d20789a034250edf42cbd4d03ffedc4e322a3f524c477fc2bcdc0b"
+        }
+      ]
+    },
+    {
+      "place_id": "cetinj",
+      "detelic_id": "1185",
+      "heading": "CETINJE",
+      "url": "https://gradovi.balkaninstitut.com/epskigradovi/gradoutfc7b.html?id=1185&slovo=C&str=1",
+      "summary_sr": "Историјско Цетиње. У Лазару Пецирепу јавља се као одредиште, у формули „Цетиње равно“; Детелић бележи исти стих.",
+      "summary_en": "Historical Cetinje. In Lazar Pecirep it is a destination, described with a formula meaning level Cetinje; Detelić records the same line.",
+      "status": "historical",
+      "evidence": [
+        {
+          "poem_id": "vuk-4-007",
+          "line": 295,
+          "quote": "„А ти хајде на Цетиње равно,",
+          "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9B%D0%B0%D0%B7%D0%B0%D1%80_%D0%9F%D0%B5%D1%86%D0%B8%D1%80%D0%B5%D0%BF&oldid=66371",
+          "title_sr": "Лазар Пециреп",
+          "detelic_reference": true,
+          "source_sha256": "3dedc9eb59b5373215489888365dc279a18b8b5402b5a4d0bc2fbdeba9d0a598"
+        }
+      ]
+    },
+    {
+      "place_id": "bec",
+      "detelic_id": "1326",
+      "heading": "BEČ",
+      "url": "https://gradovi.balkaninstitut.com/epskigradovi/gradout1166.html?id=1326&slovo=B&str=1",
+      "summary_sr": "Историјски Беч (данас Wien). У Марку Краљевићу и Вучи џенералу везан је за цара; Детелић наводи ову песму међу сведочанствима.",
+      "summary_en": "Historical Vienna. In Prince Marko and General Vučа it is associated with the emperor; Detelić lists this poem among her references.",
+      "status": "historical",
+      "evidence": [
+        {
+          "poem_id": "vuk-2-042",
+          "line": 284,
+          "quote": "\"Када иде од Беча ћесару,",
+          "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%80%D0%BA%D0%BE_%D0%9A%D1%80%D0%B0%D1%99%D0%B5%D0%B2%D0%B8%D1%9B_%D0%B8_%D0%92%D1%83%D1%87%D0%B0_%D1%9F%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB&oldid=69595",
+          "title_sr": "Марко Краљевић и Вуча џенерал",
+          "detelic_reference": true,
+          "source_sha256": "0dfe21116989fc21deb3118257d4f0e0741c0954ed6017885fd49cc76fd38f1e"
+        }
+      ]
+    },
+    {
+      "place_id": "buda",
+      "detelic_id": "1404",
+      "heading": "BUDIMPEŠTA",
+      "url": "https://gradovi.balkaninstitut.com/epskigradovi/gradout82e5.html?id=1404&slovo=B&str=4",
+      "summary_sr": "Будим је историјски град на десној обали Дунава, данас део Будимпеште. У Находу Симеуну јавља се као простор поред града; Детелић га разматра у заједничкој одредници за Будим и Пешту.",
+      "summary_en": "Historical Buda, now part of Budapest. In Foundling Simeon the setting is below the city; Detelić treats Buda and Pest in a combined entry.",
+      "status": "historical",
+      "evidence": [
+        {
+          "poem_id": "vuk-2-014",
+          "line": 82,
+          "quote": "Испод града бијела Будима;",
+          "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D1%85%D0%BE%D0%B4_%D0%A1%D0%B8%D0%BC%D0%B5%D1%83%D0%BD&oldid=24955",
+          "title_sr": "Наход Симеун",
+          "detelic_reference": true,
+          "source_sha256": "c856ffb822eaeec9f8e0e4cba93bd3f6f791bedb040f9473c40b0ff24f6f717d"
+        }
+      ]
+    }
+  ]
+}
