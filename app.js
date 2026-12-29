@@ -610,7 +610,7 @@ function detelicEvidenceLinks(row){
 }
 let detelicDescriptionPromise=null;
 function getDetelicDescriptions(){
- if(!detelicDescriptionPromise)detelicDescriptionPromise=fetch('corpus/detelic-original-descriptions.json?v=20261229-critical3').then(r=>r.ok?r.json():{}).catch(()=>({}));
+ if(!detelicDescriptionPromise)detelicDescriptionPromise=fetch('corpus/detelic-original-descriptions.json?v=20261229-283').then(r=>r.ok?r.json():{}).catch(()=>({}));
  return detelicDescriptionPromise;
 }
 function hydrateDetelicNotes(root){
@@ -619,7 +619,14 @@ function hydrateDetelicNotes(root){
   if(!el.isConnected)continue;const matches=rows.filter(x=>x.place_id===el.dataset.detelicPlace);el.hidden=!matches.length;if(!matches.length)continue;
   el.innerHTML='<div class="detelic-note-title">'+t('Епски градови · Мирјана Детелић','Epic Towns · Mirjana Detelić')+'</div>'+matches.map(x=>{
    const entry=descriptions[x.place_id],exact=entry&&entry.detelic_id===String(x.detelic_id)&&entry.license==='CC BY-NC-ND 4.0'&&entry.excerpt&&typeof hashText==='function'&&hashText(entry.excerpt)===entry.excerpt_sha256;
-   return '<div class="detelic-note-entry">'+(exact?'<div class="detelic-original-description"><small>'+t('Изворни опис · одломак','Original description · excerpt')+' · '+esc(entry.field)+'</small><blockquote lang="sr-Latn">'+esc(entry.excerpt)+'</blockquote><p class="small">Mirjana Detelić, <i>Epski gradovi: leksikon</i>, 2007, '+t('стр.','p.')+' '+esc(entry.printed_page)+' · <a href="'+esc(entry.license_url)+'" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a></p></div>':'')+'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+t('Изворни опис','Original description')+' · '+esc(lexPlaceName(x.heading))+' ↗</a>'+((exact?entry.printed_page:x.printed_page)&&/^https:\/\/dais\.sanu\.ac\.rs\//.test((exact?entry.pdf_url:x.pdf_url)||'')?' <a class="detelic-print-link" href="'+esc(exact?entry.pdf_url:x.pdf_url)+'" target="_blank" rel="noopener">PDF · '+t('стр.','p.')+' '+esc(String(exact?entry.printed_page:x.printed_page))+' ↗</a>':'')+'</div>';
+   const referred=exact&&entry.description_heading&&/^https:\/\/gradovi\.balkaninstitut\.com\/epskigradovi\//.test(entry.description_url||'');
+   const refOnly=exact&&entry.reference_only===true,related=refOnly&&entry.related_excerpt&&hashText(entry.related_excerpt)===entry.related_excerpt_sha256;
+   const sourceLink=(url,title)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+' ↗</a>';
+   const printLink=(url,page)=>page&&/^https:\/\/dais\.sanu\.ac\.rs\//.test(url||'')?' <a class="detelic-print-link" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">PDF · '+t('стр.','p.')+' '+esc(String(page))+' ↗</a>':'';
+   const field=exact?({Istorijat:t('Историјат','History'),'Epski kontekst':t('Епски контекст','Epic context'),Uputnica:t('Упутница','Cross-reference')}[entry.field]||esc(entry.field)):'';
+   const quote=exact?'<div class="detelic-original-description"><small>'+(refOnly?t('Изворна упутница','Original cross-reference'):t('Изворни опис · одломак','Original description · excerpt'))+' · '+field+(referred&&!refOnly?' · '+esc(lexPlaceName(entry.description_heading)):'')+'</small><blockquote lang="sr-Latn">'+esc(entry.excerpt)+'</blockquote><p class="small">Mirjana Detelić, <i>Epski gradovi: leksikon</i>, 2007, '+t('стр.','p.')+' '+esc(entry.printed_page)+' · <a href="'+esc(entry.license_url)+'" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a></p></div>':'';
+   const relatedQuote=related?'<div class="detelic-original-description detelic-related-description"><small>'+t('Опис у наведеној одредници','Description in the referenced entry')+' · '+esc(lexPlaceName(entry.description_heading))+'</small><blockquote lang="sr-Latn">'+esc(entry.related_excerpt)+'</blockquote>'+sourceLink(entry.description_url,lexPlaceName(entry.description_heading))+printLink(entry.related_pdf_url,entry.related_page)+'</div>':'';
+   return '<div class="detelic-note-entry">'+quote+sourceLink(x.url,t('Изворна одредница','Original entry')+' · '+lexPlaceName(x.heading))+printLink(exact?entry.pdf_url:x.pdf_url,exact?entry.printed_page:x.printed_page)+(referred&&!refOnly?' · '+sourceLink(entry.description_url,t('Одредница са описом','Entry with description')+' · '+lexPlaceName(entry.description_heading)):'')+relatedQuote+'</div>';
   }).join('');
  }});
 }
