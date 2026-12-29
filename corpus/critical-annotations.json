@@ -1,0 +1,291 @@
+{
+  "schema": 1,
+  "annotations": [
+    {
+      "id": "schubert-2010-223",
+      "poem_id": "vuk-2-040",
+      "source_sha256": "021f21a1e9742d1113f00d75b07d188d6aef07c22447396ec03bdb76f06c9c32",
+      "source_edition": "Вук II (1845), бр. 40",
+      "paper_id": "zfb-242",
+      "author": "Gabriella Schubert",
+      "title": "Einige Überlegungen zu dem serbischen epischen Lied „Sestra Leke kapetana“",
+      "year": 2010,
+      "printed_page": 223,
+      "url": "https://www.zeitschrift-fuer-balkanologie.de/index.php/zfb/de/article/download/242/242/242#page=5",
+      "start": 24,
+      "end": 27,
+      "verses": [
+        {
+          "line": 24,
+          "verse_text": "Мисли Марко, била би му љуба,"
+        },
+        {
+          "line": 25,
+          "verse_text": "А Лека је красан пријатељу,"
+        },
+        {
+          "line": 26,
+          "verse_text": "Имао би с киме пити вино"
+        },
+        {
+          "line": 27,
+          "verse_text": "И господску ријеч проговорит'."
+        }
+      ],
+      "note_sr": "Габријела Шуберт ове стихове чита као израз политичке рачунице: Марко женидбом жели да стекне савезништво с властелином из Призрена и прошири свој утицај.",
+      "note_en": "Gabriella Schubert reads these lines as political calculation: through marriage Marko seeks an alliance with the lord of Prizren and greater influence."
+    },
+    {
+      "id": "schubert-2010-227",
+      "poem_id": "vuk-2-040",
+      "source_sha256": "021f21a1e9742d1113f00d75b07d188d6aef07c22447396ec03bdb76f06c9c32",
+      "source_edition": "Вук II (1845), бр. 40",
+      "paper_id": "zfb-242",
+      "author": "Gabriella Schubert",
+      "title": "Einige Überlegungen zu dem serbischen epischen Lied „Sestra Leke kapetana“",
+      "year": 2010,
+      "printed_page": 227,
+      "url": "https://www.zeitschrift-fuer-balkanologie.de/index.php/zfb/de/article/download/242/242/242#page=9",
+      "start": 187,
+      "end": 192,
+      "verses": [
+        {
+          "line": 187,
+          "verse_text": "Но да видиш дивна ђувеглије,"
+        },
+        {
+          "line": 188,
+          "verse_text": "Ђувеглије, Реље Крилатога!"
+        },
+        {
+          "line": 189,
+          "verse_text": "Није шала један крилат јунак!"
+        },
+        {
+          "line": 190,
+          "verse_text": "Није шала крила и окриље!"
+        },
+        {
+          "line": 191,
+          "verse_text": "А јадан ти према њему Марко!"
+        },
+        {
+          "line": 192,
+          "verse_text": "И јадан ти Милош војевода!"
+        }
+      ],
+      "note_sr": "Александар Лома, према приказу Габријеле Шуберт, тумачи три побратима као носиоце различитих својстава: Милоша одликује лепота, Марка јунаштво, а Рељу натприродна способност летења.",
+      "note_en": "As Gabriella Schubert reports, Aleksandar Loma reads the three sworn brothers as bearers of distinct qualities: Miloš of beauty, Marko of prowess, and Relja of supernatural flight."
+    },
+    {
+      "id": "schubert-2010-233",
+      "poem_id": "vuk-2-040",
+      "source_sha256": "021f21a1e9742d1113f00d75b07d188d6aef07c22447396ec03bdb76f06c9c32",
+      "source_edition": "Вук II (1845), бр. 40",
+      "paper_id": "zfb-242",
+      "author": "Gabriella Schubert",
+      "title": "Einige Überlegungen zu dem serbischen epischen Lied „Sestra Leke kapetana“",
+      "year": 2010,
+      "printed_page": 233,
+      "url": "https://www.zeitschrift-fuer-balkanologie.de/index.php/zfb/de/article/download/242/242/242#page=15",
+      "start": 342,
+      "end": 344,
+      "verses": [
+        {
+          "line": 342,
+          "verse_text": "\"Ал' је сестра моја самовољна,"
+        },
+        {
+          "line": 343,
+          "verse_text": "\"Не боји се ни кога до Бога,"
+        },
+        {
+          "line": 344,
+          "verse_text": "\"А за брата ни хабера нема:"
+        }
+      ],
+      "note_sr": "Габријела Шуберт у Лекином признању види одступање од патријархалног очекивања да брат одлучује о сестриној удаји. Маркова реакција у стиховима 356–363 изражава супротан став.",
+      "note_en": "Gabriella Schubert reads Leka’s admission as a departure from the patriarchal expectation that a brother controls his sister’s marriage. Marko’s response in lines 356–363 expresses the opposite position."
+    },
+    {
+      "id": "schubert-2010-233-response",
+      "poem_id": "vuk-2-040",
+      "source_sha256": "021f21a1e9742d1113f00d75b07d188d6aef07c22447396ec03bdb76f06c9c32",
+      "source_edition": "Вук II (1845), бр. 40",
+      "paper_id": "zfb-242",
+      "author": "Gabriella Schubert",
+      "title": "Einige Überlegungen zu dem serbischen epischen Lied „Sestra Leke kapetana“",
+      "year": 2010,
+      "printed_page": 233,
+      "url": "https://www.zeitschrift-fuer-balkanologie.de/index.php/zfb/de/article/download/242/242/242#page=15",
+      "start": 356,
+      "end": 363,
+      "verses": [
+        {
+          "line": 356,
+          "verse_text": "\"А какав би био старјешина"
+        },
+        {
+          "line": 357,
+          "verse_text": "\"Те судити једном земљом равном,"
+        },
+        {
+          "line": 358,
+          "verse_text": "\"Па се тебе сестра не бојати!"
+        },
+        {
+          "line": 359,
+          "verse_text": "\"Кунем ти се и Богом и вјером,"
+        },
+        {
+          "line": 360,
+          "verse_text": "\"Да је моја у Прилипу моме,"
+        },
+        {
+          "line": 361,
+          "verse_text": "\"Па кад она не би послушала,"
+        },
+        {
+          "line": 362,
+          "verse_text": "\"Ја бих њене руке осјекао,"
+        },
+        {
+          "line": 363,
+          "verse_text": "\"Ил' њезине очи извадио."
+        }
+      ],
+      "note_sr": "Шуберт пореди Маркову претњу са Лекиним признањем у стиховима 342–344: Марко очекује покорност сестре, за разлику од Леке.",
+      "note_en": "Schubert contrasts Marko’s threat with Leka’s admission in lines 342–344: Marko expects his sister’s obedience, unlike Leka."
+    },
+    {
+      "id": "schubert-2010-231",
+      "poem_id": "vuk-2-040",
+      "source_sha256": "021f21a1e9742d1113f00d75b07d188d6aef07c22447396ec03bdb76f06c9c32",
+      "source_edition": "Вук II (1845), бр. 40",
+      "paper_id": "zfb-242",
+      "author": "Gabriella Schubert",
+      "title": "Einige Überlegungen zu dem serbischen epischen Lied „Sestra Leke kapetana“",
+      "year": 2010,
+      "printed_page": 231,
+      "url": "https://www.zeitschrift-fuer-balkanologie.de/index.php/zfb/de/article/download/242/242/242#page=13",
+      "start": 457,
+      "end": 466,
+      "verses": [
+        {
+          "line": 457,
+          "verse_text": "\"Вољела бих с'једу косу плести"
+        },
+        {
+          "line": 458,
+          "verse_text": "\"У Призрену, нашој царевини,"
+        },
+        {
+          "line": 459,
+          "verse_text": "\"Но ја поћи у Прилипа града,"
+        },
+        {
+          "line": 460,
+          "verse_text": "\"Маркова се називати љуба;"
+        },
+        {
+          "line": 461,
+          "verse_text": "\"Јел је Марко Турска придворица,"
+        },
+        {
+          "line": 462,
+          "verse_text": "\"Са Турцима бије и сијече,"
+        },
+        {
+          "line": 463,
+          "verse_text": "\"Ни ће имат' гроба ни укопа,"
+        },
+        {
+          "line": 464,
+          "verse_text": "\"Ни ће с' Марку гроба опојати."
+        },
+        {
+          "line": 465,
+          "verse_text": "\"Што ће мене код љепоте моје,"
+        },
+        {
+          "line": 466,
+          "verse_text": "\"Бидем љуба Турске придворице?"
+        }
+      ],
+      "note_sr": "Шуберт преноси Ломино тумачење Росандиног одбијања као сукоба друштвених идеала.",
+      "note_en": "Schubert reports Loma’s interpretation of Rosanda’s rejection as a clash of social ideals.",
+      "long_sr": "Према приказу Габријеле Шуберт (стр. 231), Лома у Росандином одбијању и Марковој освети препознаје симболичан сукоб друштвених идеала. Шуберт истиче да је Марко, упркос својој моћи, морално поражен: Росанда га је одбила, а његово насиље не враћа му част.",
+      "long_en": "According to Gabriella Schubert (p. 231), Loma reads Rosanda’s rejection and Marko’s revenge as a symbolic clash of social ideals. Schubert stresses Marko’s moral defeat: Rosanda rejects him, and his violence does not restore his honor.",
+      "additional_lines": [
+        538,
+        549
+      ]
+    },
+    {
+      "id": "schubert-2010-231-revenge",
+      "poem_id": "vuk-2-040",
+      "source_sha256": "021f21a1e9742d1113f00d75b07d188d6aef07c22447396ec03bdb76f06c9c32",
+      "source_edition": "Вук II (1845), бр. 40",
+      "paper_id": "zfb-242",
+      "author": "Gabriella Schubert",
+      "title": "Einige Überlegungen zu dem serbischen epischen Lied „Sestra Leke kapetana“",
+      "year": 2010,
+      "printed_page": 231,
+      "url": "https://www.zeitschrift-fuer-balkanologie.de/index.php/zfb/de/article/download/242/242/242#page=13",
+      "start": 538,
+      "end": 549,
+      "verses": [
+        {
+          "line": 538,
+          "verse_text": "Те јој десну осијече руку,"
+        },
+        {
+          "line": 539,
+          "verse_text": "Ос'јече јој руку до рамена,"
+        },
+        {
+          "line": 540,
+          "verse_text": "Десну руку даде у лијеву,"
+        },
+        {
+          "line": 541,
+          "verse_text": "А ,пињалом очи извадио,"
+        },
+        {
+          "line": 542,
+          "verse_text": "Па их зави у свилени јаглук,"
+        },
+        {
+          "line": 543,
+          "verse_text": "Па јој тури у десно њедарце,"
+        },
+        {
+          "line": 544,
+          "verse_text": "Па јој Марко ријеч проговара:"
+        },
+        {
+          "line": 545,
+          "verse_text": "\"Бирај саде, Росанда ђевојко!"
+        },
+        {
+          "line": 546,
+          "verse_text": "\"Бирај саде, кога тебе драго:"
+        },
+        {
+          "line": 547,
+          "verse_text": "\"Ја ти драго Турску придворицу,"
+        },
+        {
+          "line": 548,
+          "verse_text": "\"Ја ти драго Кобилић-Милоша,"
+        },
+        {
+          "line": 549,
+          "verse_text": "\"Ја ти драго Рељу копилана.\""
+        }
+      ],
+      "note_sr": "Шуберт у Марковој освети види његов морални пораз, иако је представљен као моћан јунак.",
+      "note_en": "Schubert interprets Marko’s vengeance as his moral defeat, even though he is portrayed as a powerful hero."
+    }
+  ]
+}
