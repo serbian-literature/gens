@@ -542,3 +542,5 @@ body.lyric{--accent:#984239;--accent2:#743831;--soft:#f5eae5}
 .detelic-citation-pages{line-height:1.75;overflow-wrap:anywhere}
 .detelic-citation-pages a{white-space:nowrap}
 .glossary-source-license{display:block;margin-top:.25rem;font-size:.75rem;color:var(--muted,#655a50)}
+
+.critical-source-quote{display:block;margin:.45rem 0;padding:.35rem .6rem;border-left:2px solid currentColor;font-style:italic;overflow-wrap:anywhere}.critical-verse-continuation{font-weight:inherit}.detelic-original-description blockquote{margin:.55rem 0;padding:.45rem .75rem;border-left:2px solid currentColor;overflow-wrap:anywhere;font-size:inherit;line-height:1.55}.detelic-original-description small{display:block;font-size:.78rem;opacity:.85}
