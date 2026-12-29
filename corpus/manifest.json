@@ -6,10 +6,10 @@
   "scope": "Complete verse body in each source page, not excerpt; historical fragments published by Vuk retained as fragments. Duplicate identical texts grouped by other_catalogue_positions. Ambiguous links excluded or qualified. Original printed notes separated; historical spelling retained.",
   "counts": {
     "lyric": 5157,
-    "epic": 814
+    "epic": 815
   },
-  "total": 5971,
-  "verses": 165093,
+  "total": 5972,
+  "verses": 165562,
   "index_total": 2016,
   "available_source_pages": 1769,
   "missing_source_pages": 247,
@@ -106,7 +106,6 @@
     "vuk-9-030",
     "vuk-9-031",
     "vuk-9-032",
-    "vuk-3-015",
     "vuk-4-020",
     "vuk-4-001-appendix",
     "vuk-5-135",
@@ -640,7 +639,6 @@
     "sima-1837-015",
     "sima-1837-023",
     "sima-1837-024",
-    "sima-1837-026",
     "sima-1837-027",
     "sima-1837-029",
     "sima-1837-030",
@@ -662,7 +660,6 @@
     "sima-1837-067",
     "sima-1837-074",
     "sima-1837-078",
-    "sima-1837-081",
     "sima-1837-083",
     "sima-1837-084",
     "sima-1837-089",
@@ -722,13 +719,13 @@
     "petranovic": 74,
     "bogisic": 12,
     "sanu": 3612,
-    "sima": 81,
+    "sima": 82,
     "vila": 49,
     "zlatanovic": 125,
     "matica-hrvatska": 1
   },
-  "distinct_songs": 5423,
-  "source_witnesses": 5971,
+  "distinct_songs": 5424,
+  "source_witnesses": 5972,
   "attributed_compositions": [
     "petr-1-025",
     "petr-1-026",
@@ -1318,7 +1315,8 @@
     "mh-1-007",
     "sima-1837-091",
     "sima-1837-057",
-    "sima-1837-094"
+    "sima-1837-094",
+    "sima-1837-075"
   ],
   "sanu_source_index_total": 3619,
   "sanu_index_language_counts": {
@@ -1390,8 +1388,10 @@
   },
   "detelic_recovered": {
     "source": "Independent historical prints cited by Detelić",
-    "new_witnesses": 4,
-    "verse_lines": 542,
-    "translation_status": "source only; no English translation claimed"
+    "new_witnesses": 5,
+    "verse_lines": 651,
+    "translation_status": "source only; no English translation claimed",
+    "restored_linked_records": 3,
+    "restored_verse_lines": 360
   }
 }

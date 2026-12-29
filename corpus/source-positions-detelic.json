@@ -1,0 +1,852 @@
+{
+  "verified_positions": {
+    "vuk-9-001": {
+      "number": 1,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n12/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 1, почетак на стр. 1.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-002": {
+      "number": 2,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n37/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 2, почетак на стр. 26.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-003": {
+      "number": 3,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n47/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 3, почетак на стр. 36.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-004": {
+      "number": 4,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n49/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 4, почетак на стр. 38.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-005": {
+      "number": 5,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n58/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 5, почетак на стр. 47.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-006": {
+      "number": 6,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n82/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 6, почетак на стр. 71.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-007": {
+      "number": 7,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n92/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 7, почетак на стр. 81.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-008": {
+      "number": 8,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n94/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 8, почетак на стр. 83.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-009": {
+      "number": 9,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n107/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 9, почетак на стр. 96.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-010": {
+      "number": 10,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n110/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 10, почетак на стр. 99.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-011": {
+      "number": 11,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n135/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 11, почетак на стр. 124.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-012": {
+      "number": 12,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n145/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 12, почетак на стр. 134.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-013": {
+      "number": 13,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n157/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 13, почетак на стр. 146.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-014": {
+      "number": 14,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n198/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 14, почетак на стр. 187.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-015": {
+      "number": 15,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n240/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 15, почетак на стр. 229.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-016": {
+      "number": 16,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n259/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 16, почетак на стр. 248.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-017": {
+      "number": 17,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n285/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 17, почетак на стр. 274.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-018": {
+      "number": 18,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n294/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 18, почетак на стр. 283.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-019": {
+      "number": 19,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n306/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 19, почетак на стр. 295.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-020": {
+      "number": 20,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n314/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 20, почетак на стр. 303.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-021": {
+      "number": 21,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n318/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 21, почетак на стр. 307.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-022": {
+      "number": 22,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n327/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 22, почетак на стр. 316.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-023": {
+      "number": 23,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n346/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 23, почетак на стр. 335.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-024": {
+      "number": 25,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n446/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 25, почетак на стр. 435.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-025": {
+      "number": 26,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n470/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 26, почетак на стр. 459.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-026": {
+      "number": 27,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n493/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 27, почетак на стр. 482.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-027": {
+      "number": 28,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n501/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 28, почетак на стр. 490.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-028": {
+      "number": 29,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n517/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 29, почетак на стр. 506.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-029": {
+      "number": 30,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n531/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 30, почетак на стр. 520.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-030": {
+      "number": 31,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n539/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 31, почетак на стр. 528.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-031": {
+      "number": 32,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n545/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 32, почетак на стр. 534.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    "vuk-9-032": {
+      "number": 33,
+      "volume": 9,
+      "edition_year": 1902,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n605/mode/1up",
+      "catalogue_corrected": true,
+      "source_bibliography": "Српске народне пјесме, књ. IX, Биоград, 1902, бр. 33, почетак на стр. 594.",
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    }
+  },
+  "source_positions": [
+    {
+      "printed_number": 1,
+      "printed_page_start": 1,
+      "pdf_page": 13,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n12/mode/1up",
+      "record_id": "vuk-9-001",
+      "title_sr": "Ударац Омер-пашин на Црну Гору",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 2,
+      "printed_page_start": 26,
+      "pdf_page": 38,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n37/mode/1up",
+      "record_id": "vuk-9-002",
+      "title_sr": "Удар турски на Црмницу",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 3,
+      "printed_page_start": 36,
+      "pdf_page": 48,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n47/mode/1up",
+      "record_id": "vuk-9-003",
+      "title_sr": "Опет о боју у Црмници (комад)",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 4,
+      "printed_page_start": 38,
+      "pdf_page": 50,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n49/mode/1up",
+      "record_id": "vuk-9-004",
+      "title_sr": "Црногорци на Жабљаку",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 5,
+      "printed_page_start": 47,
+      "pdf_page": 59,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n58/mode/1up",
+      "record_id": "vuk-9-005",
+      "title_sr": "Ударац на Граово Омер-пашине године",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 6,
+      "printed_page_start": 71,
+      "pdf_page": 83,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n82/mode/1up",
+      "record_id": "vuk-9-006",
+      "title_sr": "Погибија бега Мушовића",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 7,
+      "printed_page_start": 81,
+      "pdf_page": 93,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n92/mode/1up",
+      "record_id": "vuk-9-007",
+      "title_sr": "Поп Црногорац и капетан Ђулек",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 8,
+      "printed_page_start": 83,
+      "pdf_page": 95,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n94/mode/1up",
+      "record_id": "vuk-9-008",
+      "title_sr": "Дизање оружја раје у Херцеговини",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 9,
+      "printed_page_start": 96,
+      "pdf_page": 108,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n107/mode/1up",
+      "record_id": "vuk-9-009",
+      "title_sr": "Пријенос тијела владике Петра II. с Цетиња на Ловћен (1855.)",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 10,
+      "printed_page_start": 99,
+      "pdf_page": 111,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n110/mode/1up",
+      "record_id": "vuk-9-010",
+      "title_sr": "Војевање на Куче (1855)",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 11,
+      "printed_page_start": 124,
+      "pdf_page": 136,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n135/mode/1up",
+      "record_id": "vuk-9-011",
+      "title_sr": "Војевање на Куче (1856.)",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 12,
+      "printed_page_start": 134,
+      "pdf_page": 146,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n145/mode/1up",
+      "record_id": "vuk-9-012",
+      "title_sr": "Беган сердар и Шабан-ага Арнаутин",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 13,
+      "printed_page_start": 146,
+      "pdf_page": 158,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n157/mode/1up",
+      "record_id": "vuk-9-013",
+      "title_sr": "Женидба књаза Данила",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 14,
+      "printed_page_start": 187,
+      "pdf_page": 199,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n198/mode/1up",
+      "record_id": "vuk-9-014",
+      "title_sr": "Бој на Граховцу",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 15,
+      "printed_page_start": 229,
+      "pdf_page": 241,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n240/mode/1up",
+      "record_id": "vuk-9-015",
+      "title_sr": "Бој на Граховцу (1858)",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 16,
+      "printed_page_start": 248,
+      "pdf_page": 260,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n259/mode/1up",
+      "record_id": "vuk-9-016",
+      "title_sr": "Похара Колашина",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 17,
+      "printed_page_start": 274,
+      "pdf_page": 286,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n285/mode/1up",
+      "record_id": "vuk-9-017",
+      "title_sr": "Похара Колашина (1858)",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 18,
+      "printed_page_start": 283,
+      "pdf_page": 295,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n294/mode/1up",
+      "record_id": "vuk-9-018",
+      "title_sr": "Опет то исто (1858)",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 19,
+      "printed_page_start": 295,
+      "pdf_page": 307,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n306/mode/1up",
+      "record_id": "vuk-9-019",
+      "title_sr": "Ударац на царске лађе на Блату",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 20,
+      "printed_page_start": 303,
+      "pdf_page": 315,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n314/mode/1up",
+      "record_id": "vuk-9-020",
+      "title_sr": "Ударац Али-пашин на Лијешњане",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 21,
+      "printed_page_start": 307,
+      "pdf_page": 319,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n318/mode/1up",
+      "record_id": "vuk-9-021",
+      "title_sr": "Крштење књагиње Олге",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 22,
+      "printed_page_start": 316,
+      "pdf_page": 328,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n327/mode/1up",
+      "record_id": "vuk-9-022",
+      "title_sr": "Смрт књаза Данила",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 23,
+      "printed_page_start": 335,
+      "pdf_page": 347,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n346/mode/1up",
+      "record_id": "vuk-9-023",
+      "title_sr": "Туговање змаја на Ловћену",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 24,
+      "printed_page_start": 343,
+      "pdf_page": 355,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n354/mode/1up",
+      "record_id": null,
+      "title_sr": "Жалост и радост по смрти књаза Данила",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 25,
+      "printed_page_start": 435,
+      "pdf_page": 447,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n446/mode/1up",
+      "record_id": "vuk-9-024",
+      "title_sr": "Пјесма од Крњица",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 26,
+      "printed_page_start": 459,
+      "pdf_page": 471,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n470/mode/1up",
+      "record_id": "vuk-9-025",
+      "title_sr": "Буна у Херцеговини",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 27,
+      "printed_page_start": 482,
+      "pdf_page": 494,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n493/mode/1up",
+      "record_id": "vuk-9-026",
+      "title_sr": "Бој на Зупце",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 28,
+      "printed_page_start": 490,
+      "pdf_page": 502,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n501/mode/1up",
+      "record_id": "vuk-9-027",
+      "title_sr": "Бој у Дуги (Најжешћи у Марчу 1862)",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 29,
+      "printed_page_start": 506,
+      "pdf_page": 518,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n517/mode/1up",
+      "record_id": "vuk-9-028",
+      "title_sr": "Опет то исто",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 30,
+      "printed_page_start": 520,
+      "pdf_page": 532,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n531/mode/1up",
+      "record_id": "vuk-9-029",
+      "title_sr": "Бој на Пресјеку тврду више поља Никшићкога",
+      "hosted": true,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 31,
+      "printed_page_start": 528,
+      "pdf_page": 540,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n539/mode/1up",
+      "record_id": "vuk-9-030",
+      "title_sr": "Бој у Коловозу више Спужа у Расалину Главицу",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 32,
+      "printed_page_start": 534,
+      "pdf_page": 546,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n545/mode/1up",
+      "record_id": "vuk-9-031",
+      "title_sr": "Бојеви Црногораца и Херцеговаца с Турцима године 1862.",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    },
+    {
+      "printed_number": 33,
+      "printed_page_start": 594,
+      "pdf_page": 606,
+      "witness_url": "https://archive.org/details/srpskenarodnepje09kara/page/n605/mode/1up",
+      "record_id": "vuk-9-032",
+      "title_sr": "Туговање Луке Вукаловића",
+      "hosted": false,
+      "source_edition_year": 1902,
+      "source_toc": [
+        "https://archive.org/details/srpskenarodnepje09kara/page/n6/mode/1up",
+        "https://archive.org/details/srpskenarodnepje09kara/page/n7/mode/1up"
+      ]
+    }
+  ]
+}

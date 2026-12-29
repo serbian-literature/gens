@@ -734,6 +734,102 @@
       ],
       "note_sr": "У песми „Опет Марко и Филип“ Маџар је именован као велики и бели град. Детелић разматра више могућих историјских места тог имена, па се епски град овде не ставља на једну географску тачку.",
       "note_en": "In “Again Marko and Filip”, Madžar is described as a great and white city. Detelić discusses several historical locations with that name, so the epic city is not assigned to a single geographic point here."
+    },
+    {
+      "id": "detelic-2007-vuk-3-015-41",
+      "poem_id": "vuk-3-015",
+      "source_sha256": "33faab9bc6089b4fa1473303c67072a8750d74a3a35d99c38934cb8755bfd8a9",
+      "source_edition": "Вук Стеф. Караџић, Српске народне пјесме, књига III, државно издање, Биоград, Штампарија Краљевине Србије, 1894, бр. 15, стр. 76–80; белешка уз песму стр. 80–82.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "author_en": "Mirjana Detelić",
+      "title": "Епски градови: лексикон",
+      "title_en": "Epic Towns: A Lexicon",
+      "year": 2007,
+      "printed_page": 277,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=278",
+      "start": 41,
+      "end": 41,
+      "verses": [
+        {
+          "line": 41,
+          "verse_text": "„Шта ћу послат’ у земљу Московску"
+        }
+      ],
+      "note_sr": "Детелић наводи овај стих као сведочанство епских облика имена Москве. У песми се придев односи на земљу или власт, а не мора означавати сам град.",
+      "note_en": "Detelić cites this line among the epic forms of the name Moscow. Here the adjective denotes a land or polity and need not refer to the city itself."
+    },
+    {
+      "id": "detelic-2007-sima-1837-026-14",
+      "poem_id": "sima-1837-026",
+      "source_sha256": "d40535d6b7eacba9bcc4bfd4601fb0367dee920e45a0630af420b34fadc3236d",
+      "source_edition": "Пјеванија црногорска и херцеговачка, сабрана Чубром Чојковићем Црногорцем, па њим издана истим. У Лампцигу, печатано код Берн. Таухница јуниора, 1837. Бр. 26, стр. 41–42.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "author_en": "Mirjana Detelić",
+      "title": "Епски градови: лексикон",
+      "title_en": "Epic Towns: A Lexicon",
+      "year": 2007,
+      "printed_page": 231,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=232",
+      "start": 14,
+      "end": 14,
+      "verses": [
+        {
+          "line": 14,
+          "verse_text": "Низ то поље низ Крушево равно,"
+        }
+      ],
+      "note_sr": "Детелић наводи овај стих у одредници Крушево. У песми је то равно поље; без додатног доказа не поистовећује се с историјским Крушевцем.",
+      "note_en": "Detelić cites this line in the entry for Kruševo. The poem names a level field; the place cannot be equated with historical Kruševac without further evidence."
+    },
+    {
+      "id": "detelic-2007-sima-1837-081-2",
+      "poem_id": "sima-1837-081",
+      "source_sha256": "e72d616e890a55ed454a0f573006cbf84d790a337ccaa97a3f9a0d0b3f0889aa",
+      "source_edition": "Пјеванија црногорска и херцеговачка, сабрана Чубром Чојковићем Црногорцем, па њим издана истим. У Лампцигу, печатано код Берн. Таухница јуниора, 1837. Бр. 81, стр. 137–138.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "author_en": "Mirjana Detelić",
+      "title": "Епски градови: лексикон",
+      "title_en": "Epic Towns: A Lexicon",
+      "year": 2007,
+      "printed_page": 164,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=165",
+      "start": 2,
+      "end": 2,
+      "verses": [
+        {
+          "line": 2,
+          "verse_text": "У пространну стојну Цариграду,"
+        }
+      ],
+      "note_sr": "Детелић у одредници Истамбул наводи овај почетни стих: Цариград је пространство у коме се одвија радња.",
+      "note_en": "Detelić cites this opening line under Istanbul; Constantinople is the setting of the narrative."
+    },
+    {
+      "id": "detelic-2007-sima-1837-075-20",
+      "poem_id": "sima-1837-075",
+      "source_sha256": "12cc8dd5cf941c090e4a00be81e43fbc7c2d1c3b0c8cb2447c751506a10ff8ef",
+      "source_edition": "Пјеванија црногорска и херцеговачка, сабрана Чубром Чојковићем Црногорцем, па њим издана истим. У Лампцигу, печатано код Берн. Таухница јуниора, 1837. Бр. 75, стр. 129–130.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "author_en": "Mirjana Detelić",
+      "title": "Епски градови: лексикон",
+      "title_en": "Epic Towns: A Lexicon",
+      "year": 2007,
+      "printed_page": 429,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=430",
+      "start": 20,
+      "end": 20,
+      "verses": [
+        {
+          "line": 20,
+          "verse_text": "Од Требиња мјеста честитога,"
+        }
+      ],
+      "note_sr": "Детелић наводи овај стих из Симе Милутиновића у одредници Требиње. У песми је Требиње место одакле долази јунак.",
+      "note_en": "Detelić cites this line from Sima Milutinović under Trebinje. In the song Trebinje is the hero’s place of origin."
     }
   ]
 }
