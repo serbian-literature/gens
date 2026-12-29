@@ -32,12 +32,14 @@ html.sl-wait #sl-loader .sl-kilim::after,html.sl-wait #sl-loader .sl-kilim-rim{
 @media(max-width:600px){.sl-wait #sl-loader{--sl-tile-w:clamp(80px,24vw,115px)}}
 @media(prefers-reduced-motion:reduce){#sl-loader .sl-kilim::before{animation:none!important;transform:none!important}}
 </style>
-<script>document.documentElement.classList.add('sl-wait')</script>
+<script>if(location.hash&&!['#home','#main'].includes(location.hash))document.documentElement.classList.add('sl-wait')</script>
 <title>Gens — Српска и сродна јужнословенска усмена књижевност</title>
 <link rel="icon" type="image/svg+xml" href="initial.svg?v=6">
 <link rel="stylesheet" href="style.css?v=20261229-critical3">
 <link rel="stylesheet" href="/philology/card.css">
 <link rel="stylesheet" href="gens-philology.css?v=2">
+<link rel="preload" as="fetch" href="corpus/poem-shards.json?v=20261229-detelic11" crossorigin="anonymous">
+<link rel="preload" as="fetch" href="corpus/translations.json?v=43" crossorigin="anonymous">
 <script defer src="interactive-map.js?v=20261225n"></script>
 <script defer src="archive-export.js?v=3"></script>
 <script defer src="prose-index.js?v=1"></script>
@@ -47,10 +49,19 @@ html.sl-wait #sl-loader .sl-kilim::after,html.sl-wait #sl-loader .sl-kilim-rim{
 <script defer src="gens-philology.js?v=20261229-detelic11"></script>
 <script defer src="short-forms.js?v=20261229-critical3"></script>
 <script defer src="reader-tools.js?v=20261229-detelic11"></script>
-<script defer src="app.js?v=20261229-283"></script>
+<script defer src="app.js?v=20261229-fast-dictionary"></script>
 <link rel="stylesheet" href="parallel-reader.css?v=1">
 <script defer src="parallel-reader.js?v=1"></script>
 <link rel="stylesheet" href="/translation-link.css?v=1"><link rel="stylesheet" href="/library-cards.css?v=20261227pirotquiet4"><script defer src="/library-cards.js?v=20261227global1"></script><link rel="stylesheet" href="/reader-preferences.css?v=2">
+
+<style>
+.gens-boot-preview .boot-progress{margin:1.25rem 0;padding:.9rem 1.1rem;border:1px solid var(--line,#dbd1c1);border-radius:5px;display:flex;gap:.75rem;align-items:center;color:var(--muted,#66544a)}
+.gens-boot-preview .boot-progress::before{content:'';display:inline-block;width:1rem;height:1rem;border:2px solid #b97b70;border-right-color:transparent;border-radius:50%;animation:gens-boot-turn .75s linear infinite;flex:none}
+@keyframes gens-boot-turn{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.gens-boot-preview .boot-progress::before{animation:none}}
+.gens-boot-preview .boot-progress button{margin-left:auto;white-space:nowrap}
+.gens-boot-preview .boot-progress button[hidden]{display:none}
+</style>
+
 </head>
 <body>
 <a class="skip" href="#main">Пређи на садржај</a>
@@ -62,7 +73,23 @@ html.sl-wait #sl-loader .sl-kilim::after,html.sl-wait #sl-loader .sl-kilim-rim{
  <a id="saved-link" href="#sacuvano" aria-label="Сачувани записи"></a><div class="languages" role="group" aria-label="Језик"><button data-lang="sr-Cyrl" title="Ћирилица">Ћир</button><button data-lang="sr-Latn" title="Latinica">Lat</button><span></span><button data-lang="en" title="English">En</button></div>
  </div>
 </header>
-<main id="main" tabindex="-1"><section class="hero"><div><div class="eyebrow">Књижевност усменог предања</div><h1>GENS</h1><div class="ornament">✦</div><h2>Српска и сродна јужнословенска усмена књижевност</h2><p>Учитавање збирки и енглеских превода…</p></div><figure class="picture"><img src="art/guslar.jpg" alt="Деца око гуслара"><figcaption>Урош Предић · Деца око гуслара (1882.)</figcaption></figure></section></main>
+<main id="main" tabindex="-1"><div class="gens-boot-preview"><section class="hero"><div><div class="eyebrow" data-boot="eyebrow">Књижевност усменог предања</div><h1>GENS</h1><div class="ornament">✦</div><h2 data-boot="heading">Српска и сродна јужнословенска усмена књижевност</h2><p data-boot="intro">Народне приповетке, епске и лирске песме, загонетке, пословице, обредни дијалози и друге усмене форме.</p></div><figure class="hero-art"><img src="art/guslar.jpg" alt="Деца око гуслара" width="800" height="520"><figcaption>Урош Предић · 1882.</figcaption></figure></section><div class="home-categories"><a class="genre home-genre" href="#dela/epic"><img src="art/kosovka.jpg" alt=""><div><h3 data-boot="epic">Епска поезија</h3><p data-boot="epic-count">1.372 записа</p></div><span aria-hidden="true" class="genre-link">↗</span></a><a class="genre home-genre" href="#dela/lyric"><img src="art/devojka-kanarinac.jpg" alt=""><div><h3 data-boot="lyric">Лирска поезија</h3><p data-boot="lyric-count">5.157 записа</p></div><span aria-hidden="true" class="genre-link">↗</span></a><a class="genre home-genre" href="#pripovetke"><img src="art/guslar.jpg" alt=""><div><h3 data-boot="tales">Народне приповетке</h3><p data-boot="tale-count">327 приповедака</p></div><span aria-hidden="true" class="genre-link">↗</span></a><a class="genre home-genre" href="#kratke-forme"><img src="art/anastas-guslar.jpg" alt=""><div><h3 data-boot="short">Кратке усмене форме</h3><p data-boot="short-count">1.018 записа</p></div><span aria-hidden="true" class="genre-link">↗</span></a></div><div class="boot-progress" role="status"><span data-boot="status">Учитавање каталога…</span><button type="button" data-boot-retry hidden>Понови учитавање</button></div></div></main>
+<script>
+(()=>{
+const words={eyebrow:['Књижевност усменог предања','Književnost usmenog predanja','A library of oral tradition'],heading:['Српска и сродна јужнословенска усмена књижевност','Srpska i srodna južnoslovenska usmena književnost','Serbian and related South Slavic oral literature'],intro:['Народне приповетке, епске и лирске песме, загонетке, пословице, обредни дијалози и друге усмене форме.','Narodne pripovetke, epske i lirske pesme, zagonetke, poslovice, obredni dijalozi i druge usmene forme.','Folk tales, epic and lyric poems, riddles, proverbs, ritual dialogues and other oral forms.'],epic:['Епска поезија','Epska poezija','Epic poetry'],lyric:['Лирска поезија','Lirska poezija','Lyric poetry'],tales:['Народне приповетке','Narodne pripovetke','Folk tales'],short:['Кратке усмене форме','Kratke usmene forme','Short oral forms'],'epic-count':['1.372 записа','1.372 zapisa','1,372 records'],'lyric-count':['5.157 записа','5.157 zapisa','5,157 records'],'tale-count':['327 приповедака','327 pripovedaka','327 tales'],'short-count':['1.018 записа','1.018 zapisa','1,018 records']};
+let lang=new URLSearchParams(location.search).get('lang');try{lang=lang||localStorage.getItem('gens-lang')}catch{}lang=['sr-Cyrl','sr-Latn','en'].includes(lang)?lang:'sr-Cyrl';
+function update(l=lang){const boot=document.querySelector('.gens-boot-preview');if(!boot)return;lang=l;const k=l==='en'?2:l==='sr-Latn'?1:0;
+for(const el of boot.querySelectorAll('[data-boot]')){if(words[el.dataset.boot])el.textContent=words[el.dataset.boot][k]}
+const busy=boot.querySelector('[data-boot="status"]'),home=!location.hash||['#home','#main'].includes(location.hash);busy.textContent=(home?['Учитавање каталога…','Učitavanje kataloga…','Loading the catalogue…']:['Отварање изабраног записа…','Otvaranje izabranog zapisa…','Opening the selected entry…'])[k];
+const nav=document.querySelector('#nav');nav.innerHTML=[['home','Почетна','Početna','Home'],['dela','Песме','Pesme','Poems'],['pripovetke','Приповетке','Pripovetke','Tales'],['mesta','Места','Mesta','Places'],['leksikoni','Лексикони','Leksikoni','Lexicons'],['pretraga','Претрага','Pretraga','Search']].map(a=>'<a href="#'+a[0]+'">'+a[k+1]+'</a>').join('');
+document.documentElement.lang=l;document.documentElement.classList.remove('sl-wait');
+}
+window.GensBoot={update};
+document.querySelectorAll('[data-lang]').forEach(b=>{b.onclick=()=>{try{localStorage.setItem('gens-lang',b.dataset.lang)}catch{}update(b.dataset.lang)}});
+const retry=document.querySelector('[data-boot-retry]');retry.onclick=()=>location.reload();setTimeout(()=>{if(retry.isConnected)retry.hidden=false},25000);
+addEventListener('hashchange',()=>update());update();
+})();
+</script>
 <footer id="footer"></footer>
 <noscript>За приказ збирке укључите JavaScript. Enable JavaScript to read the collection.</noscript>
 <div id="sl-loader" role="status"><div class="sl-kilim" aria-hidden="true"><span class="sl-kilim-rim top"></span><span class="sl-kilim-rim bottom"></span><span class="sl-kilim-rim left"></span><span class="sl-kilim-rim right"></span></div><span class="sl-status">Учитавање… / Loading…</span><button hidden type="button">Понови учитавање / Retry</button></div>
@@ -73,7 +100,7 @@ let serial=0,timer,waiting=true,changed=false,frame=0;
 retry.onclick=()=>location.reload();
 function begin(){
  waiting=true;changed=false;serial++;clearTimeout(timer);
- html.classList.add('sl-wait');document.body.setAttribute('aria-busy','true');retry.hidden=true;
+ if(root.querySelector('.gens-boot-preview')){html.classList.remove('sl-wait');document.body.removeAttribute('aria-busy');retry.hidden=true;return;}html.classList.add('sl-wait');document.body.setAttribute('aria-busy','true');retry.hidden=true;
  timer=setTimeout(()=>{retry.hidden=false},25000);
 }
 const busyText=/^(?:учитава(?:ње|м)|učitava(?:nje|m)|loading)(?:\s|…|\.|$)/i;
