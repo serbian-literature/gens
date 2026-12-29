@@ -1,0 +1,135 @@
+[
+  {
+    "id": "er-1925-123",
+    "volume": 1,
+    "number": 123,
+    "sequence": 123,
+    "category": "epic",
+    "section": "Ерлангенски рукопис",
+    "title_sr": "Или грми ил се земља тресе",
+    "title_kind": "incipit",
+    "lines": 119,
+    "edition": "Ерлангенски рукопис старих српскохрватских народних песама, издао Герхард Геземан, Сремски Карловци, Српска краљевска академија, 1925.",
+    "edition_en": "The Erlangen Manuscript of Old Serbo-Croatian Folk Songs, ed. Gerhard Gesemann, Sremski Karlovci, 1925.",
+    "edition_year": 1925,
+    "printed_page_start": 176,
+    "printed_page_end": 179,
+    "source_url": "https://monumentaserbica.branatomic.com/erl/erlmain.php?rbr=123&str=999_001_0176",
+    "source_revision_url": "https://monumentaserbica.branatomic.com/erl/erlmain.php?rbr=123&str=999_001_0176",
+    "volume_url": "https://monumentaserbica.branatomic.com/erl/spisak.php",
+    "source_exists": true,
+    "source_status": "Препис историјског издања из 1925. Надредна слова и стари графеми развијени; редови и дијалекатске особине очувани, није дипломатски препис.",
+    "source_status_en": "Transcribed from the historical 1925 edition; superscript letters expanded and obsolete graphemes normalized, lineation and dialectal forms retained; not a diplomatic transcription.",
+    "historical_fragment": false,
+    "collection_id": "erlangenski",
+    "collector_sr": "Непознати записивач (Ерлангенски рукопис)",
+    "collector_en": "Unknown collector (Erlangen Manuscript)",
+    "source_bibliography": "Герхард Геземан (прир.), Ерлангенски рукопис старих српскохрватских народних песама, Зборник за историју, језик и књижевност српског народа I, књ. XII, Сремски Карловци, 1925, бр. 123, стр. 176–179.",
+    "txt_path": "sr/er-1925-123.txt",
+    "verse_sha256": "19e07780b6b3c0c4aeedaf8bd96cffd70fe73559402fab34a96ee578ab680e10",
+    "translation_status": "source_only",
+    "notes": [],
+    "source_mark": "123.",
+    "scan_page_urls": [
+      "https://monumentaserbica.branatomic.com/erl/erlmain.php?rbr=123&str=999_001_0176",
+      "https://monumentaserbica.branatomic.com/erl/erlmain.php?rbr=123&str=999_001_0177",
+      "https://monumentaserbica.branatomic.com/erl/erlmain.php?rbr=123&str=999_001_0178",
+      "https://monumentaserbica.branatomic.com/erl/erlmain.php?rbr=123&str=999_001_0179"
+    ],
+    "source_metadata": {
+      "Приређивач издања": "Герхард Геземан (1888–1948)",
+      "Ознака извора": "Бр. 123",
+      "Рукопис": "Ms 2107, Универзитетска библиотека Ерланген-Нирнберг",
+      "Стране издања": "176–179",
+      "Стране у издању": "176–179"
+    },
+    "source_license": "1925 published edition, editor died 1948; historical text public domain. Independently transcribed from displayed 1925 facsimile only; modern scholarly edition and its editorial apparatus not reproduced.",
+    "source_provenance_sr": "Независан препис факсимила из 1925. Детелић (2007), стр. 273, наводи број песме под Млецима, без броја стиха; у овом сведоку Млеци се помињу у стиховима 93 и 101. Легендарна прича о размени заробљеника.",
+    "source_provenance_en": "Independent transcription of the 1925 facsimile. Detelić (2007), p. 273, lists the song under Venice without verse number; the toponym occurs in lines 93 and 101 in this witness. Legendary narrative of exchanging captives.",
+    "source_number_verified": true,
+    "detelic_citations": [
+      {
+        "printed_page": 273,
+        "pdf_page": 274,
+        "verse": null,
+        "source_lines": [
+          93,
+          101
+        ],
+        "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=274"
+      }
+    ],
+    "text": "Или грми ил се земља тресе\nил се море бије об брекове\nил се бије море Омраморије\nнити грми нит се земља тресе\nнити бије море Омраморије\nвећ пуцају на сатру лупарде\nчини Пане големо веселије\nер е добра сужња уфатио\nдобра сужња Перлу Радосава\nодведоше Перлу на ковача\nда му меће нејбе до колена\nа лисице на беле руке\nстуден синџир на грло бело\nошће не дошао Перла ковачу\nглас га срете а два сусретоше\nна милости господине Пане\nти не води Перлу на ковача\nне куј му нејбе до колена\nни лисице на беле руке\nстуден синџир на грло бело\nуфатио Перлић Радоица\nуфатио твоју господицу\nгосподицу твоју Пановицу\nи твојега сина нејакога\nонда се Пане повратио\nповратио у беле дворе\nсобом води Перлу Радосава\nводи њега у беле дворе\nдао му хлеба што и Пан једе\nдао му вина што и Пан пије\nпак говори господине Пане\nБогом братцо Перла Радосаве\nти пиши лист белу књигу\nте ју шали сину Радоици\nда ми љуби не чини срамоте\nнек ми пошље моју верну љубу\nја ћу те опростити сужанства\nонда пише Перла Радосава\nонда пише лист белу књигу\nте ју шаље сину Радоици\nо мој синко дете Радоје\nпошаљи ми господу Панову\nи његова сина нејакога\nте ћеш бабу својег опростити\nдоиде књига сину Радојци\nгледа књигу син Радојце\nгледа књигу а смије се врло\nсмије се а другу књигу пише\nпак ју шаље свому бабајку\nо мој бабо Перла Радосаве\nтавнуј бабо како и тавнујеш\nу тавници господине Пана\nодавно се Богу вишњему молим\nда Бог да мени уфатити\nуфатити рода господскога\nере сам јунак не ожењен\nте ћу се ш њоме оженити\nгледа књигу Перла Радосаве\nгледа књигу а дозива Пана\nна милости господине Пане\nходи видиш што књига говоре\nшто е писао мој сине Радоје\nкад е Пане књигу прогледао\nа њему е врло мучно било\nте говори Перли Радосаву\nБогом братцо Перло Радосаве\nпиши те лист другу књигу белу\nте ју шали сину Радојци\nда ми љуби не чини срамоте\nнек ми пошље моју верну љубу\nи мојега сина нејакога\nдаћу њему три товара блага\nи ја хоћу тебе опростити\nиз тавнице из куће проклете\nгледа књигу сине Радоица\nгледа књигу другу таку пише\nте ју шаље господину Пану\nи својем баби Перли Радосаву\nја држим Панову госпоју\nја држим како своју мајку\nа његова сина нејакога\nњегова сина како братца свога\nнек ми пошље три товара блага\nи нек ми пошље триест сужана\nкоји су у његовој тавници\nи мојега сужња Мороштина\nи прид њима тебе Перлу бабу\nонда вели господине Пане\nмогу дати три товара блага\nи могу дати триест сужањах\nал не могу сужња Мороштина\nер е сужањ далеко у граду\nпреко мора у Млецији белој\nу младога дужда млетачкога\nонда вели Перлић Радоица\nза људу господине Пане\nнити марим благо ни бабу\nкад ми није сужањ Мороштин\nи Пану се не море на ино\nон пак шаље лист белу књигу\nпреко мора у Млетке беле\nна имену дужу млетачкому\nпошаљи ми сужња Мороштина\nза моју Паницу госпоју\nи за мога сина нејакога\nербо е у тешкој тавници\nи мој син и моја госпоја\nу никога Перлић Радојце\nна тому се дуже смиловао\nпослао му сужња Мороштина\nи он шаље сужња Мороштина\nи шаље Перлу Радосава\nи шаље му три товара блага\nи шаље му триест сужана\nдо двора Перлић Радојце\nа послао Перлић Радоица\nпослао му Паницу госпоју\nи његова сина нејакога\nдо Панова двора белога\n",
+    "source_credit": "Герхард Геземан (прир.), Ерлангенски рукопис старих српскохрватских народних песама, Зборник за историју, језик и књижевност српског народа I, књ. XII, Сремски Карловци, 1925, бр. 123, стр. 176–179.",
+    "source_catalogue_position_basis": "Број потврђен у оригиналној штампи из 1925.",
+    "source_rights_basis": "Историјско издање из 1925. у јавном домену; без поновног објављивања факсимила.",
+    "source_credit_en": "The Erlangen Manuscript of Old Serbo-Croatian Folk Songs, ed. Gerhard Gesemann, Sremski Karlovci, 1925. No. 123, pp. 176–179. Transcribed from the original print."
+  },
+  {
+    "id": "er-1925-114",
+    "volume": 1,
+    "number": 114,
+    "sequence": 114,
+    "category": "epic",
+    "section": "Ерлангенски рукопис",
+    "title_sr": "Фали се Турчин Асанага",
+    "title_kind": "incipit",
+    "lines": 70,
+    "edition": "Ерлангенски рукопис старих српскохрватских народних песама, издао Герхард Геземан, Сремски Карловци, Српска краљевска академија, 1925.",
+    "edition_en": "The Erlangen Manuscript of Old Serbo-Croatian Folk Songs, ed. Gerhard Gesemann, Sremski Karlovci, 1925.",
+    "edition_year": 1925,
+    "printed_page_start": 161,
+    "printed_page_end": 163,
+    "source_url": "https://monumentaserbica.branatomic.com/erl/erlmain.php?rbr=114&str=999_001_0161",
+    "source_revision_url": "https://monumentaserbica.branatomic.com/erl/erlmain.php?rbr=114&str=999_001_0161",
+    "volume_url": "https://monumentaserbica.branatomic.com/erl/spisak.php",
+    "source_exists": true,
+    "source_status": "Препис историјског издања из 1925. Надредна слова и стари графеми развијени; редови и дијалекатске особине очувани, није дипломатски препис.",
+    "source_status_en": "Transcribed from the historical 1925 edition; superscript letters expanded and obsolete graphemes normalized, lineation and dialectal forms retained; not a diplomatic transcription.",
+    "historical_fragment": false,
+    "collection_id": "erlangenski",
+    "collector_sr": "Непознати записивач (Ерлангенски рукопис)",
+    "collector_en": "Unknown collector (Erlangen Manuscript)",
+    "source_bibliography": "Герхард Геземан (прир.), Ерлангенски рукопис старих српскохрватских народних песама, Зборник за историју, језик и књижевност српског народа I, књ. XII, Сремски Карловци, 1925, бр. 114, стр. 161–163.",
+    "txt_path": "sr/er-1925-114.txt",
+    "verse_sha256": "e03ae86c0f2e7098b4ffe493f70186537d2fa39df71becb1d4fdee6ade89209d",
+    "translation_status": "source_only",
+    "notes": [],
+    "source_mark": "114.",
+    "scan_page_urls": [
+      "https://monumentaserbica.branatomic.com/erl/erlmain.php?rbr=114&str=999_001_0161",
+      "https://monumentaserbica.branatomic.com/erl/erlmain.php?rbr=114&str=999_001_0162",
+      "https://monumentaserbica.branatomic.com/erl/erlmain.php?rbr=114&str=999_001_0163"
+    ],
+    "source_metadata": {
+      "Приређивач издања": "Герхард Геземан (1888–1948)",
+      "Ознака извора": "Бр. 114",
+      "Рукопис": "Ms 2107, Универзитетска библиотека Ерланген-Нирнберг",
+      "Стране издања": "161–163",
+      "Стране у издању": "161–163"
+    },
+    "source_license": "1925 published edition, editor died 1948; historical text public domain. Independently transcribed from displayed 1925 facsimile only; modern scholarly edition and its editorial apparatus not reproduced.",
+    "source_provenance_sr": "Независан препис факсимила из 1925. Детелић (2007), стр. 473, наводи број песме под Задром, без броја стиха; у овом сведоку град се зове Сатар. Легендарно појединачно витешко надметање.",
+    "source_provenance_en": "Independent transcription of the 1925 facsimile. Detelić (2007), p. 473, lists the song under Zadar without verse number; this witness calls the city Satar. Traditional tale of a single chivalric duel.",
+    "source_number_verified": true,
+    "detelic_citations": [
+      {
+        "printed_page": 473,
+        "pdf_page": 474,
+        "verse": null,
+        "source_lines": [
+          7,
+          8,
+          9,
+          15
+        ],
+        "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=474"
+      }
+    ],
+    "text": "Фали се Турчин Асанага\nсада над мене нема јунака\nнити е више осекао главах\nошће говори Турчин Асанага\nшто е год до мора градовах\nсвакому сам затворио врата\nван што нисам Сатру белому\nа у Сатру добар јунак има\nу Сатру е Турла латинине\nкад то чуо Турла латинине\nонда пише лист белу књигу\nте ју шаље Турчин Асанаги\nпре Турчине аго Асанаго\nја сам чуо да си добар јунак\nдођи мени под Сатар на мејдан\nкњигу гледа Турчин Асанаго\nкњигу гледа ал се врло смије\nпак дозива слугу Усеина\nходи к мени слуго Усеине\nседлај слуго два коња добра\nједног мени а другога себи\nербо нам ваља путовати\nпутовати под Сатар на мејдан\nи оседла два коња најбоља\nпак идоше преко Босне земље\nгди год срете сиромахе људе\nкоњем таре пустоаном бије\nкуне га и мало и големо\nБог т' убио аго Асанаго\nлако ти е трти сиромахе\nне би ли те мера намерила\nна јунака Турлу латинина\nкада дође под Сатар на мејдан\nкако дође те шатор разапе\nпак под њиме пије добро вино\nпаке веле господа сатарска\nдавори Турле да те Бог убије\nено ти Турчин под Сатар у пољу\nсада ћеш љуто изгубити главу\nскочи Турла те оседла коња\nсабљу паше и копље узима\nБога моли а коња уседе\nпак иде у поље на мејдан\nкада дође белу шатору\nлепо му е салам називао\nсалам алејх Турчин Асанага\nустани те да се поздравимо\nвели њему Турчин Асанага\nстани почекај сатарско кобиле\nда т' научим с ким ћеш бој бити\nпаке скочи кањ да се помами\nуседе коња узима копље\nа у зубе притку сабљу своју\nигра коња а копље положи\nда удари Турлу латинина\nдочека га Турла латинине\nдобром сабљом те пресече копље\nдо јабуке и до десне руке\nпак удари копљем Асанагу\nударио га у грло бело\nпаде Турчин на земљицу црну\nсиђе с коња Турле латинине\nте Турчину осече главу\nузе коња и светло оружије\nи шатора од зелене свиле\nи одведе слугу Усеина\nбаш у Сатар у бели град\nњему веле господа сатарска\nхвала теби Турла латинине\nере си нам осветлио образ\n",
+    "source_credit": "Герхард Геземан (прир.), Ерлангенски рукопис старих српскохрватских народних песама, Зборник за историју, језик и књижевност српског народа I, књ. XII, Сремски Карловци, 1925, бр. 114, стр. 161–163.",
+    "source_catalogue_position_basis": "Број потврђен у оригиналној штампи из 1925.",
+    "source_rights_basis": "Историјско издање из 1925. у јавном домену; без поновног објављивања факсимила.",
+    "source_credit_en": "The Erlangen Manuscript of Old Serbo-Croatian Folk Songs, ed. Gerhard Gesemann, Sremski Karlovci, 1925. No. 114, pp. 161–163. Transcribed from the original print."
+  }
+]

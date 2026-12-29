@@ -533,3 +533,12 @@ body.lyric{--accent:#984239;--accent2:#743831;--soft:#f5eae5}
 .detelic-evidence-link:hover,.detelic-evidence-link:focus-visible{outline:1px solid currentColor}
 .detelic-note-entry .detelic-print-link{margin-inline-start:.8rem}
 .detelic-evidence-item{min-width:0}.detelic-note-entry .detelic-evidence-source{margin:.25rem .65rem 0;font-size:.75rem}
+
+/* Linked-only scholarship is deliberately distinct from readable texts. */
+.detelic-external .card{border-inline-start:3px solid #ad514a}
+.detelic-external .gens-philology-tags span:first-child{background:#faece7;color:#80342e;border-color:#bd7971}
+.detelic-external-panel{margin-block:1.1rem;min-width:0;overflow-wrap:anywhere}
+.detelic-external-panel .source-action{display:inline-block;font-weight:600;text-decoration:underline;text-underline-offset:3px;margin-bottom:.7rem}
+.detelic-citation-pages{line-height:1.75;overflow-wrap:anywhere}
+.detelic-citation-pages a{white-space:nowrap}
+.glossary-source-license{display:block;margin-top:.25rem;font-size:.75rem;color:var(--muted,#655a50)}
