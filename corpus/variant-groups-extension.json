@@ -32,5 +32,16 @@
     "witness_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%BD%D0%BA%D0%B5%2C_%D0%B1%D0%B5%D0%BB%D0%B0_%D0%92%D1%80%D0%B0%D1%9A%D0%B0%D0%BD%D0%BA%D0%B5_(%D0%B7%D0%B1%D0%B8%D1%80%D0%BA%D0%B0)",
     "evidence_sr": "Записи истог наслова, разврстани према ознакама у каталогу Викизворника. Казивачи и странице се разликују; текстови нису упоређени на Gens-у.",
     "evidence_en": "Records with the same song title grouped by Wikisource catalogue designations. Informants or printed pages differ; the texts have not been collated on Gens."
+  },
+  {
+    "canonical_id": "sima-1837-091",
+    "variant_ids": [
+      "sima-1837-091",
+      "sima-1837-094"
+    ],
+    "relation": "collector-explicit",
+    "witness_url": "https://archive.org/details/pievanniiacernog00milu/page/n163/mode/1up",
+    "evidence_sr": "Издање 1837, бр. 91 „Марко и Филип“ и бр. 94 „Опет Марко и Филип“, различити казивачи; обе песме започињу Филиповим хвалисањем и Митровим упозорењем Марку; завршеци се разликују.",
+    "evidence_en": "1837 nos.91 and 94, the second explicitly headed “Again Marko and Filip”, different tellers; both open with Filip boasting and Mitar warning Marko, but their endings differ."
   }
 ]

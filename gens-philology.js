@@ -160,7 +160,7 @@ function gpRecord(p,alias=null){
  if(singers.length)info[gpLocales('Документовани казивачи и певачи','Documented narrators and performers')]=singers;
  if(details.origin&&!alias)info[gpLocales('Податак о пореклу из каталога','Provenance as stated in catalogue')]=details.origin;
  if(p.source_bibliography||details.source_bibliography)info[gpLocales('Библиографски опис из метаподатака','Bibliographic statement in metadata')]=p.source_bibliography||details.source_bibliography;
- if(p.source_status&&p.source_status!=='linked_original')info[gpLocales('Постојећа белешка о поступку (није нова стручна потврда)','Existing process note (not new scholarly approval)')]=p.source_status;
+ if(p.source_status&&p.source_status!=='linked_original')info[gpLocales('Постојећа белешка о поступку (није нова стручна потврда)','Existing process note (not new scholarly approval)')]=en()?p.source_status_en||p.source_status:sr(p.source_status);
  if(p.source_provenance_sr||p.source_provenance_en)info[gpLocales('Порекло преписа','Transcription provenance')]=t(p.source_provenance_sr||p.source_provenance_en,p.source_provenance_en||p.source_provenance_sr);
  if(p.source_credit)info[gpLocales('Атрибуција извора','Source attribution')]=en()?p.source_credit_en||p.source_credit:p.source_credit;
  if(p.source_rights_basis)info[gpLocales('Основа права','Rights basis')]=p.source_rights_basis;

@@ -531,3 +531,4 @@ body.lyric{--accent:#984239;--accent2:#743831;--soft:#f5eae5}
 .detelic-evidence-link q{display:block;font-weight:500;font-size:.96rem;line-height:1.45}
 .detelic-evidence-link small{display:block;margin-top:.25rem;font-size:.76rem;font-weight:400}
 .detelic-evidence-link:hover,.detelic-evidence-link:focus-visible{outline:1px solid currentColor}
+.detelic-note-entry .detelic-print-link{margin-inline-start:.8rem}

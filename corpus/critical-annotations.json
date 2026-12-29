@@ -286,6 +286,454 @@
       ],
       "note_sr": "Шуберт у Марковој освети види његов морални пораз, иако је представљен као моћан јунак.",
       "note_en": "Schubert interprets Marko’s vengeance as his moral defeat, even though he is portrayed as a powerful hero."
+    },
+    {
+      "id": "detelic-2007-kotor-vuk-4-002-6",
+      "poem_id": "vuk-4-002",
+      "source_sha256": "eca821ceb2594abb4baab82fbbc6cf0ec137382f78b7211e81a80eea83d99ae7",
+      "source_edition": "Српске народне пјесме, књ. 4, 1862.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 214,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=215",
+      "start": 6,
+      "end": 6,
+      "verses": [
+        {
+          "line": 6,
+          "verse_text": "На погледу од Котора града,"
+        }
+      ],
+      "note_sr": "Историјски град у Боки которској. Вукова песма о Вуку Мићуновићу одређује место радње у односу на град Котор; тај је стих забележен и код Детелић.",
+      "note_en": "Historical city in the Bay of Kotor. Vuk’s song about Vuk Mićunović situates the action in relation to Kotor; Detelić also records that line.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-jerusalem-vuk-2-046-2",
+      "poem_id": "vuk-2-046",
+      "source_sha256": "52df15fe9e03e036c8020bf6df9446479520041ce362fbe09e16198741b7d836",
+      "source_edition": "Српске народне пјесме, књ. II, Беч, 1845.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 181,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=182",
+      "start": 2,
+      "end": 2,
+      "verses": [
+        {
+          "line": 2,
+          "verse_text": "од светиње - од Јерусалима,"
+        }
+      ],
+      "note_sr": "Историјски Јерусалим као свето место у епици. У Пропасти царства Српскога означава порекло небеске поруке; Детелић наводи тај почетак песме.",
+      "note_en": "Historical Jerusalem as a holy place in epic poetry. In The Fall of the Serbian Empire it is the origin of a heavenly message; Detelić references the opening.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-prizren-vuk-2-012-84",
+      "poem_id": "vuk-2-012",
+      "source_sha256": "be4a64dd0a7470c471dc5fb7c4da8d51f5bed3c4c40bbc060f2accbbd0552e00",
+      "source_edition": "Српске народне пјесме, књ. II, Беч, 1845.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 348,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=349",
+      "start": 84,
+      "end": 84,
+      "verses": [
+        {
+          "line": 84,
+          "verse_text": "„Па ти иди ка Призрену граду"
+        }
+      ],
+      "note_sr": "Историјски Призрен. У Змији младожењи именован је као одредиште; Детелић бележи тај стих.",
+      "note_en": "Historical Prizren, a destination in The Serpent Bridegroom; Detelić cites that line.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-skadar-vuk-7-010-2",
+      "poem_id": "vuk-7-010",
+      "source_sha256": "033ed2685053628269aa5800fe02b01a288fc470ae3a22a246eb1e9ed928bfdd",
+      "source_edition": "Српске народне пјесме 1 - 9, скупио их Вук Стеф. Караџић, државно издање.\nПјесме јуначке средњијех времена, књига седма, Београд, 1900.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 385,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=386",
+      "start": 2,
+      "end": 2,
+      "verses": [
+        {
+          "line": 2,
+          "verse_text": "А од Скадра града бијелога,"
+        }
+      ],
+      "note_sr": "Историјски Скадар (Шкодра). У Женидби Петра Ришњанина јавља се као „бели град“, у стиху који наводи Детелић.",
+      "note_en": "Historical Shkodër. In The Marriage of Petar of Risan it is called the white city, in a line cited by Detelić.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-smederevo-vuk-2-079-27",
+      "poem_id": "vuk-2-079",
+      "source_sha256": "b1d11cfa530b4195e75f4249311abf4058821a57c34ade91299f10697f11ebac",
+      "source_edition": "Српске народне пјесме, књ. II, Беч, 1845.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 395,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=396",
+      "start": 27,
+      "end": 27,
+      "verses": [
+        {
+          "line": 27,
+          "verse_text": "Па он оде Смедереву граду,"
+        }
+      ],
+      "note_sr": "У овој песми Смедерево је одредиште. Детелић наводи овај стих у одредници о историјском Смедереву.",
+      "note_en": "In this song Smederevo is a destination. Detelić cites this line in her entry on historical Smederevo.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-senj-vuk-6-010-3",
+      "poem_id": "vuk-6-010",
+      "source_sha256": "73c627c58a6c99d8a74a54df9b7432257d5069ed6a5173438b0589d290abf57c",
+      "source_edition": "Српске народне пјесме, скупио их Вук Стеф. Караџић, књига шеста, у којој су пјесме јуначке најстарије и средњијех времена, државно издање, Биоград, Штампарија Краљевине Србије, 1899.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 376,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=377",
+      "start": 3,
+      "end": 3,
+      "verses": [
+        {
+          "line": 3,
+          "verse_text": "Баш од Сења града бијелога."
+        }
+      ],
+      "note_sr": "Историјски Сењ на Јадрану. У Смрти лудог Андријаша именован је у формули белог града коју бележи Детелић.",
+      "note_en": "Historical Senj on the Adriatic. In The Death of Mad Andrijaš it appears with the white-city formula recorded by Detelić.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-sarajevo-vuk-3-073-134",
+      "poem_id": "vuk-3-073",
+      "source_sha256": "1c1192333a3e1ed88628d499350221a7999827b845a55f528dcc3c0b320d3e53",
+      "source_edition": "Српске народне пјесме, књ. 3, 1846.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 373,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=374",
+      "start": 134,
+      "end": 134,
+      "verses": [
+        {
+          "line": 134,
+          "verse_text": "„Из лијепог шехер-Сарајева,"
+        }
+      ],
+      "note_sr": "Историјско Сарајево. У Женидби Јова Сарајлије описано је као леп шехер; исти стих наводи Детелић.",
+      "note_en": "Historical Sarajevo. In The Marriage of Jovo of Sarajevo it is described as a beautiful city, in a line cited by Detelić.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-mostar-vuk-3-071-67",
+      "poem_id": "vuk-3-071",
+      "source_sha256": "dab44ac0c807d671281ec438a21d45d77c541e7ddc9a160cac7837141e4f14a4",
+      "source_edition": "Српске народне пјесме, књ. 3, 1846.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 279,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=280",
+      "start": 67,
+      "end": 67,
+      "verses": [
+        {
+          "line": 67,
+          "verse_text": "„Од Мостара града бијелога"
+        }
+      ],
+      "note_sr": "Историјски Мостар. У Синовици попа Милутина именован је као бели град, у песми коју наводи Детелић.",
+      "note_en": "Historical Mostar. It is called the white city in The Niece of Priest Milutin, a poem cited by Detelić.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-travnik-vuk-6-047-33",
+      "poem_id": "vuk-6-047",
+      "source_sha256": "a64be4fe34a00fc5bf92c76f2de23c1a22d64f54c8fcb92bad27c188954bf9fa",
+      "source_edition": "Српске народне пјесме, скупио их Вук Стеф. Караџић, књига шеста, у којој су пјесме јуначке најстарије и средњијех времена, државно издање, Биоград, Штампарија Краљевине Србије, 1899.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 428,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=429",
+      "start": 33,
+      "end": 33,
+      "verses": [
+        {
+          "line": 33,
+          "verse_text": "Одасла је ка града Травника:"
+        }
+      ],
+      "note_sr": "Историјски Травник. У Женидби Јакше капетана јавља се као одредиште, у стиху који бележи Детелић.",
+      "note_en": "Historical Travnik. It is a destination in The Marriage of Captain Jakša, in a line recorded by Detelić.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-dečani-vuk-2-024-20",
+      "poem_id": "vuk-2-024",
+      "source_sha256": "12db83cc98a2a6cccdd22f9d5871caa0233b1e11f887f3c79e77327ee641f9d5",
+      "source_edition": "Српске народне пјесме, књ. II, Беч, 1845.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 101,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=102",
+      "start": 20,
+      "end": 20,
+      "verses": [
+        {
+          "line": 20,
+          "verse_text": "„Док начини високе Дечане"
+        }
+      ],
+      "note_sr": "Одредница Детелић односи се на манастир Дечане. У песми Опет свети Саво помињу се Високи Дечани; текст не треба мешати са савременим насељем истог имена.",
+      "note_en": "Detelić’s entry concerns the Dečani monastery. Saint Sava Again mentions Visoki Dečani; this should not be conflated with the modern settlement.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-solun-vuk-3-010-125",
+      "poem_id": "vuk-3-010",
+      "source_sha256": "0d215cf0c686ef313ab89bae5d3799df24895dc2e72ac93f1003f26c43923162",
+      "source_edition": "Српске народне пјесме, књ. 3, 1846.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 400,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=401",
+      "start": 125,
+      "end": 125,
+      "verses": [
+        {
+          "line": 125,
+          "verse_text": "на Солуну, граду бијеломе,"
+        }
+      ],
+      "note_sr": "Историјски Солун (Тесалоники). У песми Маргита дјевојка и Рајко војвода јавља се у формули белог града коју бележи Детелић.",
+      "note_en": "Historical Thessaloniki. In Margita and Voivode Rajko it is called the white city, in a line recorded by Detelić.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-niksic-vuk-3-076-124",
+      "poem_id": "vuk-3-076",
+      "source_sha256": "51822001b69f60f4d1595e0125bee9bf4bdba21a18e1f17b0498fd98bc74487e",
+      "source_edition": "Српске народне пјесме, књ. 3, 1846.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 288,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=289",
+      "start": 124,
+      "end": 124,
+      "verses": [
+        {
+          "line": 124,
+          "verse_text": "Под Никшићем дивно коло игра,"
+        }
+      ],
+      "note_sr": "Историјски Никшић. У Ћирјаку и Грчићу Манојлу крај града игра се коло; Детелић бележи тај стих.",
+      "note_en": "Historical Nikšić. In Ćirjak and Grčić Manojlo a circle dance takes place near the city; Detelić records the line.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-uzice-vuk-2-098-18",
+      "poem_id": "vuk-2-098",
+      "source_sha256": "b8f7834d03b29afe7fe8c16a24ed987858360949c75e90e20e3eeae679a91f85",
+      "source_edition": "Српске народне пјесме, књ. II, Беч, 1845.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 446,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=447",
+      "start": 18,
+      "end": 18,
+      "verses": [
+        {
+          "line": 18,
+          "verse_text": "И Србију до Ужица града;"
+        }
+      ],
+      "note_sr": "Историјско Ужице. У Дијоби Јакшића служи као међа територије, у стиху који наводи Детелић.",
+      "note_en": "Historical Užice. In The Division of the Jakšić Brothers it serves as a territorial boundary, in a line cited by Detelić.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-pec-vuk-2-035-33",
+      "poem_id": "vuk-2-035",
+      "source_sha256": "3271456e3828a3cbcb7ee3703a18a107437377473add976cbb4539634521da5b",
+      "source_edition": "Српске народне пјесме, књ. II, Беч, 1845.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 320,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=321",
+      "start": 33,
+      "end": 33,
+      "verses": [
+        {
+          "line": 33,
+          "verse_text": "Паћаршију више Пећи равне;"
+        }
+      ],
+      "note_sr": "Историјска Пећ. У Зидању Раванице служи као просторни оријентир за патријаршију; Детелић бележи наведени стих.",
+      "note_en": "Historical Peć/Peja. In The Building of Ravanica it locates the patriarchate; Detelić records that line.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-sima-1837-091-17",
+      "poem_id": "sima-1837-091",
+      "source_sha256": "b2ff84b6aaa2506e21c20c498d9530fa77927a48b12660490bf1b2f9e743ccd8",
+      "source_edition": "Пјеванија црногорска и херцеговачка, сабрана Чубром Чојковићем Црногорцем, па њим издана истим. У Лампцигу, печатано код Берн. Таухница јуниора, 1837. Бр. 91, стр. 152–153.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 443,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=444",
+      "start": 17,
+      "end": 17,
+      "verses": [
+        {
+          "line": 17,
+          "verse_text": "Њему вели Митар од Удвара:"
+        }
+      ],
+      "note_sr": "Детелић наводи овај стих као сведочанство облика Удвар у песми бр. 91 из збирке Симе Милутиновића. Овде је стих проверен према издању из 1837. године.",
+      "note_en": "Detelić cites this line as evidence for the place-name Udvar in song no. 91 in Sima Milutinović’s collection. The line has been checked against the 1837 print.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-mh-1-007-15",
+      "poem_id": "mh-1-007",
+      "source_sha256": "bce47f8e1ae4ad1cbe98c0829dde3975caac789a7e3e9324d516e02a09493cef",
+      "source_edition": "Hrvatske narodne pjesme, skupila i izdala Matica hrvatska, Odio prvi: Junačke pjesme, knjiga prva, uredili Ivan Broz i Stjepan Bosanac, Zagreb, 1896. Br. 7, str. 17–19.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 157,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=158",
+      "start": 15,
+      "end": 38,
+      "verses": [
+        {
+          "line": 15,
+          "verse_text": "Из проклете из земље Индије,"
+        },
+        {
+          "line": 26,
+          "verse_text": "У проклетом земљици Индији,"
+        },
+        {
+          "line": 38,
+          "verse_text": "Да се не би просјеле Индије;"
+        }
+      ],
+      "note_sr": "Детелић ове стихове наводи међу примерима епске Индије. У песми се земља јавља у митолошком простору. Не може се поуздано изједначити са савременом Индијом или Инђијом.",
+      "note_en": "Detelić cites these lines as examples of epic India. The land belongs to the song’s mythological geography; it cannot confidently be identified with modern India or Inđija.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-sima-1837-057-11",
+      "poem_id": "sima-1837-057",
+      "source_sha256": "e33272872e7937653a2cb97f3dcfa5478e77a64e7376ca8f7ceb94e459fd6d0e",
+      "source_edition": "Пјеванија црногорска и херцеговачка, сабрана Чубром Чојковићем Црногорцем, па њим издана истим. У Лампцигу, печатано код Берн. Таухница јуниора, 1837. Бр. 57, стр. 93.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "title": "Епски градови: лексикон",
+      "year": 2007,
+      "printed_page": 172,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=173",
+      "start": 11,
+      "end": 11,
+      "verses": [
+        {
+          "line": 11,
+          "verse_text": "Да Стамболци у Јајц дођоше,"
+        }
+      ],
+      "note_sr": "Детелић наводи стих 11 из Симе Милутиновића, бр. 57, као пример помињања Јајца. Изворни стих потврђен је у штампи из 1837.",
+      "note_en": "Detelić cites line 11 of Sima Milutinović’s no. 57 as evidence for Jajce. The original line was checked against the 1837 print.",
+      "author_en": "Mirjana Detelić",
+      "title_en": "Epic Towns: A Lexicon"
+    },
+    {
+      "id": "detelic-2007-sima-1837-094-2",
+      "poem_id": "sima-1837-094",
+      "source_sha256": "9d44c3eee6988dd48a1687f9b00d87685ac67fa09d3ff8bf954d4fec4b1f95ea",
+      "source_edition": "Пјеванија црногорска и херцеговачка, сабрана Чубром Чојковићем Црногорцем, па њим издана истим. У Лампцигу, печатано код Берн. Таухница јуниора, 1837. Бр. 94, стр. 160–163.",
+      "paper_id": "dais-4048",
+      "author": "Мирјана Детелић",
+      "author_en": "Mirjana Detelić",
+      "title": "Епски градови: лексикон",
+      "title_en": "Epic Towns: A Lexicon",
+      "year": 2007,
+      "printed_page": 258,
+      "url": "https://dais.sanu.ac.rs/bitstream/id/12926/bitstream_12926.pdf#page=259",
+      "start": 2,
+      "end": 103,
+      "verses": [
+        {
+          "line": 2,
+          "verse_text": "У Маџару граду великоме,"
+        },
+        {
+          "line": 60,
+          "verse_text": "„Намјерих се у Маџара града,"
+        },
+        {
+          "line": 103,
+          "verse_text": "У Маџару граду бијеломе,"
+        }
+      ],
+      "note_sr": "У песми „Опет Марко и Филип“ Маџар је именован као велики и бели град. Детелић разматра више могућих историјских места тог имена, па се епски град овде не ставља на једну географску тачку.",
+      "note_en": "In “Again Marko and Filip”, Madžar is described as a great and white city. Detelić discusses several historical locations with that name, so the epic city is not assigned to a single geographic point here."
     }
   ]
 }
