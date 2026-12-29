@@ -1,0 +1,735 @@
+{
+  "title": "Етнолошко-антрополошки појмовник српске културе",
+  "institution": "Етнографски институт САНУ",
+  "homepage": "https://pojmovnik.rs/pojmovnik",
+  "source": "DAIS",
+  "coverage": {
+    "records": 103,
+    "openAccess": 60,
+    "metadataOnly": 42,
+    "restricted": 1
+  },
+  "entries": [
+    {
+      "id": "17032",
+      "name": "Ратарске свеће",
+      "author": "Анђелковић, Биљана",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17032"
+    },
+    {
+      "id": "15240",
+      "name": "Тамбура",
+      "author": "Аксић, Нина",
+      "year": 2017,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15240"
+    },
+    {
+      "id": "17033",
+      "name": "Лазарице",
+      "author": "Анђелковић, Биљана",
+      "year": 2023,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17033"
+    },
+    {
+      "id": "15234",
+      "name": "Песма",
+      "author": "Аксић, Нина",
+      "year": 2016,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15234"
+    },
+    {
+      "id": "17154",
+      "name": "Биомедицина",
+      "author": "Вукићевић, Јелена",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17154"
+    },
+    {
+      "id": "15230",
+      "name": "Кукавица",
+      "author": "Аксић, Нина",
+      "year": 2016,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15230"
+    },
+    {
+      "id": "15237",
+      "name": "Звоно",
+      "author": "Аксић, Нина",
+      "year": 2017,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15237"
+    },
+    {
+      "id": "15247",
+      "name": "Гуџе и крмаче",
+      "author": "Аксић, Нина; Васић, Оливера",
+      "year": 2015,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15247"
+    },
+    {
+      "id": "15236",
+      "name": "Оче наш",
+      "author": "Аксић, Нина",
+      "year": 2016,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15236"
+    },
+    {
+      "id": "15233",
+      "name": "Музика",
+      "author": "Аксић, Нина",
+      "year": 2016,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15233"
+    },
+    {
+      "id": "15239",
+      "name": "Гајде",
+      "author": "Аксић, Нина",
+      "year": 2017,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15239"
+    },
+    {
+      "id": "15232",
+      "name": "Њива",
+      "author": "Аксић, Нина",
+      "year": 2016,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15232"
+    },
+    {
+      "id": "15245",
+      "name": "Мица",
+      "author": "Аксић, Нина; Васић, Оливера",
+      "year": 2015,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15245"
+    },
+    {
+      "id": "18512",
+      "name": "Вертеп",
+      "author": "Аксић, Нина",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18512"
+    },
+    {
+      "id": "18511",
+      "name": "Соко",
+      "author": "Аксић, Нина",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18511"
+    },
+    {
+      "id": "15246",
+      "name": "Клиса и пале",
+      "author": "Аксић, Нина; Васић, Оливера",
+      "year": 2015,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15246"
+    },
+    {
+      "id": "18513",
+      "name": "Краљице",
+      "author": "Анђелковић, Биљана",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18513"
+    },
+    {
+      "id": "15242",
+      "name": "Прстена",
+      "author": "Аксић, Нина; Васић, Оливера",
+      "year": 2015,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15242"
+    },
+    {
+      "id": "16824",
+      "name": "Ревена",
+      "author": "Стевановић, Лада",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/16824"
+    },
+    {
+      "id": "15238",
+      "name": "Фрула",
+      "author": "Аксић, Нина",
+      "year": 2017,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15238"
+    },
+    {
+      "id": "15253",
+      "name": "Коло",
+      "author": "Аксић, Нина; Васић, Оливера",
+      "year": 2015,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15253"
+    },
+    {
+      "id": "18998",
+      "name": "Душа",
+      "author": "Аксић, Нина",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18998"
+    },
+    {
+      "id": "15244",
+      "name": "Регрутација",
+      "author": "Аксић, Нина; Васић, Оливера",
+      "year": 2015,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15244"
+    },
+    {
+      "id": "15249",
+      "name": "Шарено оро",
+      "author": "Аксић, Нина; Васић, Оливера",
+      "year": 2015,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15249"
+    },
+    {
+      "id": "15231",
+      "name": "Сова",
+      "author": "Аксић, Нина",
+      "year": 2016,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15231"
+    },
+    {
+      "id": "17237",
+      "name": "Спорт",
+      "author": "Ђорђевић, Иван",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17237"
+    },
+    {
+      "id": "15251",
+      "name": "Свекрвино оро",
+      "author": "Аксић, Нина; Васић, Оливера",
+      "year": 2015,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15251"
+    },
+    {
+      "id": "15250",
+      "name": "Тужба",
+      "author": "Аксић, Нина; Васић, Оливера",
+      "year": 2015,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15250"
+    },
+    {
+      "id": "15243",
+      "name": "Каиша и прстена",
+      "author": "Аксић, Нина; Васић, Оливера",
+      "year": 2015,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15243"
+    },
+    {
+      "id": "15248",
+      "name": "Бацање камена",
+      "author": "Аксић, Нина; Васић, Оливера",
+      "year": 2015,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15248"
+    },
+    {
+      "id": "15241",
+      "name": "Гусле",
+      "author": "Аксић, Нина; Стефановић Бановић, Милеса",
+      "year": 2015,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15241"
+    },
+    {
+      "id": "17239",
+      "name": "Конђа",
+      "author": "Благојевић, Гордана",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17239"
+    },
+    {
+      "id": "17240",
+      "name": "Амајлија",
+      "author": "Благојевић, Гордана",
+      "year": 2023,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17240"
+    },
+    {
+      "id": "15235",
+      "name": "Химна",
+      "author": "Аксић, Нина",
+      "year": 2016,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15235"
+    },
+    {
+      "id": "15252",
+      "name": "Девојачко коло",
+      "author": "Аксић, Нина; Васић, Оливера",
+      "year": 2015,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15252"
+    },
+    {
+      "id": "19306",
+      "name": "Запис (Б)",
+      "author": "Стефановић Бановић, Милеса",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/19306"
+    },
+    {
+      "id": "19307",
+      "name": "Запис (В)",
+      "author": "Стефановић Бановић, Милеса",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/19307"
+    },
+    {
+      "id": "15504",
+      "name": "Михољске задушнице",
+      "author": "Стефановић-Бановић, Милеса",
+      "year": 2023,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15504"
+    },
+    {
+      "id": "15513",
+      "name": "Литургија",
+      "author": "Стефановић-Бановић, Милеса",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15513"
+    },
+    {
+      "id": "18282",
+      "name": "Смиљевац",
+      "author": "Благојевић, Гордана",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18282"
+    },
+    {
+      "id": "15511",
+      "name": "Ускрс",
+      "author": "Стефановић-Бановић, Милеса",
+      "year": 2023,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15511"
+    },
+    {
+      "id": "15514",
+      "name": "Владика",
+      "author": "Стефановић-Бановић, Милеса",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15514"
+    },
+    {
+      "id": "15507",
+      "name": "Црквени календар",
+      "author": "Стефановић-Бановић, Милеса",
+      "year": 2016,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15507"
+    },
+    {
+      "id": "19304",
+      "name": "Крст",
+      "author": "Стефановић Бановић, Милеса",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/19304"
+    },
+    {
+      "id": "18786",
+      "name": "Критичка медицинска антропологија",
+      "author": "Вукићевић, Јелена",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18786"
+    },
+    {
+      "id": "17238",
+      "name": "Џубе",
+      "author": "Благојевић, Гордана",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17238"
+    },
+    {
+      "id": "19451",
+      "name": "Благовести",
+      "author": "Стефановић Бановић, Милеса",
+      "year": 2026,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/19451"
+    },
+    {
+      "id": "19429",
+      "name": "Манастир",
+      "author": "Стефановић Бановић, Милеса",
+      "year": 2026,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/19429"
+    },
+    {
+      "id": "16886",
+      "name": "Жито",
+      "author": "Аксић, Нина",
+      "year": 2023,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/16886"
+    },
+    {
+      "id": "17573",
+      "name": "Злато",
+      "author": "Тодоровић, Ивица",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17573"
+    },
+    {
+      "id": "18253",
+      "name": "Круг",
+      "author": "Ивановић Баришић, Милина; Аксић, Нина",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18253"
+    },
+    {
+      "id": "15398",
+      "name": "Šala",
+      "author": "Trifunović, Vesna",
+      "year": 2013,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15398"
+    },
+    {
+      "id": "17126",
+      "name": "Šutka",
+      "author": "Trbojević, Danilo",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17126"
+    },
+    {
+      "id": "17125",
+      "name": "Mrtvačka igla",
+      "author": "Trbojević, Danilo",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17125"
+    },
+    {
+      "id": "18567",
+      "name": "Фес",
+      "author": "Благојевић, Гордана",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18567"
+    },
+    {
+      "id": "17826",
+      "name": "Неошаманизам",
+      "author": "Путник, Ноел",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17826"
+    },
+    {
+      "id": "18568",
+      "name": "Тарпош",
+      "author": "Благојевић, Гордана",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18568"
+    },
+    {
+      "id": "15383",
+      "name": "Смех",
+      "author": "Стевановић, Лада",
+      "year": 2013,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15383"
+    },
+    {
+      "id": "16902",
+      "name": "Лилање (лила) / Lilanje (lila)",
+      "author": "Trbojević, Danilo",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/16902"
+    },
+    {
+      "id": "18397",
+      "name": "Договорени брак",
+      "author": "Живојиновић, Анђелка",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18397"
+    },
+    {
+      "id": "18395",
+      "name": "Фолк музика",
+      "author": "Бараћ, Лазар",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18395"
+    },
+    {
+      "id": "18396",
+      "name": "Одрастање",
+      "author": "Митровић, Катарина",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18396"
+    },
+    {
+      "id": "18569",
+      "name": "Тепелук",
+      "author": "Благојевић, Гордана",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18569"
+    },
+    {
+      "id": "18447",
+      "name": "Ендогамија",
+      "author": "Ђорђевић Црнобрња, Јадранка",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18447"
+    },
+    {
+      "id": "18820",
+      "name": "Герман",
+      "author": "Анђелковић, Биљана",
+      "year": 2026,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18820"
+    },
+    {
+      "id": "15399",
+      "name": "Urbana legenda",
+      "author": "Trifunović, Vesna",
+      "year": 2013,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15399"
+    },
+    {
+      "id": "18454",
+      "name": "Супкултура",
+      "author": "Мандић, Марина",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18454"
+    },
+    {
+      "id": "15400",
+      "name": "Vic",
+      "author": "Trifunović, Vesna",
+      "year": 2013,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15400"
+    },
+    {
+      "id": "16903",
+      "name": "Вампир",
+      "author": "Trbojević, Danilo",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/16903"
+    },
+    {
+      "id": "18455",
+      "name": "Алтернативне религије",
+      "author": "Путник, Ноел",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18455"
+    },
+    {
+      "id": "15393",
+      "name": "Anegdota",
+      "author": "Trifunović, Vesna",
+      "year": 2013,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15393"
+    },
+    {
+      "id": "19041",
+      "name": "Народна игра",
+      "author": "Рашић, Милош",
+      "year": 2026,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/19041"
+    },
+    {
+      "id": "19040",
+      "name": "Етнички плес",
+      "author": "Рашић, Милош",
+      "year": 2026,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/19040"
+    },
+    {
+      "id": "16885",
+      "name": "Урок",
+      "author": "Аксић, Нина",
+      "year": 2023,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/16885"
+    },
+    {
+      "id": "19305",
+      "name": "Кадионица",
+      "author": "Стефановић Бановић, Милеса",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/19305"
+    },
+    {
+      "id": "19428",
+      "name": "Помен",
+      "author": "Стефановић Бановић, Милеса",
+      "year": 2026,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/19428"
+    },
+    {
+      "id": "18377",
+      "name": "Модерна кремација",
+      "author": "Павићевић, Александра",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18377"
+    },
+    {
+      "id": "18376",
+      "name": "Кремација",
+      "author": "Павићевић, Александра",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18376"
+    },
+    {
+      "id": "16866",
+      "name": "Маскулинитет",
+      "author": "Бановић, Бранко",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/16866"
+    },
+    {
+      "id": "15382",
+      "name": "Магијски смех",
+      "author": "Стевановић, Лада",
+      "year": 2013,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15382"
+    },
+    {
+      "id": "17066",
+      "name": "Апокалипса",
+      "author": "Томашевић, Милан; Мандић, Марина",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17066"
+    },
+    {
+      "id": "16869",
+      "name": "Друштвени медији",
+      "author": "Радивојевић, Соња",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/16869"
+    },
+    {
+      "id": "17067",
+      "name": "Културни рат",
+      "author": "Томашевић, Милан",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17067"
+    },
+    {
+      "id": "16887",
+      "name": "Графити",
+      "author": "Аксић, Нина",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/16887"
+    },
+    {
+      "id": "16883",
+      "name": "Гавран",
+      "author": "Аксић, Нина",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/16883"
+    },
+    {
+      "id": "15528",
+      "name": "Zdravlje",
+      "author": "Trifunović, Vesna",
+      "year": 2016,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15528"
+    },
+    {
+      "id": "19171",
+      "name": "Синдемија",
+      "author": "Trifunovic, Vesna",
+      "year": 2026,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/19171"
+    },
+    {
+      "id": "16865",
+      "name": "Корзо",
+      "author": "Бановић, Бранко",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/16865"
+    },
+    {
+      "id": "18394",
+      "name": "Хабитус",
+      "author": "Бараћ, Лазар",
+      "year": 2025,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/18394"
+    },
+    {
+      "id": "15505",
+      "name": "Јован Цвијић",
+      "author": "Стефановић-Бановић, Милеса",
+      "year": 2016,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15505"
+    },
+    {
+      "id": "15508",
+      "name": "Гаврил Стефановић Венцловић",
+      "author": "Стефановић-Бановић, Милеса",
+      "year": 2016,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15508"
+    },
+    {
+      "id": "15503",
+      "name": "Михољдан",
+      "author": "Стефановић-Бановић, Милеса",
+      "year": 2023,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15503"
+    },
+    {
+      "id": "15515",
+      "name": "Михољско лето",
+      "author": "Стефановић-Бановић, Милеса",
+      "year": 2023,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15515"
+    },
+    {
+      "id": "15509",
+      "name": "Велики понедељак",
+      "author": "Стефановић-Бановић, Милеса",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15509"
+    },
+    {
+      "id": "17825",
+      "name": "Шаманизам",
+      "author": "Путник, Ноел",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17825"
+    },
+    {
+      "id": "17827",
+      "name": "Њу ејџ",
+      "author": "Путник, Ноел",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17827"
+    },
+    {
+      "id": "15512",
+      "name": "Сентандреја",
+      "author": "Стефановић-Бановић, Милеса",
+      "year": 2023,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/15512"
+    },
+    {
+      "id": "16981",
+      "name": "Неолиберализам",
+      "author": "Радивојевић, Соња",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/16981"
+    },
+    {
+      "id": "17007",
+      "name": "Космологија",
+      "author": "Томашевић, Милан",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17007"
+    },
+    {
+      "id": "17535",
+      "name": "Карантин",
+      "author": "Мандић, Марина",
+      "year": 2024,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17535"
+    },
+    {
+      "id": "17534",
+      "name": "Зомби",
+      "author": "Мандић, Марина",
+      "year": 2023,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/17534"
+    },
+    {
+      "id": "19173",
+      "name": "Управљање миграцијама",
+      "author": "Стојић Митровић, Марта",
+      "year": 2026,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/19173"
+    },
+    {
+      "id": "19172",
+      "name": "Мигрант",
+      "author": "Стојић Митровић, Марта; Јовановић, Теодора",
+      "year": 2026,
+      "url": "https://dais.sanu.ac.rs/handle/123456789/19172"
+    }
+  ]
+}
