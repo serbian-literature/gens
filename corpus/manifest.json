@@ -6,10 +6,10 @@
   "scope": "Complete verse body in each source page, not excerpt; historical fragments published by Vuk retained as fragments. Duplicate identical texts grouped by other_catalogue_positions. Ambiguous links excluded or qualified. Original printed notes separated; historical spelling retained.",
   "counts": {
     "lyric": 5157,
-    "epic": 829
+    "epic": 843
   },
-  "total": 5986,
-  "verses": 166961,
+  "total": 6000,
+  "verses": 168010,
   "index_total": 2016,
   "available_source_pages": 1769,
   "missing_source_pages": 247,
@@ -722,11 +722,12 @@
     "sima": 83,
     "vila": 49,
     "zlatanovic": 125,
-    "matica-hrvatska": 7,
-    "erlangenski": 7
+    "matica-hrvatska": 10,
+    "erlangenski": 17,
+    "hormann": 1
   },
-  "distinct_songs": 5438,
-  "source_witnesses": 5986,
+  "distinct_songs": 5452,
+  "source_witnesses": 6000,
   "attributed_compositions": [
     "petr-1-025",
     "petr-1-026",
@@ -1331,7 +1332,21 @@
     "mh-1-001",
     "mh-1-027",
     "er-1925-092",
-    "er-1925-188"
+    "er-1925-188",
+    "er-1925-021",
+    "er-1925-053",
+    "er-1925-075",
+    "er-1925-082",
+    "er-1925-086",
+    "er-1925-099",
+    "er-1925-204",
+    "er-1925-140",
+    "er-1925-115",
+    "er-1925-126",
+    "mh-2-016",
+    "mh-1-047",
+    "mh-2-035",
+    "hormann-1889-070"
   ],
   "sanu_source_index_total": 3619,
   "sanu_index_language_counts": {
@@ -1403,8 +1418,8 @@
   },
   "detelic_recovered": {
     "source": "Independent historical prints cited by Detelić",
-    "new_witnesses": 19,
-    "verse_lines": 2050,
+    "new_witnesses": 33,
+    "verse_lines": 3099,
     "translation_status": "source only; no English translation claimed",
     "restored_linked_records": 3,
     "restored_verse_lines": 360
