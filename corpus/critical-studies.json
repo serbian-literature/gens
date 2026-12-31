@@ -1758,5 +1758,61 @@
     "repository": "Друштво за српски језик и књижевност Србије",
     "access": "partialAccess",
     "rights_note": "Publisher offers chapter I only; full work not linked or mirrored."
+  },
+  {
+    "id": "doi-10.18485/msc.2020.49.2.ch14",
+    "title": "Расла јела на Косову равну. Косовски бој у Вуковом Рјечнику",
+    "author": "Снежана Д. Самарџија",
+    "author_en": "Snežana D. Samardžija",
+    "year": 2020,
+    "source": "Научни састанак слависта у Вукове дане 49/2, 149–166",
+    "topic": "Косовска епика",
+    "type": "article",
+    "url": "https://doi.org/10.18485/msc.2020.49.2.ch14",
+    "record": "https://doi.fil.bg.ac.rs/pdf/eb_ser/msc/2020-2/msc-2020-49-2-ch14.pdf",
+    "access": "openAccess",
+    "license": "Open publisher PDF; modern authorial prose not reproduced; historical primary verses quoted with source location."
+  },
+  {
+    "id": "doi-10.18485/msc50_vuk_trsic.2021.ch11",
+    "title": "Прилог познавању Вукових певача: Слепа Живана",
+    "author": "Радмила Пешић",
+    "author_en": "Radmila Pešić",
+    "year": 2021,
+    "source": "Дигитално издање зборника, 2021, стр. 125–140",
+    "topic": "Епски певачи",
+    "type": "article",
+    "url": "https://doi.org/10.18485/msc50_vuk_trsic.2021.ch11",
+    "record": "https://doi.fil.bg.ac.rs/pdf/eb_book/2021/msc50_vuk_trsic/msc50_vuk_trsic-2021-ch11.pdf",
+    "access": "openAccess",
+    "license": "Open publisher PDF; modern authorial prose not reproduced; historical primary verses quoted with source location."
+  },
+  {
+    "id": "doi-10.18485/msc.2018.47.2.ch6",
+    "title": "Елементи карневала у пјесмама и приповијеткама Тешана Подруговића",
+    "author": "Саша Д. Кнежевић",
+    "author_en": "Saša D. Knežević",
+    "year": 2018,
+    "source": "Научни састанак слависта у Вукове дане 47/2, 63–70",
+    "topic": "Епски певачи",
+    "type": "article",
+    "url": "https://doi.org/10.18485/msc.2018.47.2.ch6",
+    "record": "https://doi.fil.bg.ac.rs/pdf/eb_ser/msc/2018-2/msc-2018-47-2-ch6.pdf",
+    "access": "openAccess",
+    "license": "Open publisher PDF; modern authorial prose not reproduced; historical primary verses quoted with source location."
+  },
+  {
+    "id": "doi-10.18485/mks_srpska_slavistika.2018.2.ch1",
+    "title": "Српска народна књижевност у светлости Вуковог Српског рјечника (1818)",
+    "author": "Нада М. Милошевић-Ђорђевић",
+    "author_en": "Nada M. Milošević-Đorđević",
+    "year": 2018,
+    "source": "Српска славистика, 16/2, 7–14",
+    "topic": "Вуков Рјечник",
+    "type": "article",
+    "url": "https://doi.org/10.18485/mks_srpska_slavistika.2018.2.ch1",
+    "record": "https://doi.fil.bg.ac.rs/pdf/eb_ser/mks_srpska_slavistika/2018-2/mks_srpska_slavistika-2018-16-2-ch1.pdf",
+    "access": "openAccess",
+    "license": "Open publisher PDF; modern authorial prose not reproduced; historical primary verses quoted with source location."
   }
 ]
