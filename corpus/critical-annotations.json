@@ -17993,11 +17993,11 @@
       "printed_page": 172,
       "pdf_page": 15,
       "url": "https://balcanica.rs/index.php/journal/article/download/279/257/242#page=15",
-      "start": 182,
-      "end": 182,
+      "start": 186,
+      "end": 186,
       "verses": [
         {
-          "line": 182,
+          "line": 186,
           "verse_text": "То изусти, па душицу пусти."
         }
       ],
@@ -18011,7 +18011,7 @@
       "quote_printed_page": 172,
       "quote_source_status": "Exact historical primary verses cited in the publisher's PDF; punctuation from the corpus. Printed source locator verified.",
       "quote_license": "Народна песма · стих из историјског издања",
-      "quote_verification": "Explicit Vuk volume and item plus exact unique verse tokens, current edition SHA-256. Not scholarly prose."
+      "quote_verification": "Explicit Vuk volume and item plus exact unique verse tokens, current edition SHA-256. Not scholarly prose. Printed verse number is distinct from display row because the current transcription contains blank stanza lines; exact current reader line offsets verified."
     },
     {
       "id": "balcanica-4361-vuk-2-025-15-261",
@@ -19545,19 +19545,19 @@
       "printed_page": 132,
       "pdf_page": 6,
       "url": "https://folkloristics.org/pdf/2022/Stefanovic%20Folkloristika%207-1-2022.pdf#page=6",
-      "start": 187,
-      "end": 189,
+      "start": 191,
+      "end": 193,
       "verses": [
         {
-          "line": 187,
+          "line": 191,
           "verse_text": "Мој босиљче из зелене башче!"
         },
         {
-          "line": 188,
+          "line": 192,
           "verse_text": "Рано ти ми беше процватио,"
         },
         {
-          "line": 189,
+          "line": 193,
           "verse_text": "Па ми тако рано ти увену!"
         }
       ],
@@ -19571,7 +19571,7 @@
       "quote_printed_page": 132,
       "quote_source_status": "Exact historical Vuk verse token match inside the explicit source locator 1845, 16: 187–189. Only corpus verse text and citation; no modern author's prose copied.",
       "quote_license": "Народна песма · стих из историјског издања",
-      "quote_verification": "Exact normalized poem verse within printed article’s cited line range and current source SHA-256; ambiguous nearby repeated verses, overlapping excerpts, and mismatched variants excluded."
+      "quote_verification": "Exact normalized poem verse within printed article’s cited line range and current source SHA-256; ambiguous nearby repeated verses, overlapping excerpts, and mismatched variants excluded. Printed verse number is distinct from display row because the current transcription contains blank stanza lines; exact current reader line offsets verified."
     },
     {
       "id": "folkloristika-2022-stefanovic-bilje-vuk-2-030-6-229",
@@ -22355,11 +22355,11 @@
       "printed_page": 143,
       "pdf_page": 17,
       "url": "https://folkloristics.org/pdf/2022/Stefanovic%20Folkloristika%207-1-2022.pdf#page=17",
-      "start": 93,
-      "end": 93,
+      "start": 96,
+      "end": 96,
       "verses": [
         {
-          "line": 93,
+          "line": 96,
           "verse_text": "Предраг седи под јелом зеленом,"
         }
       ],
@@ -22373,7 +22373,7 @@
       "quote_printed_page": 143,
       "quote_source_status": "Exact historical Vuk verse token match inside the explicit source locator 1845, 16: 93. Only corpus verse text and citation; no modern author's prose copied.",
       "quote_license": "Народна песма · стих из историјског издања",
-      "quote_verification": "Exact normalized poem verse within printed article’s cited line range and current source SHA-256; ambiguous nearby repeated verses, overlapping excerpts, and mismatched variants excluded."
+      "quote_verification": "Exact normalized poem verse within printed article’s cited line range and current source SHA-256; ambiguous nearby repeated verses, overlapping excerpts, and mismatched variants excluded. Printed verse number is distinct from display row because the current transcription contains blank stanza lines; exact current reader line offsets verified."
     },
     {
       "id": "folkloristika-2022-stefanovic-bilje-vuk-2-016-17-137",
@@ -22389,15 +22389,15 @@
       "printed_page": 143,
       "pdf_page": 17,
       "url": "https://folkloristics.org/pdf/2022/Stefanovic%20Folkloristika%207-1-2022.pdf#page=17",
-      "start": 137,
-      "end": 138,
+      "start": 141,
+      "end": 142,
       "verses": [
         {
-          "line": 137,
+          "line": 141,
           "verse_text": "Пак излази на друм на бусију,"
         },
         {
-          "line": 138,
+          "line": 142,
           "verse_text": "Пак заседа за јелу зелену,"
         }
       ],
@@ -22411,7 +22411,7 @@
       "quote_printed_page": 143,
       "quote_source_status": "Exact historical Vuk verse token match inside the explicit source locator 1845, 16: 137–138. Only corpus verse text and citation; no modern author's prose copied.",
       "quote_license": "Народна песма · стих из историјског издања",
-      "quote_verification": "Exact normalized poem verse within printed article’s cited line range and current source SHA-256; ambiguous nearby repeated verses, overlapping excerpts, and mismatched variants excluded."
+      "quote_verification": "Exact normalized poem verse within printed article’s cited line range and current source SHA-256; ambiguous nearby repeated verses, overlapping excerpts, and mismatched variants excluded. Printed verse number is distinct from display row because the current transcription contains blank stanza lines; exact current reader line offsets verified."
     },
     {
       "id": "folkloristika-2022-stefanovic-bilje-vuk-2-030-17-366",
