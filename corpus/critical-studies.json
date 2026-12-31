@@ -1898,5 +1898,22 @@
     "record": "https://journal.oraltradition.org/wp-content/uploads/files/articles/7ii/8_koljevic.pdf",
     "access": "openAccess",
     "license": "Open publisher PDF; modern authorial prose not reproduced; only cited historical primary words."
+  },
+  {
+    "id": "folkloristika-2022-stefanovic-bilje",
+    "title": "Грађа за каталог биља у народним епским песмама",
+    "title_en": "Material for the Catalogue of Plants in Epic Folk Poetry",
+    "author": "Мирјана Д. Стефановић",
+    "author_en": "Mirjana D. Stefanović",
+    "year": 2022,
+    "source": "Фолклористика 7/1 (2022), 127–168",
+    "topic": "Биље у епском песништву",
+    "topic_en": "Plants in epic folk poetry",
+    "type": "article",
+    "url": "https://folkloristics.org/pdf/2022/Stefanovic%20Folkloristika%207-1-2022.pdf",
+    "record": "https://folkloristics.org/pdf/2022/Stefanovic%20Folkloristika%207-1-2022.pdf",
+    "access": "openAccess",
+    "license": "CC BY-NC-ND 3.0 RS (journal editorial policy); modern article not reproduced. Only historical primary verses already present in the corpus and source locators are used.",
+    "license_url": "https://folkloristics.org/uredjivacka-politika.php"
   }
 ]
